@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.3.0",
-  "generatedAt": "2026-12-04T20:25:18.065054Z",
-  "syncedAt": "2026-12-04T22:28:58.538Z",
+  "generatedAt": "2026-12-05T01:17:55.613Z",
+  "syncedAt": "2026-12-05T04:18:32.594Z",
   "freshness": {
     "expectedSyncHours": 1,
     "syncWarningHours": 3,
@@ -10,16 +10,16 @@
   "watchlistVersion": "2026-10-02-complete-api-v4",
   "source": {
     "label": "智冠產業監測（完整 API）",
-    "totalItems": 2658,
-    "matchedItems": 2455,
+    "totalItems": 2677,
+    "matchedItems": 2471,
     "sources": [
       {
         "id": "softworld-api",
         "label": "智冠產業監測（完整 API）",
         "url": "https://softworld-monitoring-api.media-monitoring-worker.workers.dev/api/articles",
-        "totalItems": 2658,
-        "matchedItems": 2595,
-        "generatedAt": "2026-12-04T20:25:18.065054Z",
+        "totalItems": 2677,
+        "matchedItems": 2614,
+        "generatedAt": "2026-12-05T01:17:55.613Z",
         "range": {
           "from": "2026-10-05",
           "to": "2026-12-05"
@@ -28,6 +28,125 @@
     ]
   },
   "items": [
+    {
+      "id": "softworld-api-b7b7d3ba-7905-4cab-9010-6ffee4451268",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《绝地求生》创始人 Brendan Greene 工作室 PlayerUnknown 申请破产，去年亏损超千万欧元",
+      "source": "IT之家",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T00:53:52.000Z",
+      "url": "https://www.ithome.com/1/037/350.htm",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "游戏",
+        "PUBG"
+      ],
+      "excerpt": "IT之家 12 月 5 日消息，《绝地求生》（PUBG）最初创作者 Brendan Greene 于 2019 年宣布成立新游戏工作室 PlayerUnknown Productions。 该工作室于 2024 年推出首款游戏《Preface：Undiscovered World》，随后于 2025 年 11 月推出首款采用生成式 AI 技术的游戏《Prologue：Go Wayback!》。不过，这款游戏在 Steam 平台开启免费抢先体验后，市场表现似乎并不理想。据 SteamDB 数据显示，其同时在线玩家峰值仅为 617 人。 外媒 Kotaku 报道， 目前 PlayerUnknown Productions 已正式在荷兰申请破产，相关记录目前已出现在荷兰中央破产登记系统中 。根据相关财务文件，PlayerUnknown Productions 在 2025 年（去年）录得 1,058.2 万欧元 （IT之家注：现汇率约合 7,644.5 万元人民币） 亏损。值得注意的是，2025 年也是该工作室首次实现营收的一年，但全年收入仅为 9.6 万欧元 （现汇率约合 69.4 万元人民币） 。 此次破产消息距离工作室近期宣布裁员并暂停部分开发工作并不久。此前，该工作室还在开发第三款游戏，内部代号为 Artemis，但项目完成度仅约 30%。 Artemis 项目主要围绕虚拟现实世",
+      "sourceId": "b7b7d3ba-7905-4cab-9010-6ffee4451268",
+      "matchedRule": "industry-game-platform"
+    },
+    {
+      "id": "softworld-api-3bc3db0a-b722-4d05-b19a-6d1836a8b5a6",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "第三方 PC 版《GTA 6》项目更新，重点应对 16GB 内存机型崩溃问题",
+      "source": "IT之家",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T00:21:27.000Z",
+      "url": "https://www.ithome.com/1/037/343.htm",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "游戏",
+        "XBOX"
+      ],
+      "excerpt": "IT之家 12 月 5 日消息，让《GTA 6》在 PC 上跑起来是一回事，不让游戏耗尽全部可用内存则是另一回事。非官方 Xbox 兼容项目 cool_fox（又名 VIctory）的最新更新，瞄准的正是后一个问题。 据外媒 NotebookCheck 报道，当地时间 12 月 2 日推出的 v2026.12.02.01 版本中，加入了动态 GPU 内存管理机制，重点应对配备 16GB 或 24GB 内存的 PC 出现的内存不足崩溃问题。 根据开发者公布的更新日志，当共享 GPU 内存占用达到上限的 85% 时，软件就会开始 压缩备用缓冲区、临时数据存储空间，并减少纹理预加载 。占用率达到 95% 后，还会采取力度更大的措施。 简单来说，就是在显存被塞爆之前，软件先自行清理一番。 对于显卡配置不高的玩家，这次更新也带来了一些好消息。开发者此前使用一块 4GB 显存的 GeForce RTX 3050 Laptop GPU 进行测试，发现 GPU 处理耗时 从 128ms 降至 67ms，减少近 48% 。此外，按需分配纹理内存据称最多可以节省 3GB 显存。 贡献者 Dathinel 记录的初期测试使用了一台搭载 RTX 3050 显卡、AMD Ryzen 7 7435HS 处理器和 24GB 内存 的笔记本电脑。测试分辨率为 1080p， 据称，在自由游玩开始阶段原地不动时，正式",
+      "sourceId": "3bc3db0a-b722-4d05-b19a-6d1836a8b5a6",
+      "matchedRule": "industry-game-platform"
+    },
+    {
+      "id": "softworld-api-924761b7-f8bb-49e2-a25b-fc1e12e51de2",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "落實歐盟AI法 德國媒體訂生成內容3級標示準則",
+      "source": "經濟日報 產經國際",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T23:30:29.000Z",
+      "url": "https://money.udn.com/money/story/5599/9921511",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "媒體",
+        "AI"
+      ],
+      "excerpt": "為落實歐盟「人工智慧法」，德國公共與民營媒體3日共同公布人工智慧（AI）內容3級標示準則，依AI使用程度及誤導民眾的風險...",
+      "sourceId": "924761b7-f8bb-49e2-a25b-fc1e12e51de2",
+      "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-8a064ebb-7e0d-4577-b78b-b7977d5b3092",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "【2026 AI 程式碼審查報告】僅 26% 工程師完全看懂自己審查的 AI 程式碼，56% 認為它們更難維護",
+      "source": "科技報橘 TechOrange",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T22:29:00.000Z",
+      "url": "https://techorange.com/2026/12/05/ai-code-review-report/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "媒體",
+        "社群",
+        "AI"
+      ],
+      "excerpt": "工程領導力媒體與社群機構 LeadDev 發布《2026 年 AI 程式碼審查報告》（The AI Code Review Report 2026），訪問 377 位工程師與工程領導者，了解 AI 程式碼工具普及後，團隊在審查與維護上遇到的狀況。 調查發現，AI 讓程式碼的產出量暴增，人類審查者卻沒有同步增加。當工程團隊不再逐行閱讀程式碼，未經充分理解就放行的變更會愈積愈多，之後都會變成維護上的負擔。報告也整理出調整審查流程與團隊規範的做法，供工程團隊參考。 📎 這份報告適合誰閱讀？ 報告主要面向軟體工程組織的決策者、技術管理者與第一線開發人員，從受訪者組成與報告探討的痛點來看，適合以下工作者閱讀： 🔴 報告洞見 AI 工具人人用，審查成了最大瓶頸 AI 開發工具在業界全面普及，調查顯示 95% 的工程組織已導入 AI 開發工具，其中 24% 在所有團隊與場景中全面採用。工具選擇以 Claude Code（84%）、GitHub Copilot（50%）、OpenAI Codex（40%）與 Cursor（31%）為主，平均每個組織同時使用約 2.5 種 AI 程式碼工具。 此外，75% 的受訪者表示，過去一年內能撰寫程式碼的人員與自動化系統範圍有所擴大（其中 25% 認為顯著擴大、50% 認為略微擴大），代表更多來自不同工具、缺乏歷史脈絡的程式碼，正同時湧入同一個審查流程。 ",
+      "sourceId": "8a064ebb-7e0d-4577-b78b-b7977d5b3092",
+      "matchedRule": "industry-martech,stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-8a3e5c269a5d12bcc11c",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "科技股領跌美股 比特幣續挫10%",
+      "source": "經濟日報 產經國際",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T22:12:27.000Z",
+      "url": "https://money.udn.com/money/story/123398/9921483",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "市場",
+        "加密貨幣"
+      ],
+      "excerpt": "科技股歷經數週震盪交易後，不確定性進一步升高，今天帶領美股下挫。此外，由於市場憂心人工智慧（AI）威脅加密貨幣賴以運作的...",
+      "sourceId": "rss-snapshot-8a3e5c269a5d12bcc11c",
+      "matchedRule": "industry-game-market",
+      "relatedSources": [
+        {
+          "title": "科技股領跌美股 比特幣續挫10%",
+          "source": "中央社 產經證券",
+          "url": "https://www.cna.com.tw/news/afe/202612050011.aspx"
+        }
+      ]
+    },
     {
       "id": "softworld-api-google-news-2fe69022bf0a9b876dc8",
       "origin": "monitoring",
@@ -97,6 +216,27 @@
       "publisherUrl": "https://www.chinatimes.com/newspapers/20261205000213-260202"
     },
     {
+      "id": "softworld-api-rss-snapshot-305cc3618a7178bc54de",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "比特幣跌破 4.9 萬美元創 2024 年 8 月以來新低！24 小時全網爆倉 10.35 億美元",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T19:21:08.000Z",
+      "url": "https://www.blocktempo.com/bitcoin-breaks-below-49000-binance-low-48900-coinglass-liquidations/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "比特幣在台北時間 12 月 5 日凌晨繼續下殺，幣安現貨最低見到 4 萬 8,900 美元並跌破 4.9 萬關 […] 〈 比特幣跌破 4.9 萬美元創 2024 年 8 月以來新低！24 小時全網爆倉 10.35 億美元 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 比特幣在台北時間 12 月 5 日凌晨繼續下殺，幣安現貨最低見到 4 萬 8,900 美元並跌破 4.9 萬關卡。同波行情近 24 小時全網總爆倉約 10.35 億美元。 （前情提要：快訊》比特幣現貨跌破 5 萬美元） （背景補充：史上最大投降日：比特幣持有人一天認賠 40 億美元） 比特幣（Bitcoin）在台北時間 12 月 5 日凌晨，於稍早跌破 5 萬美元後繼續下殺。幣安 BTC/USDT 現貨行情顯示，凌晨 2 時 59 分首次跌破 4.9 萬美元，3 時 1 分最低見到 4 萬 8,900 美元，低於 2024 年 8 月 5 日那次日最低 4 萬 9,000 美元。 截至凌晨 3 時 14 分截稿，最新成交約 4 萬 9,630 美元，近 24 小時跌約 4.1%，成交額約 49.66 億美元。CoinGlass統計顯示，過去 24 小時全網總爆倉約 10.35 億美元，約 194,800 人被清算。 凌晨 2 時 59 分穿過 4.9 萬，最低見到 4 萬",
+      "sourceId": "rss-snapshot-305cc3618a7178bc54de",
+      "matchedRule": "stablecoin-core"
+    },
+    {
       "id": "softworld-api-google-news-2884077599ce034b6057",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -143,6 +283,130 @@
       "publisherUrl": "https://www.ctee.com.tw/news/20261205700089-439901"
     },
     {
+      "id": "softworld-api-rss-snapshot-d8bca3c66170d34abed9",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "OKX 向 OCC 申請全國信託銀行執照！總部擬設紐約、12 月 1 日遞件仍待審",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T18:46:24.000Z",
+      "url": "https://www.blocktempo.com/okx-applies-occ-national-trust-bank-charter-new-york/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "RLUSD",
+        "Circle",
+        "數位資產"
+      ],
+      "excerpt": "加密交易所 OKX 已向美國貨幣監理署遞件，申請新設全國信託銀行 OKX Trust Bank, N.A.，主 […] 〈 OKX 向 OCC 申請全國信託銀行執照！總部擬設紐約、12 月 1 日遞件仍待審 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 加密交易所 OKX 已向美國貨幣監理署遞件，申請新設全國信託銀行 OKX Trust Bank, N.A.，主營業所擬設紐約。公開卷列前美國商品期貨交易委員會（CFTC）委員 Brian Quintenz 等五名發起人，案況目前仍為待審。 （前情提要：MoonPay 搶進聯邦信託銀行！穩定幣發行、託管全包） （背景補充：Coinbase 拿下 OCC 聯邦信託銀行正式執照！接手機構級託管業務） 加密交易所 OKX 已向美國貨幣監理署（OCC）遞件，申請新設（de novo）全國信託銀行 OKX Trust Bank, N.A.。申請書提交日期為 2026 年 12 月 1 日，主營業所擬設紐約，街道與郵遞區號暫寫待確認。 Fox Business 記者 Eleanor Terrett 寫道，這家擬設銀行計畫提供數位資產託管及相關信託服務。OCC 數位資產執照待審名單已把它列為 pending，收件日同為 12 月 1 日，是名單上日期最新的一筆。OKX 官方帳號目前也尚未就這張申請發出正",
+      "sourceId": "rss-snapshot-d8bca3c66170d34abed9",
+      "matchedRule": "stablecoin-core,stablecoin-circle"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-6580068a4548363d9c18",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "科技疑慮加深 比特幣續弱跌破50000美元關卡",
+      "source": "經濟日報 產經國際",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T18:30:23.000Z",
+      "url": "https://money.udn.com/money/story/5599/9921391",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "市場",
+        "加密貨幣"
+      ],
+      "excerpt": "受到市場擔憂人工智慧（AI）技術進步可能威脅加密貨幣所依賴的加密技術，比特幣今天再度大幅下滑，跌破50000美元關卡",
+      "sourceId": "rss-snapshot-6580068a4548363d9c18",
+      "matchedRule": "industry-game-market",
+      "relatedSources": [
+        {
+          "title": "科技疑慮加深 比特幣續弱跌破50000美元關卡",
+          "source": "自由電子報 財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663547"
+        },
+        {
+          "title": "科技疑慮加深 比特幣續弱跌破50000美元關卡",
+          "source": "中央社 產經證券",
+          "url": "https://www.cna.com.tw/news/afe/202612050004.aspx"
+        }
+      ]
+    },
+    {
+      "id": "softworld-api-rss-snapshot-8bc5f229ea67dd1efa57",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "快訊》比特幣現貨跌破 5 萬美元",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T18:18:36.000Z",
+      "url": "https://www.blocktempo.com/bitcoin-breaks-below-fifty-thousand-dollars-first-time-since-2024/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "比特幣在台北時間 12 月 5 日凌晨 2 時過後跌破 5 萬美元。幣安 BTC/USDT 最新成交 4 萬 […] 〈 快訊》比特幣現貨跌破 5 萬美元 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 比特幣在台北時間 12 月 5 日凌晨 2 時過後跌破 5 萬美元。幣安 BTC/USDT 最新成交 4 萬 9,777 美元，近 24 小時跌 4.47%，最低 4 萬 9,369 美元；Coinbase 最新成交 4 萬 9,681 美元。幣安現貨日線顯示，這是 2024 年 8 月 5 日以來首次跌破 5 萬美元。據幣安 BTC/USDT 行情與 Coinbase 比特幣報價，由動區動趨整理報導。 （前情提要：史上最大投降日：比特幣持有人一天認賠 40 億美元） （背景補充：PlanB：比特幣已跌破 5.2 萬美元實現價格，現在是歷史上適合買進的區間） 重點摘要 台北時間 12/5 凌晨 2 時後跌破 5 萬美元 幣安現貨最低見 4 萬 9,369 美元 幣安日線為 2024 年 8 月 5 日以來首次 跌破前一根 5 分鐘線，還收在 5 萬美元上方。凌晨 1 時 55 分那根 K 線最低見到 5 萬 100 美元，收在 5 萬 184 美元。 凌晨 2 時整，幣安 BTC/USDT 仍以 5 萬 184 美元開出。同一根 K 線最",
+      "sourceId": "rss-snapshot-8bc5f229ea67dd1efa57",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-f6e34a312b9c30e2c276",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "2026好市多黑五倒數2天！要買什麼？回饋優惠多少？特價商品一次看（不斷更新）",
+      "source": "遠見雜誌",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T17:45:00.000Z",
+      "url": "https://www.gvm.com.tw/article/134556",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "社群",
+        "facebook"
+      ],
+      "excerpt": "一年一度的購物盛事「好市多2026黑色星期五（Black Friday）」11月23日開跑，今年首度從7天拉長到14天，一路到12月6日，無論想入手聖誕禮物、添購家電，黑五都是最佳時機。黑鑽會員每天上午7點30分就能入場，比金星和商業會員早1小時，這項新安排在社群上引發兩派討論：有人算出搭配回饋能把會費賺回來，也有人認為與其提早入場，不如放寬限購數量；好市多將自11月22日（日）起，連續 14 天於每日下午4時，透過台灣好市多官方 Instagram 及 Facebook 帳號，搶先公布隔日精選優惠商品。《遠見》特別整理好市多優惠時間、必買清單、規則與搶購攻略，一次看懂今年好市多黑五有哪些重點",
+      "sourceId": "rss-snapshot-f6e34a312b9c30e2c276",
+      "matchedRule": "industry-platform-business,industry-martech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-60469c5d89bb302a7509",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI Agent帶需求「直衝天際」！AWS高層謝台廠，名單全揭露",
+      "source": "遠見雜誌",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T17:31:00.000Z",
+      "url": "https://www.gvm.com.tw/article/135134",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "媒體",
+        "AI"
+      ],
+      "excerpt": "台積電（2330）、日月光（3711）、欣興（3037）……AWS副總裁夏拉在今年雲端年會接受台灣媒體團訪，接連向合作伙伴致謝，也催促台廠擴產腳步更積極。AI Agent帶動需求快速成長，AWS如何一邊催台廠擴產，一邊調整晶片架構，讓供應跟上需求？由高層認證的AWS自研晶片台廠伙伴，最新完整名單有誰？本文揭露。「我希望他們在擴充產能上能更積極一點。」在拉斯維加斯舉行的AWS雲端年會re:Invent 2026，以色列晶片公司Annapurna Labs共同創辦人、現任AWS副總裁暨傑出工程師夏拉（Nafea Bshara），對台灣媒體說出他對供應鏈伙伴的期待。他先稱讚台灣業者的技術與品質，接著",
+      "sourceId": "rss-snapshot-60469c5d89bb302a7509",
+      "matchedRule": "industry-martech"
+    },
+    {
       "id": "softworld-api-google-news-823c30cb31c7d8ba099f",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -163,6 +427,49 @@
       "sourceId": "google-news-823c30cb31c7d8ba099f",
       "matchedRule": "taiwan-payment-google-news",
       "publisherUrl": "https://www.cmoney.tw/forum/readmo/fd110151-607f-4989-8b4b-133f81190bdd"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-612f474f671119ea16d2",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI類股全倒！輝達延後提交財報文件早盤重摔9％ 台積電ADR跌5％",
+      "source": "自由電子報 財經",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T16:12:49.000Z",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663535",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "媒體",
+        "AI"
+      ],
+      "excerpt": "在網路媒體《Semafor》披露，輝達預料將延後提交其季度財報文件（10-Q）後，人工智慧（AI）類股承壓，費城半導體4日早盤暴跌6.8%、輝達重挫逾9%，台積電ADR跌近5%...…",
+      "sourceId": "rss-snapshot-612f474f671119ea16d2",
+      "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-62bba8a800417ff31788",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "民主黨去信 OCC 與 CFTC！促查完 11/28 WLFI 與 USD1 波動再談 World Liberty 最終核准",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T16:04:04.000Z",
+      "url": "https://www.blocktempo.com/democrats-letter-occ-usd1-depeg-before-world-liberty-final-charter/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算"
+      ],
+      "excerpt": "今（4）日，眾議院金融服務委員會民主黨議員去信美國貨幣監理署（OCC）與美國商品期貨交易委員會（CFTC），要 […] 〈 民主黨去信 OCC 與 CFTC！促查完 11/28 WLFI 與 USD1 波動再談 World Liberty 最終核准 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 今（4）日，眾議院金融服務委員會民主黨議員去信美國貨幣監理署（OCC）與美國商品期貨交易委員會（CFTC），要求先查完上週六 World Liberty 治理代幣 WLFI 重挫、穩定幣 USD1 短暫脫錨事件，再談其信託銀行最終核准，並請兩家機關在 12 月 18 日前書面回覆。 （前情提要：美國貨幣監理署（OCC）要查 USD1！因 WLFI 脫錨、發行商有責？） （背景補充：川普家族加密公司初步獲准銀行執照，將接手自營 USD1！Eric Trump 簽下不插手承諾書） 眾議院金融服務委員會民主黨議員今（4）日去信美國貨幣監理署（OCC）署長 Jonathan Gould，以及美國商品期貨交易委員會（CFTC）主席 Michael Selig。Crypto In America 記者 Eleanor Terrett 取得這封信，信中要求 OCC 在查完上週六（11 月 28 日）事件、並把發現交給國會之前，先不要給予 World Liber",
+      "sourceId": "rss-snapshot-62bba8a800417ff31788",
+      "matchedRule": "stablecoin-core"
     },
     {
       "id": "softworld-api-google-news-d99ad3892e299f7eea81",
@@ -194,6 +501,51 @@
         }
       ],
       "publisherUrl": "https://today.line.me/tw/v3/article/gzWMpEp"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-2c5ef42d46e5dff50e92",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "OpenAI傳未達財務目標 美股早盤多走低",
+      "source": "中央社 產經證券",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T15:19:37.000Z",
+      "url": "https://www.cna.com.tw/news/afe/202612040323.aspx",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "媒體",
+        "AI"
+      ],
+      "excerpt": "（中央社紐約4日綜合外電報導）美國就業數據不如預期，加上媒體報導人工智慧（AI）公司OpenAI未達財務目標，美股今天早盤多走低，那指跌逾1%。",
+      "sourceId": "rss-snapshot-2c5ef42d46e5dff50e92",
+      "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-1747cf5e33519aa09ae9",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "回合制戰術 Roguelite 新作《影之石》G-Eight 版本電玩瘋試玩影片搶先看",
+      "source": "巴哈姆特 GNN",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T15:13:13.000Z",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=316222",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "遊戲",
+        "Blizzard"
+      ],
+      "excerpt": "由 Blizzard 前總裁暨共同創辦人 Mike Morhaime 成立的 Dreamhaven 與旗下開發團隊 Secret Door 開發、1 至 4 人回合制戰術 Roguelite 新作《影之石（Shadowstone）》宣布，現已於 G-Eight 遊戲展覽亮相，巴哈姆特電玩瘋也搶先為玩家們帶來公開 ....",
+      "sourceId": "rss-snapshot-1747cf5e33519aa09ae9",
+      "matchedRule": "industry-game-platform"
     },
     {
       "id": "softworld-api-rss-snapshot-e29121db4a458ba159dc",
@@ -238,6 +590,52 @@
       "excerpt": "Bitcoin dropped through the $60K support zone this week and briefly fell toward $50K. It has since steadied around $52K. Headlines put the start of the slide on a warning issued on December 2: U.S. security agencies called for a faster switch to quantum-resistant encryption after AI companies disclosed new math discoveries, and more than […] Bitcoin dropped through the $60K support zone this week and briefly fell toward $50K. It has since steadied around $52K. Headlines put the start of the slide on a warning issued on December 2: U.S. security agencies called for a faster switch to quantum-re",
       "sourceId": "rss-snapshot-d9c00036f0c304060277",
       "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-7c163bd12cc2ce0c96e1",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "1996 年经典游戏《异形三部曲》重制版公布：2027 年登陆全平台，保留原版全部 30 个关卡",
+      "source": "IT之家",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T14:53:00.000Z",
+      "url": "https://www.ithome.com/1/037/301.htm",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "游戏",
+        "XBOX",
+        "SWITCH"
+      ],
+      "excerpt": "IT之家 12 月 4 日消息，Nightdive Studios 与雅达利宣布，双方将与 20th Century Games 合作推出经典第一人称射击游戏《异形三部曲：终极版》，计划于 2027 年登陆 PS5、PS4、XSX|S、Xbox One、任天堂 Switch 及 NS2、PC 平台。 《异形三部曲：终极版》是对 1996 年推出的经典游戏《异形三部曲》的现代化重制，将采用 Nightdive Studios 自研的 KEX 引擎，保留原版全部 30 个关卡，并对画面和游戏功能进行升级。 这款游戏以电影《异形》系列为背景，玩家将扮演艾伦 · 雷普利，前往 LV-426 殖民地、监狱设施和废弃飞船三个场景展开冒险，在 30 个关卡中对抗抱脸虫和异形等敌人。游戏还将保留脉冲步枪、智能枪和火焰喷射器等经典武器。 画面方面，新版将加入更新后的角色模型和精灵图素材，并升级过场动画、用户界面和抬头显示界面（HUD）。玩家可以随时在原版 1996 年画面与重制画面之间切换，还可以选择开启雾效和光晕效果。 除了画面升级，游戏还将加入任务进度追踪器和自由存档、读档功能，同时保留原版密码存档系统。此外，新版还增加了更高难度模式，为希望获得更大挑战的玩家提供额外选择。 PC 版本将支持不锁帧运行，并提供 20 多种分辨率选项，范围从 640×480 到 2560×1600。官方目前尚未公布",
+      "sourceId": "rss-snapshot-7c163bd12cc2ce0c96e1",
+      "matchedRule": "industry-game-platform"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-e40d1c0c66719944d481",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "圖解／AI搶走流量，如何找回讀者？亞洲兩家媒體從「Z世代」找解方",
+      "source": "遠見雜誌",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T14:51:00.000Z",
+      "url": "https://www.gvm.com.tw/article/135121",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "媒體",
+        "AI"
+      ],
+      "excerpt": "當民眾習慣從AI取得資訊，使傳統新聞網站的流量大幅下滑，衝擊數位廣告收入。馬來西亞老牌電視台《Astro AWANI》與韓國新興電子報《Newneek》不約而同地從Z世代讀者需求出發，改變新聞的形式與敘事方式，成功抓住年輕讀者，在媒體轉型的同時更創造品牌價值。由台北市雜誌商業同業公會主辦的國際媒體盛會「2026第10屆台北國際媒體論壇」11月19日於華南銀行總行大樓2樓國際會議中心登場，邀請國際媒體業者分享AI時代下，如何突破流量限制，透過創新內容與新型態的互動型態，連結新世代讀者。馬來西亞電視台《Astro AWANI》多平台新聞創新主編佐哈里（Shafizan Johari）以專題分享投入",
+      "sourceId": "rss-snapshot-e40d1c0c66719944d481",
+      "matchedRule": "industry-martech"
     },
     {
       "id": "softworld-api-rss-snapshot-39a8b6b4b330cc90bf7d",
@@ -546,7 +944,8 @@
           "source": "工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6NmZLSjZERlYweU9OTGZ3NmRpQVJJQlZESDliem9xd09vTi1ic1ZoN1dIR1ZsaE1vR25iTnZ6LWp1amRPYjhIV0JwNWQyTUFILUh0SjBtekdNZTBhamlz?oc=5"
         }
-      ]
+      ],
+      "publisherUrl": "https://www.chinatimes.com/realtimenews/20261204004018-260412"
     },
     {
       "id": "softworld-api-rss-snapshot-eca7b35bbcb2535b0686",
@@ -592,7 +991,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-94def8fe8991fe84b6ae",
-      "matchedRule": "industry-martech"
+      "matchedRule": "industry-martech",
+      "publisherUrl": "https://www.ctee.com.tw/news/20261204701688-430503"
     },
     {
       "id": "softworld-api-rss-snapshot-3d2967aacc0d2cbdf64d",
@@ -658,7 +1058,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-363f56062ca064e6b343",
-      "matchedRule": "taiwan-payment-google-news"
+      "matchedRule": "taiwan-payment-google-news",
+      "publisherUrl": "https://tw.news.yahoo.com/%E8%A8%82%E4%BD%8D%E5%B9%B3%E5%8F%B0inline%E9%81%AD%E9%A7%AD-%E5%80%8B%E8%B3%87-%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%BE%8C%E5%9B%9B%E7%A2%BC%E6%85%98%E5%A4%96%E6%B4%A9-%E9%8F%A1%E6%96%B0%E8%81%9E-110609326.html"
     },
     {
       "id": "softworld-api-rss-snapshot-31851fb2eebdb29c7d34",
@@ -702,7 +1103,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-c08227152600ac3d9afc",
-      "matchedRule": "mobile-top-grossing-games"
+      "matchedRule": "mobile-top-grossing-games",
+      "publisherUrl": "https://www.upmedia.mg/tw/game/mobile-game/276195"
     },
     {
       "id": "softworld-api-rss-snapshot-d6a651f4dc339f148a79",
@@ -794,7 +1196,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-7896c729785b84a7817f",
-      "matchedRule": "industry-martech"
+      "matchedRule": "industry-martech",
+      "publisherUrl": "https://newtalk.tw/news/view/2026-12-04/1075476"
     },
     {
       "id": "softworld-api-google-news-da500d0c8c78664d1632",
@@ -817,7 +1220,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-da500d0c8c78664d1632",
-      "matchedRule": "competitor-global-game,industry-platform-business"
+      "matchedRule": "competitor-global-game,industry-platform-business",
+      "publisherUrl": "https://news.pchome.com.tw/game/gamer/20261204/index-79638070044142203104.html"
     },
     {
       "id": "softworld-api-rss-snapshot-9b87bb80cf9192afad67",
@@ -933,7 +1337,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-92100d337cb06fcdff33",
-      "matchedRule": "industry-platform-business"
+      "matchedRule": "industry-platform-business",
+      "publisherUrl": "https://tw.news.yahoo.com/%E7%B6%B2%E8%B3%BC%E8%9D%A6%E7%9A%AE%E7%AB%9F%E8%A6%81%E8%B2%B7%E9%81%8A%E6%88%B2%E9%BB%9E%E6%95%B8-%E8%B6%85%E5%95%86%E5%BA%97%E9%95%B7%E6%A9%9F%E8%AD%A6%E8%81%AF%E5%90%88%E8%AD%A6%E6%96%B9%E6%88%90%E5%8A%9F%E9%98%BB%E8%A9%90-095426591.html"
     },
     {
       "id": "softworld-api-rss-snapshot-feb7b118a7cfd12459fc",
@@ -978,7 +1383,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-f7b308bc11f5adfa5a1b",
-      "matchedRule": "industry-platform-business"
+      "matchedRule": "industry-platform-business",
+      "publisherUrl": "https://tw.news.yahoo.com/%E5%BF%AB%E6%AA%A2%E6%9F%A5-line-%E9%80%99%E9%A0%85%E5%8A%9F%E8%83%BD-%E7%AB%9F%E9%A0%90%E8%A8%AD%E9%96%8B%E5%95%9F-%E7%B6%B2%E6%86%82%E9%9A%B1%E7%A7%81%E5%A4%96%E6%B4%A9-072600127.html"
     },
     {
       "id": "softworld-api-rss-snapshot-069fc03f95b9e34ac041",
@@ -1023,7 +1429,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-510d7676f4fa97118d28",
-      "matchedRule": "competitor-game-event"
+      "matchedRule": "competitor-game-event",
+      "publisherUrl": "https://www.upmedia.mg/tw/game/mobile-game/276190"
     },
     {
       "id": "softworld-api-google-news-3d652bf4f3487655ee11",
@@ -1044,7 +1451,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-3d652bf4f3487655ee11",
-      "matchedRule": "taiwan-payment-google-news"
+      "matchedRule": "taiwan-payment-google-news",
+      "publisherUrl": "https://www.businesstoday.com.tw/article/category/183030/post/202612040017/"
     },
     {
       "id": "softworld-api-rss-snapshot-bbf1163afc235d29824c",
@@ -1097,7 +1505,8 @@
           "source": "PChome新聞",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTDRJZ0pwdVkyUlE0amo2WnIwdU5GOFd3SW5pbXpFemJxVkx5YU1CVUtPZldKYl9rSGpXc0VReUkyYzROZVNzbUhpSFIxOGN4S2dEb3N1Sk1VQVZDbHY0SlFaTElBTDdONFpoeWlfaG9RUUpvSTZDOVlVZWRIdXV0XzJQMjlJeENoTzY5dw?oc=5"
         }
-      ]
+      ],
+      "publisherUrl": "https://today.line.me/tw/v3/article/9mwyeNE"
     },
     {
       "id": "softworld-api-google-news-18bcda80e6afc97975f4",
@@ -1119,7 +1528,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-18bcda80e6afc97975f4",
-      "matchedRule": "competitor-global-game"
+      "matchedRule": "competitor-global-game",
+      "publisherUrl": "https://news.17173.com/content/12042026/170335223.shtml"
     },
     {
       "id": "softworld-api-google-news-3311a8c06b2ae1f1594f",
@@ -3214,29 +3624,6 @@
       "excerpt": "比特幣今（4）日凌晨自昨（3）日晚間 50,855 美元低點反彈逾 8%，一度觸及 55,059.75 美元， […] 〈 比特幣自 50,855 美元低點反彈逾 8%！一度衝上 5.5 萬後回落 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 比特幣今（4）日凌晨自昨（3）日晚間 50,855 美元低點反彈逾 8%，一度觸及 55,059.75 美元，但 5.5 萬美元關口沒站穩。截至今（4）日凌晨仍在約 5.44 萬美元附近，過去 24 小時仍下跌約 9%。 （前情提要：狂殺！比特幣跌到 5.2 萬美元，為 2024 年 9 月來首見） （背景補充：AI 破解數學難題後，NSA 要國安系統立刻換抗量子加密） 比特幣今（4）日凌晨出現一波快速拉回。Binance 的 BTC/USDT 行情顯示，價格自昨（3）日晚間 50,855 美元的低點反彈逾 8%，在凌晨 0 時 5 分一度觸及 55,059.75 美元，隨後迅速回落，5.5 萬美元關口並未站穩。 截至今（4）日凌晨 0 時 45 分，最後成交 54,407.48 美元，過去 24 小時仍下跌約 9%。低點之後雖然出現一波逾 8% 的快速反彈，但截稿價仍明顯低於 5.5 萬美元。這是急殺後的技術性拉回，還談不上趨勢已經翻多。 低點出現在晚間，凌晨只短暫越過 5.5 萬 比特幣稍早已",
       "sourceId": "1315125e-32cd-40fc-a07f-226ebb4b1cbe",
       "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-f6e34a312b9c30e2c276",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "2026好市多黑五倒數3天！要買什麼？回饋優惠多少？特價商品一次看（不斷更新）",
-      "source": "遠見雜誌",
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-03T16:50:00.000Z",
-      "url": "https://www.gvm.com.tw/article/134556",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "社群",
-        "facebook"
-      ],
-      "excerpt": "一年一度的購物盛事「好市多2026黑色星期五（Black Friday）」11月23日開跑，今年首度從7天拉長到14天，一路到12月6日，無論想入手聖誕禮物、添購家電，黑五都是最佳時機。黑鑽會員每天上午7點30分就能入場，比金星和商業會員早1小時，這項新安排在社群上引發兩派討論：有人算出搭配回饋能把會費賺回來，也有人認為與其提早入場，不如放寬限購數量；好市多將自11月22日（日）起，連續 14 天於每日下午4時，透過台灣好市多官方 Instagram 及 Facebook 帳號，搶先公布隔日精選優惠商品。《遠見》特別整理好市多優惠時間、必買清單、規則與搶購攻略，一次看懂今年好市多黑五有哪些重點",
-      "sourceId": "rss-snapshot-f6e34a312b9c30e2c276",
-      "matchedRule": "industry-platform-business,industry-martech"
     },
     {
       "id": "softworld-api-google-news-a2c59c4dc0ce40e5d783",
@@ -53159,6 +53546,27 @@
       "matchedRule": "international-fintech"
     },
     {
+      "id": "softworld-api-rss-snapshot-1aceec8bc9e03a9154a9",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "金融監督管理委員會證券期貨局每日新聞（115年11月6日）",
+      "source": "金管會 新聞稿",
+      "date": "2026-11-06",
+      "publishedAt": "2026-11-06T00:00:00.000Z",
+      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202611060001&toolsflag=Y&dtable=News",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "虛擬資產服務商"
+      ],
+      "excerpt": "壹、公開發行公司等動態 一、預計115年11月9日生效。 二、停止公開發行案件：無。 貳、證券投資信託基金案件 一、115年11月6日生效/核准：無。 二、自行補正案/停止申報生效案/解除申報生效案：無。 參、 預告訂定「虛擬資產服務商設置辦法」、「虛擬資產服務商負責人與業務人員管理規則」、「虛擬資產服務商管理辦法」、「虛擬資產服務商建立內部控制及稽核制度處理準則」、「虛擬資產服務商作業委託他人處理辦法」、「虛擬資產帳號及其疑似不法或顯屬異常交易管理辦法」、「虛擬資產服務商財務報告編製及申報辦法」及「虛擬資產服務商業同業公會管理規則」。(金管證券字第1150385338號 )--預告期間：2026.11.6~2026.12.16 聯絡單位：證券期貨局證券商管理組 裴科長 聯絡電話：(02)2774-7342 肆、中國信託綜合證券股份有限公司違反證券管理法令處分案 一、處分時間：115年11月6日。 二、受處分之對象：中國信託綜合證券股份有限公司（下稱中國信託證券）。 三、處分之法令依據：證券交易法第178條之1第1項第4款、證券商管理規則第2條第2項及第37條第13款規定。 四、違反事實理由：本會檢查局於115年5月26日至115年6月11日對中國信託證券進行一般業務檢查，發現該公司辦理受託買賣有價證券業務有受理非本人且未具客戶委任書之代理人買賣有價證券、辦理受託買進信用評等未達B",
+      "sourceId": "rss-snapshot-1aceec8bc9e03a9154a9",
+      "matchedRule": "fsc-stablecoin-vasp"
+    },
+    {
       "id": "softworld-api-rss-snapshot-b1abf7e3f4383dd13ee0",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -53217,27 +53625,6 @@
       ],
       "excerpt": "金融監督管理委員會 公告 發文日期：中華民國115年11月6日 發文字號：金管銀法字第11502732141號 主旨：預告訂定「穩定幣發行許可及管理辦法」。 依據：行政程序法第一百五十四條第一項。 公告事項： 一、訂定機關：金融監督管理委員會。 二、訂定依據：虛擬資產服務法第三十四條第三項、第四項、第三十六條第四項、第三十七條第四項、第三十九條及第四十一條第二項。 三、旨揭法規草案總說明及逐條說明如附件，本案另載於本會「主管法規查詢系統」網站之「 草案預告 」網頁（網址：https://law.fsc.gov.tw/DraftForum.aspx）。 四、為配合虛擬資產服務法施行之期程，爰將本案預告期間縮短為40日。對於本公告內容有任何意見或建議者，請於本公告刊登公報翌日起40日內於前揭「草案預告」網頁陳述意見或洽詢： (一)承辦單位：金融監督管理委員會銀行局 (二)地址：新北市板橋區縣民大道2段7號19樓 (三)聯絡人：楊科長、邱稽查 (四)電話：(02)8968-9625、8968-9630 (五)傳真：(02)8969-1352 (六)電子郵件： 聯絡信箱",
       "sourceId": "rss-snapshot-e3513c9037d683e76e24",
-      "matchedRule": "fsc-stablecoin-vasp"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-1aceec8bc9e03a9154a9",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "金融監督管理委員會證券期貨局每日新聞（115年11月6日）",
-      "source": "金管會 新聞稿",
-      "date": "2026-11-06",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202611060001&toolsflag=Y&dtable=News",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "虛擬資產服務商"
-      ],
-      "excerpt": "壹、公開發行公司等動態 一、預計115年11月9日生效。 二、停止公開發行案件：無。 貳、證券投資信託基金案件 一、115年11月6日生效/核准：無。 二、自行補正案/停止申報生效案/解除申報生效案：無。 參、 預告訂定「虛擬資產服務商設置辦法」、「虛擬資產服務商負責人與業務人員管理規則」、「虛擬資產服務商管理辦法」、「虛擬資產服務商建立內部控制及稽核制度處理準則」、「虛擬資產服務商作業委託他人處理辦法」、「虛擬資產帳號及其疑似不法或顯屬異常交易管理辦法」、「虛擬資產服務商財務報告編製及申報辦法」及「虛擬資產服務商業同業公會管理規則」。(金管證券字第1150385338號 )--預告期間：2026.11.6~2026.12.16 聯絡單位：證券期貨局證券商管理組 裴科長 聯絡電話：(02)2774-7342 肆、中國信託綜合證券股份有限公司違反證券管理法令處分案 一、處分時間：115年11月6日。 二、受處分之對象：中國信託綜合證券股份有限公司（下稱中國信託證券）。 三、處分之法令依據：證券交易法第178條之1第1項第4款、證券商管理規則第2條第2項及第37條第13款規定。 四、違反事實理由：本會檢查局於115年5月26日至115年6月11日對中國信託證券進行一般業務檢查，發現該公司辦理受託買賣有價證券業務有受理非本人且未具客戶委任書之代理人買賣有價證券、辦理受託買進信用評等未達B",
-      "sourceId": "rss-snapshot-1aceec8bc9e03a9154a9",
       "matchedRule": "fsc-stablecoin-vasp"
     },
     {
