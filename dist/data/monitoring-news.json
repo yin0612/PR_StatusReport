@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.3.0",
-  "generatedAt": "2026-12-06T19:57:31.401682Z",
-  "syncedAt": "2026-12-06T20:26:33.099Z",
+  "generatedAt": "2026-12-07T01:18:09.177Z",
+  "syncedAt": "2026-12-07T02:30:51.108Z",
   "freshness": {
     "expectedSyncHours": 1,
     "syncWarningHours": 3,
@@ -10,16 +10,16 @@
   "watchlistVersion": "2026-10-02-complete-api-v4",
   "source": {
     "label": "智冠產業監測（完整 API）",
-    "totalItems": 2531,
-    "matchedItems": 2350,
+    "totalItems": 2544,
+    "matchedItems": 2363,
     "sources": [
       {
         "id": "softworld-api",
         "label": "智冠產業監測（完整 API）",
         "url": "https://softworld-monitoring-api.media-monitoring-worker.workers.dev/api/articles",
-        "totalItems": 2531,
-        "matchedItems": 2479,
-        "generatedAt": "2026-12-06T19:57:31.401682Z",
+        "totalItems": 2544,
+        "matchedItems": 2492,
+        "generatedAt": "2026-12-07T01:18:09.177Z",
         "range": {
           "from": "2026-10-07",
           "to": "2026-12-07"
@@ -28,6 +28,136 @@
     ]
   },
   "items": [
+    {
+      "id": "softworld-api-40245d31-c5ef-43d5-b4db-bac8a1b1058a",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Hegic 金鑰遭盜搬走 188 萬美元，3 週內二度出事",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T01:15:33.000Z",
+      "url": "https://www.blocktempo.com/hegic-admin-key-compromised-arbitrum-options-pools-drained-second-incident/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDC"
+      ],
+      "excerpt": "Arbitrum 上的鏈上選擇權協議 Hegic 昨晚遭駭。鏈上安全監測帳號 Defimon Alerts 指 […] 〈 Hegic 金鑰遭盜搬走 188 萬美元，3 週內二度出事 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Arbitrum 上的鏈上選擇權協議 Hegic 昨晚遭駭。鏈上安全監測帳號 Defimon Alerts 指出，Hegic 從 2022 年上線就握有最高權限的管理員地址遭盜用，攻擊者用這份權限讓協議金庫與多個資金池付款，搬走約 158 萬枚 USDC.e 和 30 萬枚 USDC，合計約 188 萬美元。Hegic 11 月才因鏈下報價錯誤暫停選擇權交易，這是不到 3 週內第二度出事，官方截至發稿尚未回應。 （前情提要：Bebop 結算合約遭攻擊，530 萬美元有 524 萬凍結） （背景補充：NFTStrategy 遭駭，1 wei 買走整個金庫） 重點摘要 Hegic 管理員金鑰遭盜，約 188 萬美元被轉走 攻擊者用最高權限逼金庫與多個資金池付款 Hegic 11 月才因報價錯誤暫停選擇權交易 鏈上紀錄顯示，這筆攻擊交易在台北時間昨晚 10 時 31 分於 Arbitrum 執行。交易明細中，Hegic 多個資金池的 USDC.e 先被集中到攻擊者部署的合約。最後轉進攻擊者地址的是 1,577,304",
+      "sourceId": "40245d31-c5ef-43d5-b4db-bac8a1b1058a",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-6c2b2188-a09c-4240-bddf-79c67a304057",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "NSA 擬限 AI 密碼研究：安全許可、成果先送審，Google 等三巨頭停手",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T01:14:16.000Z",
+      "url": "https://www.blocktempo.com/nsa-restrictions-ai-cryptography-research-google-openai-anthropic-pause/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "美國國家安全局（NSA）正評估對 AI 公司的密碼學研究設下全面限制：敏感研究人員須取得政府安全許可、商用 A […] 〈 NSA 擬限 AI 密碼研究：安全許可、成果先送審，Google 等三巨頭停手 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 美國國家安全局（NSA）正評估對 AI 公司的密碼學研究設下全面限制：敏感研究人員須取得政府安全許可、商用 AI 找出演算法弱點的能力受限，重大破解成果還得先讓 NSA 過目。路透社披露，Google、OpenAI 與 Anthropic 已在 NSA 要求下停手，Google 的研究更在 11 月就實質停擺。這套規則能不能落地、由誰執行都還是問號，卻已讓「誰有權決定哪些數學可以被研究」成為 AI 與加密產業的新戰場。 （前情提要：OpenAI 內部信曝光：禁員工擅用 AI 解密碼學難題，怕「熔毀網際網路」） （背景補充：美眾院 12/10 開聽證，審前沿 AI 帶來的加密風險） 美國國家安全局（NSA）正評估對 AI 公司從事的密碼學研究設下全面限制。路透社週日引述兩名知情人士報導，規則草案已先送交 AI 公司，內容涵蓋三個方向：從事敏感密碼學工作的人員須取得政府核發的安全許可、限制商用 AI 找出密碼演算法弱點的能力，以及 NSA 要對重大破解成果擁有「先看權」，任何重要發現都得先讓國安",
+      "sourceId": "6c2b2188-a09c-4240-bddf-79c67a304057",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-6a3d6db8-2860-4543-82cd-00dbf1a63922",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "比特幣回彈至 4.69 萬鎂，恐懼指數續回落至 6、市場已情緒轉折",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T01:12:59.000Z",
+      "url": "https://www.blocktempo.com/bitcoin-bounce-back-46k-fear-index-6-market-turnaround/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "比特幣今（7）日亞洲早盤延續週末反彈，幣安報 46,174 美元（+7%），自上週低點 41,334 美元反彈 […] 〈 比特幣回彈至 4.69 萬鎂，恐懼指數續回落至 6、市場已情緒轉折 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 比特幣今（7）日亞洲早盤延續週末反彈，幣安報 46,174 美元（+7%），自上週低點 41,334 美元反彈逾 11%。恐懼指數續回落至 6，市場正從極度恐慌中逐步穩定。 （前情提要：比特幣浮虧逾 1,200 萬枚創 2019 年以來最高） （背景補充：比特幣 24 小時跌近 16%，最低探至 4.2 萬） 比特幣今（7）日在亞洲早盤延續週末反彈走勢，幣安現報 46,174 美元，24 小時漲幅達 7%。自上週六（5 日）低點 41,334 美元反彈逾 11%，恐懼與貪婪指數亦隨之回落至 6，市場情緒正從極度恐慌中逐步穩定。以太坊同步上漲，現報 1,430 美元，24 小時漲 7.2%。 強彈觸發：美股晶片賣壓蔓延與宏觀不確定性 上週五（4 日）美股受輝達可能延遲申報的訊息拖累，半導體指數暴跌 6.4%，那斯達克下跌 2.37%，S&P 500 回落 1.47%。同時美國 11 月就業報告顯示經濟減少 6,000 個職位，失業率維持在 4.0%，宏觀不確定性疊加科技賣壓，風險資產普遍承壓。比特幣上週最",
+      "sourceId": "6a3d6db8-2860-4543-82cd-00dbf1a63922",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-e739d705-0dd7-4fb7-9aad-650b5d86ab04",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "比特幣浮虧逾 1,200 萬枚創 2019 年以來最高",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T00:34:50.000Z",
+      "url": "https://www.blocktempo.com/glassnode-twelve-million-bitcoin-at-loss-deeper-than-ftx-bottom/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "Tether"
+      ],
+      "excerpt": "鏈上資料商 Glassnode 今天（12/7）凌晨在 X 指出，比特幣持有者承受的虧損壓力是 2019 年以 […] 〈 比特幣浮虧逾 1,200 萬枚創 2019 年以來最高 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 鏈上資料商 Glassnode 今天（12/7）凌晨在 X 指出，比特幣持有者承受的虧損壓力是 2019 年以來最重的一次。上週六（12/5）有超過 1,200 萬枚比特幣處於浮虧，比 2022 年 FTX 倒閉後的底部還多。Glassnode 提到，過去幾輪熊市的底部，都出現在過半流通量陷入虧損之後。比特幣今早已反彈到 4.6 萬美元，比週六低點高出一成多。 （前情提要：史上最大投降日：比特幣持有人一天認賠 40 億美元） （背景補充：比特幣反彈站回 4.4 萬美元：自 4.07 萬低點漲 8%） 重點摘要 12/5 逾 1,200 萬枚比特幣浮虧，約是流通量六成 Glassnode 稱持有者虧損程度是 2019 年以來最重 比特幣今早回到 4.6 萬美元，較週六低點漲約 12% 這則貼文在凌晨 3 時 16 分發出，開頭寫道：「比特幣持有者自 2019 年以來，從沒這麼痛過。」Glassnode 說，上週六處於虧損的比特幣超過 1,200 萬枚，「連 FTX 的底部都沒這麼糟」。 以 CoinGecko 目前約",
+      "sourceId": "e739d705-0dd7-4fb7-9aad-650b5d86ab04",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-3b0bebab-1355-4378-b07f-658e0124965c",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Lawsnote 爬蟲案二審無罪：爬取逾越容許範圍，為何仍未被認定「致生損害」？",
+      "source": "科技報橘 TechOrange",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T00:10:00.000Z",
+      "url": "https://techorange.com/2026/12/07/lawsnote-lawbank-crawler-acquittal/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "比價"
+      ],
+      "excerpt": "智慧財產及商業法院 12/3 撤銷一審有罪判決，經營法律資料庫 Lawsnote 的七法公司，以及兩位創辦人郭榮彥、謝復雅都改判無罪；一審判命賠償法源法律網經營者法源公司約 1.05 億元的附帶民事部分也遭駁回。根據法院新聞稿，二審認為，以爬蟲從法源法律網取得約 33 萬筆法規資料，已逾越法源容許的利用範圍，但卷內證據不足以證明這項行為「致生損害」。 郭榮彥宣判當天在臉書貼文中寫道：「輿情、比價、AI 的團隊都在問：用程式蒐集公開資料會不會坐牢？」二審並沒有說爬取公開資料一律合法，法院究竟從哪些面向判斷爬蟲是否造成損害？ 一審判 4 年、二審改判無罪：同一批爬蟲事實，結論差在兩個爭點 兩審認定的基本事實相同：謝復雅在 2018 至 2019 年間自行撰寫 6 支爬蟲程式，從法源法律網取得法規沿革、內容與附件，共 33 萬 1,524 筆電磁紀錄（以電子等方式製成、供電腦處理的資料），供七法的法學資料庫使用。法源在宣判後的聲明也強調這點。 臺灣新北地方法院在 2025 年 6 月作出一審判決，認為被告以同一個爬取行為，同時觸犯著作權法第 91 條第 2 項（意圖銷售而擅自重製）與刑法第 359 條，依想像競合從重論處，論以刑責較重的著作權法規定，判處郭榮彥有期徒刑 4 年、謝復雅 2 年，七法公司罰金 150 萬元。 一審指出，法源法律網的使用規範禁止以程式自動擷取內容，郭榮彥也曾註",
+      "sourceId": "3b0bebab-1355-4378-b07f-658e0124965c",
+      "matchedRule": "industry-ai-commerce,industry-platform-business"
+    },
+    {
+      "id": "softworld-api-56156d75-cb3f-4bc9-b48a-8d8f1b226a1e",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "索尼 PS4/PS5 游戏喜加一：《铲子骑士：口袋地牢》商店配置出错，导致可免费领取",
+      "source": "IT之家",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T22:42:59.000Z",
+      "url": "https://www.ithome.com/1/037/795.htm",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "游戏",
+        "PS4",
+        "PS5"
+      ],
+      "excerpt": "IT之家 12 月 7 日消息，据外媒 comicbook 报道，由于索尼“临时工”配置出错，导致《铲子骑士：口袋地牢（Shovel Knight Pocket Dungeon）》可以在 PS4/PS5 游戏商店通过一款附加游戏包免费领取， 目前已确认可以成功领取的地区包括美国、加拿大、巴西服，欧服及日服的玩家则无法领取 ，IT之家附游戏商品页（ https://store.playstation.com/en-us/product/UP2200-CUSA24212_00-0433492603549758 ）。 公开信息显示，本作是一款 Roguelike 益智游戏，PlayStation 版本定价为 19.99 美元 （IT之家注：现汇率约合 133.7 元人民币） ，游戏发售时在 Metacritic 拿到 84 分。PlayStation Store 有超过 100 条用户评价，平均为 4.31 星，满分 5 星，其中 67% 的评价给了满分， 尽管索尼之后可能会收回玩家通过这次免费下载取得的访问权限，不过这个过程至少需要花费几个月，玩家仍然有充足的时间可以把游戏打通。",
+      "sourceId": "56156d75-cb3f-4bc9-b48a-8d8f1b226a1e",
+      "matchedRule": "industry-game-platform"
+    },
     {
       "id": "softworld-api-google-news-e5d086349c6491791284",
       "origin": "monitoring",
@@ -49,6 +179,51 @@
       "sourceId": "google-news-e5d086349c6491791284",
       "matchedRule": "taiwan-payment-google-news",
       "publisherUrl": "https://www.ctee.com.tw/news/20261207700071-439901"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-bbae22d5d205edb59d88",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "統一發票千萬獎 316 張逾期沒人領，還有 24 張在等",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T17:53:15.000Z",
+      "url": "https://www.blocktempo.com/taiwan-receipt-lottery-ten-million-prize-unclaimed-twenty-four-tickets/",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "高",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "電子支付",
+        "台灣"
+      ],
+      "excerpt": "花 4 元付網路平台服務費，換回一張 1,000 萬元的統一發票。財政部賦稅署 12/3 公布的統計裡，這樣的 […] 〈 統一發票千萬獎 316 張逾期沒人領，還有 24 張在等 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 花 4 元付網路平台服務費，換回一張 1,000 萬元的統一發票。財政部賦稅署 12/3 公布的統計裡，這樣的千萬特別獎從 2011 年開辦以來共開出 1,319 張可領的中獎發票，999 人領走，算下來有 316 張過期沒人領。眼下還有 24 張千萬發票在等主人，最早的 4 張 2027 年 1 月 5 日到期。 （前情提要：財政部發票連續中獎「機率低到不可思議」：國稅局已啟動查核，區塊鏈能解決信任危機？） （背景補充：萊爾富百元發財卡抽台積電：226 萬整張股票只有 2 名） 重點摘要 千萬特別獎 94 期開出 1,319 張，999 人領走 9-10 月期最低一張是 4 元的網路平台服務費 目前 24 張待領，7-8 月期 4 張明年 1/5 截止 每兩個月開一次的統一發票，最大獎是 8 位數號碼全中的特別獎，獎金 1,000 萬元，單張發票的中獎機率是一億分之一。 財政部賦稅署 12/3 在新聞稿裡算了一筆總帳：從民國 100 年（2011 年）1-2 月期開辦，到今年 7-8 月期共 94 期。扣掉空白",
+      "sourceId": "rss-snapshot-bbae22d5d205edb59d88",
+      "matchedRule": "taiwan-payment-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-cfc66abf0e4d612d796c",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI 新創在 X 爆紅可以買：代理商起價 20 萬美元",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T17:12:45.000Z",
+      "url": "https://www.blocktempo.com/doomers-ai-agency-viral-startup-launches-price-doubles-two-months/",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "行銷",
+        "AI"
+      ],
+      "excerpt": "在 X 上看到 AI 新創的發表貼文一夜衝上千萬觀看，背後可能是一筆明碼標價的生意。專做 AI 發表會的行銷代 […] 〈 AI 新創在 X 爆紅可以買：代理商起價 20 萬美元 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 在 X 上看到 AI 新創的發表貼文一夜衝上千萬觀看，背後可能是一筆明碼標價的生意。專做 AI 發表會的行銷代理商 Doomers AI 在官網寫著發表會起價 20 萬美元，10 月的存檔頁面還寫著 10 萬美元，兩個月翻了一倍。它把 TypeSafe AI、Tavus 等公司的爆紅發表列為客戶案例，連創作者業配行情也公開。整理這門生意的部落格文章 12/5 登上 Hacker News。 （前情提要：Jev 決策模型號稱新架構，Modaic 實測底層很可能是阿里千問） （背景補充：上傳聊天紀錄，就能讓 AI 替你分手？原來是病毒行銷） 重點摘要 Doomers AI 發表會起價 20 萬美元，兩個月翻倍 TypeSafe 貼文先種給 80 到 100 個帳號 X 科技創作者業配每篇 250 到 1 萬美元以上 寫這篇文章的是 Tornike Onoprishvili。他在 12/5 於個人部落格發表〈你的注意力值 10 萬美元〉，點名四則最近在 X 上洗版的 AI 發表貼文。分別是 TypeSafe AI 的 J",
+      "sourceId": "rss-snapshot-cfc66abf0e4d612d796c",
+      "matchedRule": "industry-martech"
     },
     {
       "id": "softworld-api-google-news-9051e9c4bbb5dba18ea7",
@@ -73,6 +248,29 @@
       "sourceId": "google-news-9051e9c4bbb5dba18ea7",
       "matchedRule": "industry-martech",
       "publisherUrl": "https://money.udn.com/money/story/122331/9923714"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-67c0682414dec66cadb2",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "越級挑戰是常態，金融新創 Bayesline 憑「對事嚴格、對人溫和」心法在 AI 時代突圍",
+      "source": "TechNews 科技新報",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "url": "https://technews.tw/2026/12/07/innovation-leadership-ai-era/",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "新創",
+        "金融"
+      ],
+      "excerpt": "隨著人工智慧（AI）大幅提升小型團隊產出程式碼的速度，紐約金融科技新創 Bayesline 正將「快速決策」與 […]",
+      "sourceId": "rss-snapshot-67c0682414dec66cadb2",
+      "matchedRule": "industry-new-business"
     },
     {
       "id": "softworld-api-google-news-6f5b565b1d885ab47ca9",
@@ -123,6 +321,29 @@
       "publisherUrl": "https://news.ebc.net.tw/news/living/584222"
     },
     {
+      "id": "softworld-api-rss-snapshot-6215742e0c4333a82a27",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX",
+      "source": "IT之家",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T14:15:08.000Z",
+      "url": "https://www.ithome.com/1/037/781.htm",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "游戏",
+        "XBOX",
+        "PS5"
+      ],
+      "excerpt": "IT之家 12 月 6 日消息，解谜游戏《塔罗斯的法则》系列官方近日宣布，该系列的第三部将于 2027 年 3 月 11 日发售。 《塔罗斯的法则 3》今年 5 月首次公开时仅提及了 PC (Steam) 和 PS5 平台， 新预告确认其也将登陆 XBOX 。 IT之家注意到，《塔罗斯的法则 3》在 PC 端需要 64bit 处理器、Windows 11 (24H2) 操作系统、80GB 可用固态硬盘存储空间，详细配置要求如下： 最低配置： 处理器：4 核 CPU @ 2.5GHz，AMD Ryzen 5 或 Intel Core i3/i5； 内存：8GB RAM； 显卡：6GB VRAM，AMD Radeon RX 5700 或 NVIDIA GeForce GTX 1070 或 Intel Arc A580。 推荐配置： 处理器：6/8 核 CPU @ 3.0GHz，AMD Ryzen 7 或 Intel Core i5/i7； 内存：16GB RAM； 显卡：12+GB VRAM，AMD Radeon RX 7800XT 或 NVIDIA GeForce RTX 3080 或 Intel Arc B580。",
+      "sourceId": "rss-snapshot-6215742e0c4333a82a27",
+      "matchedRule": "industry-game-platform"
+    },
+    {
       "id": "softworld-api-google-news-e6518ed82ca583ff0e80",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -167,6 +388,70 @@
       "sourceId": "google-news-46879ce693441212b722",
       "matchedRule": "industry-game-platform",
       "publisherUrl": "https://gnn.gamer.com.tw/detail.php?sn=316258"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-3ddc771899a5ce23e15f",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Blizzard 創辦人 Mike Morhaime 線上訪問 分享二次創業理念與遊戲開發議題",
+      "source": "巴哈姆特 GNN",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T14:03:01.000Z",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=316258",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "遊戲",
+        "Blizzard"
+      ],
+      "excerpt": "Blizzard 前總裁暨共同創辦人、現任 Dreamhaven 聯合創辦人兼執行長的 Mike Morhaime，以及旗下開發團隊 Secret Door 工作室負責人 Chris Sigaty，週六應邀以線上方式參加了 2026 G-EIGHT 遊戲展的座談會，介紹開發中之 PC 回合制戰術 Roguelit....",
+      "sourceId": "rss-snapshot-3ddc771899a5ce23e15f",
+      "matchedRule": "industry-game-platform"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-bdf4b00158be254fc74a",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI is worth about $47,000 to your small business — unless it’s more than 8 years old",
+      "source": "Fortune",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "url": "https://fortune.com/2026/12/06/small-business-ai-revenue-jpmorganchase-institute-older-firms/",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "Stripe"
+      ],
+      "excerpt": "JPMorganChase Institute data on 124,000 small businesses shows that one of the oldest patterns in economics and technology is playing out again. Around the turn of the 20th century, American factory owners had a shiny new toy: the electric dynamo. Plenty of them did the obvious thing. They ripped out the giant steam engine, put a dynamo where it had been and left everything else alone. The plant stayed several stories high and stacked around the central power source, with belts running every machine at the same speed. Productivity barely moved. The payoff went to the factories that were rebuil",
+      "sourceId": "rss-snapshot-bdf4b00158be254fc74a",
+      "matchedRule": "international-fintech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-40e38141354aa296258c",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "全球最大盜版動漫網HiAnime主嫌遭越南判刑10年 逾百子站吸金1285萬美元",
+      "source": "4Gamers",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T13:53:23.000Z",
+      "url": "https://www.4gamers.com.tw/news/detail/83757/hianime-piracy-website-operator-sentenced-to-10-years-vietnam-12-85-million-usdt-ad-revenue",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "越南河內人民法院於 2026 年 12 月 2 日對全球規模最大的盜版影音網站 HiAnime 的營運集團作出判決，主嫌 Nguyen Dinh Minh Khoa 因侵犯著作權及洗錢罪，遭判處合計 10 年有期徒刑。 越南河內人民法院於 2026 年 12 月 2 日對全球規模最大的盜版影音網站 HiAnime 的營運集團作出判決，主嫌 Nguyen Dinh Minh Khoa 因侵犯著作權及洗錢罪，遭判處合計 10 年有期徒刑。 當地媒體根據檢方調查 ，該集團自 2019 年年中至 2026 年 3 月期間非法提供約 3 萬 3,500 部電影、電視節目及動畫，並透過網站廣告賺取 1,285 萬美元（約新台幣 4.24 億元）的加密貨幣收入。 越南檢方公布資訊顯示，HiAnime 犯罪集團曾經營超過 100 個盜版網站，旗下包括 HiAnime、AniWatch、Zoro、SFlix、MyFlixerz、9Anime 等平台，未經著作權人許可提供影音內容供使用者免費觀看。其中包含約 2 萬 6,000 部電影與電視節目，以及約 7,500 部動畫作品。 判決中，主嫌 Nguyen Dinh Minh Khoa 因著作權侵害罪被判處 2 年徒刑，洗錢罪則判處 8 年，合計 10 年。另外 3 名主要營運成員同樣涉及這兩項罪名，分別被判處 7 年 6 個月至 8 年 6 個月不等",
+      "sourceId": "rss-snapshot-40e38141354aa296258c",
+      "matchedRule": "stablecoin-core"
     },
     {
       "id": "softworld-api-rss-snapshot-2ddd40e680326aedb5c9",
@@ -523,7 +808,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-09d565542489087d01b6",
-      "matchedRule": "industry-ai-commerce"
+      "matchedRule": "industry-ai-commerce",
+      "publisherUrl": "https://www.cmoney.tw/forum/article/190620935"
     },
     {
       "id": "softworld-api-rss-snapshot-e8acda164e7a61dc51c1",
@@ -576,7 +862,8 @@
           "source": "鏡傳媒／鏡週刊",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDcVBHNGJHa1NvQ3BmQ3Z6Ylk4UlhwcjN2YTVOX293LTN0ME9XNFBLUERmM1ZsbnVWYWp6VGJQaFFTaGdfNW5LelRxQUxqSnFHSUt1WGRqRERWTHpzSnl5OWJ3dkg?oc=5"
         }
-      ]
+      ],
+      "publisherUrl": "https://tw.news.yahoo.com/%E5%8F%88%E6%9C%89%E6%96%B0%E8%A9%90%E9%A8%99%E6%89%8B%E6%B3%95-line%E8%A6%96%E8%A8%8A-%E9%80%99%E5%8A%9F%E8%83%BD-%E5%8D%83%E8%90%AC%E5%88%A5%E4%BA%82%E6%8C%89-%E7%B6%B2%E9%8A%80%E5%B8%B3%E5%AF%86-083400939.html"
     },
     {
       "id": "softworld-api-google-news-1f848a4a0bf599c6ab3c",
@@ -599,7 +886,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-1f848a4a0bf599c6ab3c",
-      "matchedRule": "industry-platform-business"
+      "matchedRule": "industry-platform-business",
+      "publisherUrl": "https://news.tvbs.com.tw/life/4061548"
     },
     {
       "id": "softworld-api-google-news-f1e05edbe3bb9f8cd101",
@@ -622,7 +910,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-f1e05edbe3bb9f8cd101",
-      "matchedRule": "industry-platform-business"
+      "matchedRule": "industry-platform-business",
+      "publisherUrl": "https://www.storm.mg/lifestyle/11188226"
     },
     {
       "id": "softworld-api-rss-snapshot-2fa5de35acdebe0e0b6a",
@@ -687,7 +976,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-6efd9016ea5c6da2697a",
-      "matchedRule": "industry-platform-business"
+      "matchedRule": "industry-platform-business",
+      "publisherUrl": "https://tw.news.yahoo.com/line-%E8%A6%96%E8%A8%8A1%E5%8A%9F%E8%83%BD-%E5%88%A5%E4%BA%82%E9%96%8B-%E8%AD%A6%E6%8F%AD%E8%A9%90%E9%A8%99%E6%89%8B%E6%B3%95-%E6%89%93%E9%96%8B%E5%B8%B3%E6%88%B6%E6%81%90%E8%A2%AB%E6%90%AC%E7%A9%BA-080810060.html"
     },
     {
       "id": "softworld-api-rss-snapshot-5508c608579b61892587",
@@ -753,7 +1043,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-28106c5ca9dac1e02c4c",
-      "matchedRule": "industry-platform-business"
+      "matchedRule": "industry-platform-business",
+      "publisherUrl": "https://www.ettoday.net/news/20261206/3284298.htm"
     },
     {
       "id": "softworld-api-rss-snapshot-f2f42419ebbb9bb9b128",
@@ -796,7 +1087,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-9649e77727eb756fa836",
-      "matchedRule": "industry-platform-business"
+      "matchedRule": "industry-platform-business",
+      "publisherUrl": "https://www.ettoday.net/news/20261206/3284254.htm"
     },
     {
       "id": "softworld-api-google-news-ce5484be31edbfb359e2",
@@ -824,7 +1116,8 @@
           "source": "NOWnews今日新聞",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxMzB6d2N2S081LUdhdVYyamtRMWJaU2p2bXZsWWxjX0hrWWtHNWtTU3prWE9TbXZuVjN1OU9ibEMzNDU2MTJ4aTl6RWpFbHpmZXfSAVJBVV95cUxQMTMwendjdktPNS1HYXVWMmprUTFiWlNqdm12bFlsY19Ia1lrRzVrU1N6a1hPU212blYzdTlPYmxDMzQ1NjEyeGk5ekVqRWx6ZmV3?oc=5"
         }
-      ]
+      ],
+      "publisherUrl": "https://www.nownews.com/news/6898616"
     },
     {
       "id": "softworld-api-rss-snapshot-02a69d22d53d6ccc9f7c",
@@ -867,7 +1160,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-3a8fd118facdabfbb1b1",
-      "matchedRule": "mobile-top-grossing-games"
+      "matchedRule": "mobile-top-grossing-games",
+      "publisherUrl": "https://www.chinatimes.com/realtimenews/20261206001876-260402"
     },
     {
       "id": "softworld-api-google-news-3cc158f0c6f0a924e696",
@@ -888,7 +1182,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-3cc158f0c6f0a924e696",
-      "matchedRule": "taiwan-payment-google-news"
+      "matchedRule": "taiwan-payment-google-news",
+      "publisherUrl": "https://news.ebc.net.tw/news/living/584151"
     },
     {
       "id": "softworld-api-google-news-1c87453515ca2cbb375a",
@@ -916,7 +1211,8 @@
           "source": "NOWnews今日新聞",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oZmlXZ3ZfSGp1VEVyWkl1Qzc5UHJiV004Sy1UQzd1QTZvQThYaE9NbWlmVlpFTnBocmw0UVgzMElVc0s2VjQ3d0dhRXnSAVJBVV95cUxNd3g2LTl2aHF5aUdSOEFZMXJzc0JOMkJ4ZThoelNpcjdkeFNIY2ljX0hSTzNwNTBzWkZPZGNXdjdzT0l1Z2VPTUNaTnU3a29MZUJR?oc=5"
         }
-      ]
+      ],
+      "publisherUrl": "https://www.nownews.com/amp/news/6898599"
     },
     {
       "id": "softworld-api-google-news-3a0780d6c0ccff7b06e6",
@@ -937,7 +1233,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-3a0780d6c0ccff7b06e6",
-      "matchedRule": "taiwan-payment-google-news"
+      "matchedRule": "taiwan-payment-google-news",
+      "publisherUrl": "https://www.ettoday.net/news/20261206/3284281.htm"
     },
     {
       "id": "softworld-api-google-news-18e559ee1a02a0f1e95b",
