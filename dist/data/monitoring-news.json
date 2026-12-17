@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.3.0",
-  "generatedAt": "2026-12-17T12:31:45.042347Z",
-  "syncedAt": "2026-12-17T12:56:04.615Z",
+  "generatedAt": "2026-12-17T16:58:12.039Z",
+  "syncedAt": "2026-12-17T18:24:24.844Z",
   "freshness": {
     "expectedSyncHours": 1,
     "syncWarningHours": 3,
@@ -10,24 +10,456 @@
   "watchlistVersion": "2026-10-02-complete-api-v4",
   "source": {
     "label": "智冠產業監測（完整 API）",
-    "totalItems": 2689,
-    "matchedItems": 2501,
+    "totalItems": 2626,
+    "matchedItems": 2440,
     "sources": [
       {
         "id": "softworld-api",
         "label": "智冠產業監測（完整 API）",
         "url": "https://softworld-monitoring-api.media-monitoring-worker.workers.dev/api/articles",
-        "totalItems": 2689,
-        "matchedItems": 2634,
-        "generatedAt": "2026-12-17T12:31:45.042347Z",
+        "totalItems": 2626,
+        "matchedItems": 2573,
+        "generatedAt": "2026-12-17T16:58:12.039Z",
         "range": {
-          "from": "2026-10-17",
-          "to": "2026-12-17"
+          "from": "2026-10-18",
+          "to": "2026-12-18"
         }
       }
     ]
   },
   "items": [
+    {
+      "id": "softworld-api-rss-snapshot-3c359d0436e419030f6d",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "山寨幣市值蒸發逾 1 兆美元！分析師：交易所一年淨賣出 4,000 億，幣安 8 成掉破 200 日線",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T16:55:20.000Z",
+      "url": "https://www.blocktempo.com/darkfost-altcoin-1-trillion-drawdown-400b-net-selling/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算"
+      ],
+      "excerpt": "CryptoQuant 分析師 Darkfost 在 12 月 18 日發文指出，本輪回調中，剔除比特幣與穩定 […] 〈 山寨幣市值蒸發逾 1 兆美元！分析師：交易所一年淨賣出 4,000 億，幣安 8 成掉破 200 日線 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 CryptoQuant 分析師 Darkfost 在 12 月 18 日發文指出，本輪回調中，剔除比特幣與穩定幣後的山寨幣總市值（Total2）已縮水逾 1 兆美元，回撤約 60%；截至 11 月下旬，交易所山寨幣一年累計淨賣出已超過 4,000 億美元。 （前情提要：CryptoQuant 分析師：山寨幣市場浮現復甦跡象，但斷言「山寨季」來臨為時過早） （背景補充：山寨幣交易量崩至 FTX 倒閉後最低，38%幣種逼近歷史底部） 加加密分析師 Darkfost（CryptoQuant 供稿作者）在 X 表示，這輪修正裡山寨幣受傷最重。他以 Total2（不含比特幣與穩定幣的山寨幣總市值）衡量，市值已蒸發逾 1 兆美元，相當於整個板塊回撤約 60%。 他同時提醒，交易熱絡不代表買盤強：回檔幅度這麼大時，賣壓往往主導成交。 幣安山寨交易占比仍高，八月幾乎寫下紀錄 Darkfost 指出，依他貼文當日的數據，幣安（Binance）上山寨幣（不含 ETH）約占總交易量 53.",
+      "sourceId": "rss-snapshot-3c359d0436e419030f6d",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-8173ff7fad7714efb73c",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Ethereum Price Analysis: Where to Next for ETH After Massive 11% Daily Surge?",
+      "source": "CryptoPotato",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T15:58:38.000Z",
+      "url": "https://cryptopotato.com/ethereum-price-analysis-where-to-next-for-eth-after-massive-11-daily-surge/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "Ethereum has rebounded toward $1.41K after another sell-off, but the recovery is approaching the upper boundary of a descending channel. Meanwhile, the spot market continues to show large-order activity during the decline, making the next reaction at resistance particularly significant. Ethereum Price Analysis: The Daily Chart On the daily timeframe, ETH remains within a descending […] Ethereum has rebounded toward $1.41K after another sell-off, but the recovery is approaching the upper boundary of a descending channel. Meanwhile, the spot market continues to show large-order activity during t",
+      "sourceId": "rss-snapshot-8173ff7fad7714efb73c",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-553cf125f6b190d3669d",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Bitcoin Price Analysis: Is BTC Out of the Woods After Surging Past $45K?",
+      "source": "CryptoPotato",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T15:30:21.000Z",
+      "url": "https://cryptopotato.com/bitcoin-price-analysis-is-btc-out-of-the-woods-after-surging-past-45k/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "Bitcoin has rebounded toward $45K after returning to the lower end of its recent consolidation range. The recovery comes as futures volume remains overheated, suggesting that volatility could persist while the market establishes its next direction. Bitcoin Price Analysis: The Daily Chart On the daily chart, Bitcoin remains in a broader downtrend following its sharp […] Bitcoin has rebounded toward $45K after returning to the lower end of its recent consolidation range. The recovery comes as futures volume remains overheated, suggesting that volatility could persist while the market establishes",
+      "sourceId": "rss-snapshot-553cf125f6b190d3669d",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-557d1555bed27bc50a9a",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "川普家族穩定幣 USD1 縮水逾 33 億美元，流通量只剩 20 億",
+      "source": "ABMedia 區塊鏈媒體",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:52:53.000Z",
+      "url": "https://abmedia.io/usd1-stablecoin-supply-falls-2-billion",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "美元穩定幣",
+        "USDC",
+        "PYUSD"
+      ],
+      "excerpt": "川普家族相關的美元穩定幣 USD1，流通量已經縮到約 20 億美元，比 2 月高點的近 54 億美元少了超過 […] 這篇文章 川普家族穩定幣 USD1 縮水逾 33 億美元，流通量只剩 20 億 最早出現於 鏈新聞 ABMedia 。 川普家族相關的美元穩定幣 USD1，流通量已經縮到約 20 億美元，比 2 月高點的近 54 億美元少了超過 33 億美元。光是最近一個月就減少約三分之一。同一段時間，規模第二大的穩定幣 USDC 幾乎沒有變動。 從高點減少 63%，最近一個月少了三分之一 根據 DefiLlama 數據 ，USD1 流通量在 2 月 11 日達到 53.9 億美元的高點，11 月 17 日剩 29.9 億美元，12 月 17 日再降到約 20 億美元，從高點算起減少 63%。目前 BNB Chain 上約有 9 億美元，以太坊約 5.5 億美元，Solana 約 5.1 億美元。 彭博 引用 CoinGecko 的統計，結果相近。對照其他穩定幣，USDC 一個月來從 694.5 億美元變成 691.6 億美元；Ripple 的 RLUSD 約 28.6 億美元，PayPal 的 PYUSD 約 25.3 億美元，兩者最近一個月都在成長，規模也都超過 USD1。 幣安高利活動退場，利率從 20% 降到 0.46% 彭博把縮水歸因於獎勵減少和競爭加劇。 Quartz ",
+      "sourceId": "rss-snapshot-557d1555bed27bc50a9a",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-3fbc2d71005d4e8ca675",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Chainalysis：加密失竊破百億美元，開源 AI 發布後攻擊變多",
+      "source": "ABMedia 區塊鏈媒體",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:52:45.000Z",
+      "url": "https://abmedia.io/chainalysis-2026-crypto-theft-open-weight-ai",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT",
+        "Tether"
+      ],
+      "excerpt": "區塊鏈分析公司 Chainalysis 12 月 17 日公布最新統計，2026 年 1 月到 12 月初，加 […] 這篇文章 Chainalysis：加密失竊破百億美元，開源 AI 發布後攻擊變多 最早出現於 鏈新聞 ABMedia 。 區塊鏈分析公司 Chainalysis 12 月 17 日公布最新統計，2026 年 1 月到 12 月初，加密產業遭竊超過 100 億美元，是 2025 年全年 43.4 億美元的兩倍以上，創下紀錄。疑似與北韓有關的駭客拿走近 80 億美元，占駭客攻擊損失的 86%。報告也指出，開放權重 AI 模型發布之後，針對程式漏洞的攻擊跟著增加。 幣安一案占 65%，個人錢包損失 13 億美元 根據 Chainalysis 報告 ，10 月底的幣安遭駭損失 64 億美元，約占全年 65%。就算扣掉幣安案和 2025 年的 Bybit 案，2026 年的損失仍比前一年多出超過 5 億美元。 服務商遭駭超過 350 起，是 2021 年開始統計以來最多，損失近 90 億美元。個人錢包遭竊則超過 13 億美元，受害者群組接近 10.5 萬個，比前一年增加近 9%。Chainalysis 說這是下限，因為不是每一起都會被發現或通報。 各家統計的範圍不同，數字會有落差。鏈新聞先前報導， CertiK 的年度統計是 96.2 億美元 ，TRM Labs 則估近 9",
+      "sourceId": "rss-snapshot-3fbc2d71005d4e8ca675",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-d9442380468480d5234e",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Lutnick says Nvidia chip licences were cleared despite internal objections",
+      "source": "The Next Web",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:33:02.000Z",
+      "url": "https://thenextweb.com/news/senators-lutnick-nvidia-chip-smuggling-hearing",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "commerce"
+      ],
+      "excerpt": "US Commerce Secretary Howard Lutnick told the Senate Banking Committee today that export licences for Nvidia’s AI chips were approved despite objections from the Bureau of Industry and Security, its own export-control arm. “Look, smuggling happens,” Lutnick told senators questioning him over how restricted chips reached China. He also said he had never spoken with [&hellip;] This story continues at The Next Web",
+      "sourceId": "rss-snapshot-d9442380468480d5234e",
+      "matchedRule": "industry-ai-commerce"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-9da56b51bba2653d664f",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "散戶不敢大買? 今日上市櫃融資增加61.57億元",
+      "source": "自由電子報 財經",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:26:34.000Z",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5676317",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "合作",
+        "蘋果"
+      ],
+      "excerpt": "受惠川習會談開放更多晶片出口，以及蘋果、美光合作利多，費城半導體指數昨日強彈5.99%，台股多頭反撲，加權指數今日開高走高，收盤大漲1400.71點，收復38000點大關...…",
+      "sourceId": "rss-snapshot-9da56b51bba2653d664f",
+      "matchedRule": "industry-platform-business"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-f26b5ed25235b8f3a27f",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "彭博：10 年期美債殖利率逼近 5%，安全資產的高報酬壓過不生息的比特幣",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:22:37.000Z",
+      "url": "https://www.blocktempo.com/bloomberg-bitcoin-treasury-yields-near-5-percent/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算"
+      ],
+      "excerpt": "彭博分析指出，10 年期美債殖利率逼近 5%、美元接近一年多來高點，正削弱不生息的比特幣吸引力。比特幣今年累計 […] 〈 彭博：10 年期美債殖利率逼近 5%，安全資產的高報酬壓過不生息的比特幣 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 彭博分析指出，10 年期美債殖利率逼近 5%、美元接近一年多來高點，正削弱不生息的比特幣吸引力。比特幣今年累計下跌近 50% 至約 45,500 美元。Wave Digital Assets 主管警告，若聯準會緊縮延續至 2027 年底，12 月低點可能只是數月下跌的第一階段，而非底部。 （前情提要：比特幣血崩失守45055鎂！以太坊暴跌5.7%、恐懼指數5極度恐慌持續探底） （背景補充：PCE 偏軟救不了比特幣！公債殖利率不降，BTC 衝 85,500 後全回吐） 彭博於 12 月 17 日分析，隨著 10 年期美債殖利率逼近 5%、美元接近一年多來最高水準，比特幣正面對一項老問題：本身不產生利息。高收益、低風險資產變強之後，這檔全球最大加密貨幣的投資吸引力被進一步削弱。經過一年重挫，過去讓人願意忽略不生息的大幅資本利得，也看起來愈來愈遠。 報導寫道，比特幣今年累計下跌近 50%，來到約 45,500 美元。同樣不生息的黃金同期約跌 14%。目前 10 年期美國通膨保值公債（TIPS）殖利率接近",
+      "sourceId": "rss-snapshot-f26b5ed25235b8f3a27f",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-c7609cb48e94bf76735f",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Klover brings BNPL beyond the checkout page",
+      "source": "Finextra",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "url": "https://www.finextra.com/pressarticle/111993/klover-brings-bnpl-beyond-the-checkout-page?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "BNPL"
+      ],
+      "excerpt": "Klover Holdings, Inc. (“Klover”), a financial technology company focused on helping consumers manage their everyday finances, today announced plans to launch Dap (Divide Any Purchase), a new buy now, pay later (“BNPL”) platform designed to give consumers greater flexibility and visibility into how they pay for everyday purchases.",
+      "sourceId": "rss-snapshot-c7609cb48e94bf76735f",
+      "matchedRule": "international-fintech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-4084dfdd31013f5ed1f3",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Holiday Fraud Goes Far Beyond Black Friday and Cyber Monday",
+      "source": "Payments Journal",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "url": "https://www.paymentsjournal.com/holiday-fraud-goes-far-beyond-black-friday-and-cyber-monday/",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "visa"
+      ],
+      "excerpt": "For many, the day after Thanksgiving is the green light to start holiday shopping—whether that means waiting in long lines outside stores or rushing to click on a promotion the moment it becomes available. But alongside heightened spending and bargain hunting, fraud has become an unwelcome mainstay of the holiday season. In the lead-up to […] The post Holiday Fraud Goes Far Beyond Black Friday and Cyber Monday appeared first on PaymentsJournal . For many, the day after Thanksgiving is the green light to start holiday shopping—whether that means waiting in long lines outside stores or rushing t",
+      "sourceId": "rss-snapshot-4084dfdd31013f5ed1f3",
+      "matchedRule": "international-fintech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-f2b1445510d0834cca84",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "彭博：CZ 把 20 億美元 USD1 換成比特幣等資產",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T13:59:51.000Z",
+      "url": "https://www.blocktempo.com/bloomberg-cz-spokesperson-usd1-bitcoin/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "美元穩定幣",
+        "RLUSD",
+        "Circle"
+      ],
+      "excerpt": "彭博引述發言人報導，幣安創辦人 CZ 已把從 MGX 取得的 20 億美元 USD1 換成比特幣和其他資產，換 […] 〈 彭博：CZ 把 20 億美元 USD1 換成比特幣等資產 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 彭博引述發言人報導，幣安創辦人 CZ 已把從 MGX 取得的 20 億美元 USD1 換成比特幣和其他資產，換倉發生在這款穩定幣近期下滑之前。 （前情提要：CZ：過去一個月已「花光所有穩定幣」定投買進比特幣） （背景補充：Circle 股東告川普！控 WLFI 兩筆阿聯交易違憲：5 億美元賣股、20 億美元 USD1 結算幣安投資） 彭博於 12 月 17 日報導，引述發言人指出，幣安創辦人趙長鵬（CZ）把從阿布達比投資機構 MGX 取得的 20 億美元 USD1，換成比特幣和其他資產。這筆換倉發生在川普家族相關穩定幣 USD1 近期下滑之前。 同一晚，X 上也出現相同金額的轉述。帳號 Whale Insider 在台北時間晚間 9 時 2 分寫道，CZ 處置 20 億美元 USD1，並投入比特幣等資產，文末標出發言人。Ash Crypto 稍後說，X 上有多則這類說法。CZ 本人當天沒有針對這個金額發文。 這 20 億美元 USD1 來自 MGX 投資幣安 MGX 在 2025 年以 20 億美元入股幣安，交割",
+      "sourceId": "rss-snapshot-f2b1445510d0834cca84",
+      "matchedRule": "stablecoin-core,stablecoin-circle"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-d2e702147a4396157594",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Paystand unlocks commercial stablecoin adoption across B2B payment network",
+      "source": "Finextra",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T13:27:00.000Z",
+      "url": "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "stablecoin"
+      ],
+      "excerpt": "Paystand, the world's leading agentic B2B payments network, today announced the launch of an Operating Account powered by its own stablecoin, USDb, for more than 1,000 enterprise companies moving over $10 billion annually.",
+      "sourceId": "rss-snapshot-d2e702147a4396157594",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-bdcb7b23c9d0d78dcaa5",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Visa Agentic Ready programme across Cemea",
+      "source": "Finextra",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T13:24:00.000Z",
+      "url": "https://www.finextra.com/pressarticle/111999/visa-agentic-ready-programme-across-cemea?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "visa"
+      ],
+      "excerpt": "Visa, a world leader in digital payments, today announced the expansion of the Visa Agentic Ready program to the acceptance ecosystem in the Central and Eastern Europe, the Middle East, and Africa (CEMEA) region.",
+      "sourceId": "rss-snapshot-bdcb7b23c9d0d78dcaa5",
+      "matchedRule": "international-fintech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-fbcbba65ddd27dfbd352",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "太容易令人上癮！歐盟重罰 TikTok 近20億歐元",
+      "source": "經濟日報 產經國際",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T13:11:39.000Z",
+      "url": "https://money.udn.com/money/story/5599/9947104",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "功能",
+        "TikTok"
+      ],
+      "excerpt": "歐盟17日祭出對數位平台迄今最高額罰款，重罰TikTok 19.1億歐元（20.4億美元）。理由是TikTok應用程式的無限捲動及自動播放等功能，過度容易令人上癮，必須修改。如果TikTok的母公司字節跳動未能在明年5月底前修正，將面臨歐盟執委會按日開罰的風險。",
+      "sourceId": "rss-snapshot-fbcbba65ddd27dfbd352",
+      "matchedRule": "industry-platform-business"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-6f8f3d2050873b40e068",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "不是能力差、不是沒達標：職場最吃虧的是不懂「這件事」",
+      "source": "遠見雜誌",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T13:05:00.000Z",
+      "url": "https://www.gvm.com.tw/article/135329",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "發展",
+        "LINE"
+      ],
+      "excerpt": "為什麼事情都是我做，功勞卻是別人的？為什麼能力普通的人比我更容易被主管重用？為什麼每次升遷都差臨門一腳？你可以不玩職場政治，但你不懂，別人就會拿它來玩你。看懂專業以外的「職場政治學」，就是決定職涯發展的關鍵。（本文節錄自《職場政治學》一書，作者：盧世安／商周出版。）在不同的組織裡，潛規則有無數的具體形態，但它們往往可以歸到5個主要的類型。辨識類型，讓你能在新的環境裡更快認出潛規則的存在，而不是要一個一個踩過去才知道它們在哪裡。一、服從型潛規則超越正式職責的服從，被框架成忠誠的展現這是最常見的一種，核心是「對權威的服從，需要超越正式職責的邊界」。你應該收過這種訊息：晚上九點，主管LINE你問一個",
+      "sourceId": "rss-snapshot-6f8f3d2050873b40e068",
+      "matchedRule": "industry-platform-business"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-64a15599317f15a54a59",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Exclusive: Circle cofounder’s startup Catena hires first CFO to help build a bank for AI agents",
+      "source": "Fortune",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T13:00:48.000Z",
+      "url": "https://fortune.com/2026/12/17/exclusive-circle-cofounder-startup-catena-hires-first-cfo-build-bank-ai-agents/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "stablecoin",
+        "Circle"
+      ],
+      "excerpt": "Betsabe Botaitis, previously CFO at P2P.org and Hedera, will lead finance and treasury at the AI-agent finance startup, which has raised $48 million. Good morning. Catena, a startup building a financial institution for AI agents and the businesses that use them, has hired Betsabe Botaitis as its first chief financial officer. Founded in 2022, the company is led by CEO Sean Neville, a cofounder of stablecoin giant Circle. Catena is built on the belief that AI agents will execute most future financial transactions, Neville told me. The company has announced $48 million in financing from investor",
+      "sourceId": "rss-snapshot-64a15599317f15a54a59",
+      "matchedRule": "stablecoin-core,stablecoin-circle"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-806fb62c8039e6c771d5",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "ZONE Wallet 停業三天後遭搜索！負責人涉吸金 9.3 億、已出境",
+      "source": "ABMedia 區塊鏈媒體",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T12:55:27.000Z",
+      "url": "https://abmedia.io/zone-wallet-raid-illegal-fundraising",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "台灣加密貨幣交易所 ZONE Wallet 宣布停業三天後，營運商拓荒數碼遭檢調搜索。根據 《聯合報》報導，台 […] 這篇文章 ZONE Wallet 停業三天後遭搜索！負責人涉吸金 9.3 億、已出境 最早出現於 鏈新聞 ABMedia 。 台灣加密貨幣交易所 ZONE Wallet 宣布停業三天後，營運商拓荒數碼遭檢調搜索。根據 《聯合報》報導 ，台北地檢署 12 月 17 日指揮調查局兵分 24 路，搜索香港商鎔耀諮詢顧問、拓荒數碼與拓荒資本三家公司，約談 12 人。檢調認為三家公司都由陳鵬宇實質掌控，鎔耀涉嫌違反《銀行法》吸金 9.3 億餘元，陳鵬宇已經出境。ZONE Wallet 用戶的提領期限仍是 12 月 21 日中午 12 時。 檢調兵分 24 路搜索，12 人遭約談 這次被約談的是鎔耀在台北、台中的 3 名業務組長和 9 名業務人員，17 日晚間陸續移送北檢複訊。檢調初步統計，鎔耀從 2019 年到 2026 年 3 月違法吸金 9.3 億餘元，至少有 280 人受害。鎔耀沒有在台灣登記，另涉違反《公司法》。 三立新聞網報導 ，陳鵬宇自稱是鎔耀的在台負責人，早已出境，至今沒有回台。全案仍在偵辦，檢調的說法還沒有經過法院認定。 從黃金賣到泰達幣，標榜保本高報酬 檢方查出，鎔耀 2019 年推出黃金投資方案，宣稱在香港買進黃金，重新熔鑄後賺取價差。投資人每單位出資 ",
+      "sourceId": "rss-snapshot-806fb62c8039e6c771d5",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-9fcc9fdc62cafbef2ce3",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "CZ 回覆網友：我持有的 BNB 美元價值遠高於 BTC",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T12:31:58.000Z",
+      "url": "https://www.blocktempo.com/cz-holds-more-bnb-than-btc-in-dollar-value/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算"
+      ],
+      "excerpt": "幣安創辦人趙長鵬（CZ）於 12 月 17 日在 X 回覆網友，表示兩者並不相同，自己持有的 BNB 以美元價 […] 〈 CZ 回覆網友：我持有的 BNB 美元價值遠高於 BTC 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 幣安創辦人趙長鵬（CZ）於 12 月 17 日在 X 回覆網友，表示兩者並不相同，自己持有的 BNB 以美元價值計遠高於 BTC。 （前情提要：趙長鵬(CZ)首度公開個人持倉：98.5%為幣安BNB、僅有1.3%是比特幣） （背景補充：CZ：過去一個月已「花光所有穩定幣」定投買進比特幣） 幣安創辦人趙長鵬（CZ）於台北時間 12 月 17 日晚間 8 時，在 X回覆網友 Ben Todar。對方希望他對 BNB 也能像對比特幣那樣執著，CZ 回說兩者並不相同，自己持有的 BNB 以美元價值計遠多於 BTC，並附上笑臉。 這句話把發文焦點和個人持倉拆開。他沒有公布 BNB 或 BTC 的枚數，也沒有給出美元金額。回覆很短，重點只落在兩邊持倉的美元價值並不一樣，而且 BNB 這一側比較大。 這則回覆從 2018 年比特幣舊帖談起 帳號 TCryptochicks 在台北時間 12 月 17 日清晨，引用 CZ 2018 年 12 月 18 日的舊帖，並寫道當時比特幣約在 3,700 美元。舊帖寫著會把這則留作日後參考",
+      "sourceId": "rss-snapshot-9fcc9fdc62cafbef2ce3",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-3a78d481685f1ce1576d",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《ROBLOX》熱門射擊遊戲《RIVALS》入選 2027 電競國家盃",
+      "source": "巴哈姆特 GNN",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T12:09:47.000Z",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317041",
+      "topic": "遊戲產業",
+      "reportGroup": "industry-new-games",
+      "priority": "中",
+      "tags": [
+        "市場新遊",
+        "重點遊戲",
+        "Roblox"
+      ],
+      "excerpt": "電競基金會（the Esports Foundation）今日宣布與《ROBLOX》合作，將《ROBLOX》平台上射擊遊戲《RIVALS》納入 2027 年電競國家盃（Esports Nations Cup，ENC）的比賽項目。 官方指出，《RIVALS》將與其....",
+      "sourceId": "rss-snapshot-3a78d481685f1ce1576d",
+      "matchedRule": "mobile-top-grossing-games"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-c88c70390cfb725c922e",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "免費入場《真珠美人魚》台北華山快閃店搶先看 新品人魚公主周邊同步開賣",
+      "source": "4Gamers",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T12:02:09.000Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84055/mermaid-melody-pichi-pichi-pitch-pop-up-store",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "高",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "刷卡",
+        "台北"
+      ],
+      "excerpt": "陪伴無數人度過童年的《真珠美人魚》回來了！由回歸線娛樂與優視傳播（MOMO親子台）共同主辦的《真珠美人魚》快閃店將於 12 月 18 日至 2027 年 4 月 6 日在華山 1914 文化創意產業園區中 5B 鍋爐室登場，免費入場。 陪伴無數人度過童年的《真珠美人魚》回來了！由回歸線娛樂與優視傳播（MOMO親子台）共同主辦的《真珠美人魚》快閃店將於 12 月 18 日至 2027 年 4 月 6 日在華山 1914 文化創意產業園區中 5B 鍋爐室登場，免費入場。 超好拍角色佈景 粉色珍珠的露亞、水色珍珠的波音、碧色珍珠的莉娜，再加上黃色珍珠的可可、紫色珍珠的香蓮、深藍色珍珠的諾葳爾與橘色珍珠的沙羅+星羅，八位人魚公主在主牆上一字排開，正中間還有巨型粉紅貝殼變身器氣偶，像是從海底宮殿直接搬上岸，站在變身器旁就能和公主們同框。 翻開門簾後，就會走進湛藍的海洋風格走廊，從露亞第一次變身，到公主們同台合唱，走廊兩側掛滿動畫經典截圖，每一幕都是當年追劇的心跳瞬間。 喜歡反派危險魅力的粉絲別錯過！深色調的黑暗系反派牆以及橘色反派剪影屏風，把讓公主們陷入苦戰的反派們搬到眼前，和他們一起拍出帥氣的合照吧！ 店內更展示人魚公主變身服裝立牌，畫上荷葉邊、蝴蝶結與緞帶等服裝細節都能一覽無遺，找出你最想穿上的那一套，也別忘了和背後的阿克安・雷芝娜女神一起入鏡！ 本次快閃店特別推出兩款上光 A3 海報，",
+      "sourceId": "rss-snapshot-c88c70390cfb725c922e",
+      "matchedRule": "taiwan-payment-core"
+    },
     {
       "id": "softworld-api-google-news-0a372c60055f49599ac4",
       "origin": "monitoring",
@@ -48,6 +480,27 @@
       "sourceId": "google-news-0a372c60055f49599ac4",
       "matchedRule": "stablecoin-core",
       "publisherUrl": "https://news.cnyes.com/news/id/6697134"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-b59f7b8625477a3850c9",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "歐盟第 22 輪對俄制裁：首度全面封鎖吉爾吉斯加密平台，鎖定 A7",
+      "source": "ABMedia 區塊鏈媒體",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T11:18:33.000Z",
+      "url": "https://abmedia.io/eu-22nd-russia-sanctions-crypto-kyrgyzstan-a7",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "歐盟理事會 12 月 17 日通過第 22 輪對俄制裁，加密貨幣是金融措施的重點之一。根據歐盟理事會新聞稿，歐 […] 這篇文章 歐盟第 22 輪對俄制裁：首度全面封鎖吉爾吉斯加密平台，鎖定 A7 最早出現於 鏈新聞 ABMedia 。 歐盟理事會 12 月 17 日通過第 22 輪對俄制裁，加密貨幣是金融措施的重點之一。根據 歐盟理事會新聞稿 ，歐盟首次啟用「加密反規避工具」，對象是吉爾吉斯；另外也把多國的加密業者、平台與錢包列入制裁，多數和俄羅斯支付網路 A7 有關。 反規避工具第一次啟用，對象是整個國家 歐盟說明，多份公開報告指出，吉爾吉斯已經成為利用加密資產規避歐盟制裁的國際樞紐，因此啟用這項工具。 Cointelegraph 報導 指出，具體做法是禁止與吉爾吉斯的加密平台交易。 這和過去的制裁方式不同。先前歐盟對第三國的加密平台是一家一家點名，第 21 輪也列過吉爾吉斯的個別平台；業者換個名稱或另設公司，就可能繞過名單。改成以國家為範圍後，歐盟業者要檢查的是交易對手所在地，不只是名單上有沒有這家公司。 吉爾吉斯在 A7 的資金路線上早就出現過。鏈新聞先前報導， A7 在 2025 年有六個月經手超過 100 億美元 USDT ，其中向香港公司買幣的資金，就是先經吉爾吉斯轉手。 A7 相關業者遍及 11 個國家和地區，新標準擴大打擊面 歐盟這次點名的相關實體分布在俄羅斯、阿",
+      "sourceId": "rss-snapshot-b59f7b8625477a3850c9",
+      "matchedRule": "stablecoin-core"
     },
     {
       "id": "softworld-api-google-news-a9cfae9c9418e3d65f6c",
@@ -71,6 +524,13 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-a9cfae9c9418e3d65f6c",
       "matchedRule": "competitor-global-game,competitor-game-event,industry-game-ip",
+      "relatedSources": [
+        {
+          "title": "米哈游申请注册“61 号行动组”等多个商标，指向虚幻 5 硬核写实射击预研游戏项目",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/709.htm"
+        }
+      ],
       "publisherUrl": "https://www.ithome.com/1/043/709.htm"
     },
     {
@@ -96,6 +556,27 @@
       "publisherUrl": "https://www.mirrormedia.mg/story/20261217-178fin-190031"
     },
     {
+      "id": "softworld-api-rss-snapshot-9303e05ee9c54f3fbcab",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "迎戰深淵君主 《失落的方舟》卡札羅斯襲擊戰「第 4 幕」與「終幕」正式開放",
+      "source": "巴哈姆特 GNN",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T10:49:50.000Z",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317037",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "樂意傳播"
+      ],
+      "excerpt": "樂意傳播旗下線上遊戲《失落的方舟：LOST ARK》今（17）日重大版本更新，直指故事核心，卡札羅斯襲擊戰「第 4 幕」與「終幕」同步登場。玩家將深入深淵之城，與深淵君主卡札羅斯展開決定世界秩序的最終交鋒。伴隨改版推出，混沌守護者「克拉提奧斯」討伐戰、充滿節慶氣息「冬夜造型禮包」等同步上線。 ....",
+      "sourceId": "rss-snapshot-9303e05ee9c54f3fbcab",
+      "matchedRule": "competitor-brand"
+    },
+    {
       "id": "softworld-api-google-news-803b796eaf2932fd912a",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -116,6 +597,50 @@
       "sourceId": "google-news-803b796eaf2932fd912a",
       "matchedRule": "taiwan-payment-google-news",
       "publisherUrl": "https://today.line.me/tw/v3/article/Vx6nOP2"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-8ac47bb53dbe80764016",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《DJMAX RESPECT V》新原創 DLC 系列「V STAGE」上線 以偶像競演為主題",
+      "source": "巴哈姆特 GNN",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T10:45:32.000Z",
+      "url": "https://gnn.gamer.com.tw/detail.php?sn=317036",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "遊戲",
+        "NEOWIZ"
+      ],
+      "excerpt": "韓國遊戲公司 NEOWIZ 今（17）日宣布，旗下音樂節奏遊戲《DJMAX RESPECT V》正式推出全新原創 DLC 系列「V STAGE」首款內容包，將以「偶像競演」為主題，結合全新樂曲、角色劇情及精彩背景影像，期望為全球玩家帶來耳目一新的音樂遊戲體驗。 全新....",
+      "sourceId": "rss-snapshot-8ac47bb53dbe80764016",
+      "matchedRule": "competitor-global-game,industry-game-platform"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-d94ea7775b0b2f3cc752",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "終究得屈服的《達人退魔師才不會屈服於觸手妖魔》紳士RPG登Steam",
+      "source": "4Gamers",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T10:43:19.000Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84053/-adept-exorcist-wont-submit-to-tentacle-demon-steam-page-released",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "RPG",
+        "預計"
+      ],
+      "excerpt": "在 DL 站銷量達 1.3 萬套、日本同人社團 けーわいけーわい 開發的紳士戰敗 RPG《達人退魔師才不會屈服於觸手妖魔》預計 2027 年由 072 Projet 在 Steam 平台推出，商店頁面今日開張。 在 DL 站銷量達 1.3 萬套、日本同人社團 けーわいけーわい 開發的紳士戰敗 RPG《達人退魔師才不會屈服於觸手妖魔》預計 2027 年由 072 Projet 在 Steam 平台推出，商店頁面今日開張。 故事講述出身於四大退魔師家族之一的女主角「桐生一華」，從母親手中繼承了桐生第十八代家主。為了守護家族的名聲，他必須奔走於城市各處接受退魔委託，討伐危害人類的妖魔。然而，被稱為茨鬼的妖魔已經在暗中蠢蠢欲動、策劃邪惡陰謀。 遊戲採用回合制指令戰鬥，玩家可以透過敵人的行動預告，提前判斷對手的攻擊方式，利用不同技能進行應對。一華也能透過「納刀」蓄積力量，以暫時提高受到的傷害為代價，大幅強化下一回合的物理攻擊威力。 由於退魔師的服裝防具「靈裝具」由靈力構成，一旦一華的力量被魔物吸收殆盡，靈裝具就會消失，並且靈力充沛的肉體也會被妖魔肆意玩弄。 戰鬥系統對應的當然就是服裝破壞、拘束、QTE 與特殊狀態等機制，角色立繪也會根據當下的戰鬥狀況產生變化。 但如同遊戲標題，一華不會輕易屈服。當受到妖魔 H 攻擊，女主角會逐漸累積「快樂程度」，上升到極限時就會達到高潮。雖然代價是一回合無法",
+      "sourceId": "rss-snapshot-d94ea7775b0b2f3cc752",
+      "matchedRule": "industry-game-release"
     },
     {
       "id": "softworld-api-google-news-c62947590f5185935ec4",
@@ -700,7 +1225,8 @@
           "source": "PChome新聞",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1d4OGxac2ZfS0U4WVZKRmZVX182Z0hDbzVKQWJ6eGVXLXk2eUlUOXU3LTdEWnNJNGxNbEZqWDFuX1A0YTFRVUZnLURwNGdEeWlhSXAzUTNUMXBSc3U0a1pWaW13Z3o5TXpYdFVpRnhtTnRNejk1UzVLXzd4MDdSbkdOWVVyd3A4aGg2bg?oc=5"
         }
-      ]
+      ],
+      "publisherUrl": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/271343"
     },
     {
       "id": "softworld-api-rss-snapshot-0882940e7bbd20a3c131",
@@ -812,7 +1338,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-fe678f39357da29b2c62",
-      "matchedRule": "industry-martech"
+      "matchedRule": "industry-martech",
+      "publisherUrl": "https://tw.news.yahoo.com/apple%E8%AD%A6%E7%A4%BA%E4%BD%A0%E8%A2%AB%E5%88%B79%E8%90%AC%E9%82%84%E8%A6%81%E5%8A%A0line%E5%8F%96%E6%B6%88-%E5%85%A7%E6%94%BF%E9%83%A8%E6%9B%9D%E5%85%89%E6%9C%80%E6%96%B0%E8%A9%90%E9%A8%99%E6%89%8B%E6%B3%95-090508500.html"
     },
     {
       "id": "softworld-api-google-news-1349da7473a0b4200907",
@@ -835,7 +1362,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-1349da7473a0b4200907",
-      "matchedRule": "industry-martech"
+      "matchedRule": "industry-martech",
+      "publisherUrl": "https://www.taisounds.com/news/content/96/315844"
     },
     {
       "id": "softworld-api-google-news-47172fdf9c94b2de0a7d",
@@ -858,7 +1386,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-47172fdf9c94b2de0a7d",
-      "matchedRule": "industry-ai-commerce"
+      "matchedRule": "industry-ai-commerce",
+      "publisherUrl": "https://www.bnext.com.tw/article/93551/meta-muse-ai-agent-coupang-shopee-momo"
     },
     {
       "id": "softworld-api-google-news-2174649088812ca5c61c",
@@ -880,7 +1409,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-2174649088812ca5c61c",
-      "matchedRule": "industry-game-release"
+      "matchedRule": "industry-game-release",
+      "publisherUrl": "https://app.mycard520.com.tw/news-%E7%89%8C%E7%B5%84%E6%A7%8B%E7%AF%89%E9%A1%9E-roguelite-rpg-nintendo-switch%E3%80%8A%E6%9D%B1%E4%BA%AC%E5%A5%B3%E6%AD%A6%E7%A5%9E%E3%80%8B%E4%B8%AD%E6%96%87%E7%89%88%E7%A2%BA%E5%AE%9A/"
     },
     {
       "id": "softworld-api-rss-snapshot-3e4c539cbf0c5c98a6f1",
@@ -972,7 +1502,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-3fb02028b3935c6e5d5d",
-      "matchedRule": "industry-platform-business,industry-martech"
+      "matchedRule": "industry-platform-business,industry-martech",
+      "publisherUrl": "https://today.line.me/tw/v3/article/MLGQ0xD"
     },
     {
       "id": "softworld-api-google-news-1957105de7243435d696",
@@ -1002,7 +1533,8 @@
           "source": "上報",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMTnYyemhUWm1GMnpET3BMNTY1V0lxa1BoUklGRnJiaWI3Rk9uS0NnUDB1S3BacUhReHpvenlDLVUxeW5iLUpYZjJldDhvTjVQZTdrODFTcHFVTG9TdUlKeVpR?oc=5"
         }
-      ]
+      ],
+      "publisherUrl": "https://tw.news.yahoo.com/2026%E5%8F%B0%E4%BA%BA%E6%9C%80%E6%84%9B%E7%94%A8%E9%80%9A%E8%A8%8A%E8%BB%9F%E9%AB%94-%E7%A4%BE%E7%BE%A4%E5%87%BA%E7%88%90-line%E5%B1%85%E5%86%A0-threads%E4%BA%BA%E6%B0%A3%E7%BF%BB%E5%80%8D-082300889.html"
     },
     {
       "id": "softworld-api-rss-snapshot-3b16e92423941306dab4",
@@ -1091,7 +1623,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-3f622e1256b8fa3dea49",
-      "matchedRule": "industry-ai-commerce"
+      "matchedRule": "industry-ai-commerce",
+      "publisherUrl": "https://www.cmoney.tw/forum/article/191770949"
     },
     {
       "id": "softworld-api-google-news-13b483c8fc8a2f749659",
@@ -1111,7 +1644,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-13b483c8fc8a2f749659",
-      "matchedRule": "stablecoin-core"
+      "matchedRule": "stablecoin-core",
+      "publisherUrl": "https://news.cnyes.com/news/id/6696724"
     },
     {
       "id": "softworld-api-rss-snapshot-515a3ff7189fccdba0ad",
@@ -1266,7 +1800,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-61534df073e2bc2de034",
-      "matchedRule": "competitor-brand"
+      "matchedRule": "competitor-brand",
+      "publisherUrl": "https://news.pchome.com.tw/living/1111news/20261217/index-79749257363532358009.html"
     },
     {
       "id": "softworld-api-google-news-3dd460046ba2526fe2fa",
@@ -1288,7 +1823,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-3dd460046ba2526fe2fa",
-      "matchedRule": "mobile-top-grossing-games,mobile-game-watchlist"
+      "matchedRule": "mobile-top-grossing-games,mobile-game-watchlist",
+      "publisherUrl": "https://www.xfastest.com/forum.php?mod=viewthread&tid=315791"
     },
     {
       "id": "softworld-api-google-news-1ea3412273180a870cd8",
@@ -1311,7 +1847,8 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-1ea3412273180a870cd8",
-      "matchedRule": "industry-martech"
+      "matchedRule": "industry-martech",
+      "publisherUrl": "https://today.line.me/tw/v3/article/JPLYJlM"
     },
     {
       "id": "softworld-api-google-news-5dced1cceba70345eda2",
@@ -3106,6 +3643,29 @@
       "excerpt": "GitHub宣布Copilot桌面應用程式支援模型脈絡協定（Model Context Protocol，MCP）的官方擴充規格MCP Apps，並開放公開預覽。開發者可直接在AI對話中操作外部工具提供的互動式圖表、儀表板及表單，無須切換至其他應用程式。",
       "sourceId": "rss-snapshot-08c486257b7496c3ebb3",
       "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-1327c0bde63e5d86463e",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI shopping agents in 2027: trust, rails and who gets the credit",
+      "source": "The Fintech Times",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-16T20:40:05.000Z",
+      "url": "https://thefintechtimes.com/ai-ml/ai-shopping-agents-2027-trust-rails-and-who-gets-credit",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "shopping"
+      ],
+      "excerpt": "AI shopping agents in 2027: trust, rails and who gets the credit ai_editor Wed, 16 Dec 2026 - 20:40",
+      "sourceId": "rss-snapshot-1327c0bde63e5d86463e",
+      "matchedRule": "industry-ai-commerce"
     },
     {
       "id": "softworld-api-rss-snapshot-f369268f35cda6f08c06",
@@ -10795,29 +11355,6 @@
       "excerpt": "A payment may cost an organization just over a dollar to process. But what happens when a customer needs help completing it, a payment fails, or an employee has to step in to resolve an exception? Suddenly, the total cost can be much higher. Organizations invest significant resources in call centers, payment follow-ups, and manual […] The post The Payment Experience Gap: Why Businesses Need to Rethink the Total Cost of Acceptance appeared first on PaymentsJournal . A payment may cost an organization just over a dollar to process. But what happens when a customer needs help completing it, a pay",
       "sourceId": "rss-snapshot-caee73690e20053543c8",
       "matchedRule": "international-fintech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-6f8f3d2050873b40e068",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "KPI全達標還是升不了職？職場5大潛規則：看懂主管沒說出口的訊號",
-      "source": "遠見雜誌",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T13:51:00.000Z",
-      "url": "https://www.gvm.com.tw/article/135329",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "發展",
-        "LINE"
-      ],
-      "excerpt": "為什麼事情都是我做，功勞卻是別人的？為什麼能力普通的人比我更容易被主管重用？為什麼每次升遷都差臨門一腳？你可以不玩職場政治，但你不懂，別人就會拿它來玩你。看懂專業以外的「職場政治學」，就是決定職涯發展的關鍵。（本文節錄自《職場政治學》一書，作者：盧世安／商周出版。）在不同的組織裡，潛規則有無數的具體形態，但它們往往可以歸到5個主要的類型。辨識類型，讓你能在新的環境裡更快認出潛規則的存在，而不是要一個一個踩過去才知道它們在哪裡。一、服從型潛規則超越正式職責的服從，被框架成忠誠的展現這是最常見的一種，核心是「對權威的服從，需要超越正式職責的邊界」。你應該收過這種訊息：晚上九點，主管LINE你問一個",
-      "sourceId": "rss-snapshot-6f8f3d2050873b40e068",
-      "matchedRule": "industry-platform-business"
     },
     {
       "id": "softworld-api-google-news-0957cf83997b461433d2",
@@ -54827,1903 +55364,6 @@
       "excerpt": "Google DeepMind 才剛延攬不到一年的首席策略長 Jas Sekhon 今日宣佈加入 Anthro […] 這篇文章 前 Google DeepMind 首席策略長 Sekhon 跳槽 Anthropic 最早出現於 鏈新聞 ABMedia 。 Google DeepMind 才剛延攬不到一年的首席策略長 Jas Sekhon 今日 宣佈 加入 Anthropic。新職務將聚焦於確保 Claude 落實「認知嚴謹性」（Epistemic Rigor），研究模型如何辨識自身已知與未知的資訊，以及如何量化不確定性。 從 Bridgewater、Google DeepMind 到 Anthropic Sekhon 的職涯橫跨學術研究、量化金融與前沿 AI 產業。他在 2018 年加入全球知名避險基金 Bridgewater Associates，曾擔任首席科學家（Chief Scientist）及 AI 負責人，並與共同投資長 Greg Jensen 於 2023 年共同創立 AIA Labs，負責將人工智慧、機器學習技術應用於金融市場研究與投資。 在學術領域，Sekhon 曾任教於哈佛大學、加州大學柏克萊分校及耶魯大學，並曾擔任耶魯大學 Eugene Meyer 講座教授。他的研究專長包括因果推論（Causal Inference）、統計學、機器學習及生成式 AI，尤其關注",
       "sourceId": "rss-snapshot-8501a8be7062ac4bfcbc",
       "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-0e93dd32d11e4b2f6ac2",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Nvidia 財報前方舟資本大砍 8,480 萬美元輝達持股！轉頭買入 Block、Circle 與 Coinbase",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T15:32:26.000Z",
-      "url": "https://www.blocktempo.com/ark-sells-nvidia-buys-block-circle-coinbase-before-q3-earnings/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "Circle",
-        "區塊鏈"
-      ],
-      "excerpt": "由 Cathie Wood 掌舵的 ARK Invest 在輝達 Q3 財報揭曉前夕大幅換股，週一賣出 54. […] 〈 Nvidia 財報前方舟資本大砍 8,480 萬美元輝達持股！轉頭買入 Block、Circle 與 Coinbase 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 由 Cathie Wood 掌舵的 ARK Invest 在輝達 Q3 財報揭曉前夕大幅換股，週一賣出 54.3 萬股輝達、套現約 8,480 萬美元，並減碼兩檔 3iQ 質押 ETF；同一天買進 Block、Circle 與 Coinbase 共約 3,990 萬美元。輝達股價當天重挫 4% 收在 156 美元，今年以來跌幅超過 16%。 （前情提要：重磅！Nvidia 黃仁勳辭職，財務長 Colette Kress 臨危接掌輝達） （背景補充：大賣空 Michael Burry 質疑 Nvidia 財報：新加坡 22% 營收為何憑空消失？） 輝達（Nvidia）第三季財報將於美股週二盤後揭曉，Cathie Wood 掌舵的 ARK Invest 選擇在數字公布前先落袋為安。根據 ARK 週一的交易揭露，旗下基金當天賣出 54.3 萬股輝達，以收盤價估算套現約 8,480 萬美元，同時減碼 30,659 股 Bullish（BLSH）、進帳約 60.",
-      "sourceId": "rss-snapshot-0e93dd32d11e4b2f6ac2",
-      "matchedRule": "stablecoin-circle"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-dcbc120fec6ad5b2b058",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "PrimeXBT Launches Anthropic Pre-IPO Crypto Futures, Bringing New Trading Opportunities in AI",
-      "source": "CryptoPotato",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T15:05:48.000Z",
-      "url": "https://cryptopotato.com/primexbt-launches-anthropic-pre-ipo-crypto-futures-bringing-new-trading-opportunities-in-ai/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDT",
-        "USDC",
-        "Circle"
-      ],
-      "excerpt": "Castries, Saint Lucia, 17th November 2026, Chainwire [PRESS RELEASE – Castries, Saint Lucia, November 17th, 2026] PrimeXBT , a global multi-asset broker and crypto asset service provider, has announced the launch of Pre-IPO Trading, a new category within its Crypto Futures offering, starting with ANT/USDT*. The new instrument gives traders an opportunity to trade the market-implied pre-IPO valuation of Anthropic, the company behind Claude and one of the most anticipated listings of the year, before it goes public. ANT/USDT is a USDT-margined perpetual Crypto Futures contract available on Prime",
-      "sourceId": "rss-snapshot-dcbc120fec6ad5b2b058",
-      "matchedRule": "stablecoin-core,stablecoin-circle"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-ded8b41b70469ad07332",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "In Profile: Howard Wu, CEO, Provable",
-      "source": "The Fintech Times",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T15:00:07.000Z",
-      "url": "https://thefintechtimes.com/in-profile-howard-wu-provable/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "stablecoin",
-        "USDC",
-        "stablecoin payment"
-      ],
-      "excerpt": "Howard Wu, co-founder and CEO of Provable, discusses blockchain privacy, confidential stablecoins, AI agents and the future of digital finance. The post In Profile: Howard Wu, CEO, Provable appeared first on The Fintech Times . There’s plenty of enthusiasm for moving money and financial assets onto blockchains. But how comfortable would businesses and consumers be if everyone could see what they were doing with that money? As stablecoins and tokenised assets find more uses in financial services, privacy and security are becoming bigger priorities alongside speed and efficiency. In this week’s ",
-      "sourceId": "rss-snapshot-ded8b41b70469ad07332",
-      "matchedRule": "stablecoin-core,stablecoin-settlement,stablecoin-circle"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-597972535bbfba9ee0ea",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Anthropic將上市 IPO定價傳可望突破每股78美元",
-      "source": "中央社 產經證券",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T14:48:55.000Z",
-      "url": "https://www.cna.com.tw/news/aopl/202611170336.aspx",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "媒體",
-        "AI"
-      ],
-      "excerpt": "（中央社紐約17日綜合外電報導）多名消息人士今天告訴美國財經媒體CNBC記者，人工智慧（AI）公司Anthropic首次公開募股（IPO）定價可能高於目前設定的每股70至78美元區間。",
-      "sourceId": "rss-snapshot-597972535bbfba9ee0ea",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-ef2995f2d460a393cb5d",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "ETH Risks Another Drop to $1.71K as This Pattern Signals Trouble (Ethereum Price Analysis)",
-      "source": "CryptoPotato",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T14:03:54.000Z",
-      "url": "https://cryptopotato.com/ethereum-price-prediction-eth-risks-another-drop-to-1-71k-as-this-pattern-signals-trouble/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDT"
-      ],
-      "excerpt": "Ethereum’s rebound from $1.71K has stalled near $1.81K, leaving the broader downtrend intact. Short-term consolidation suggests a pause in selling, but increasing liquidation exposure below the market raises the risk of a temporary downside pullback. Ethereum Price Analysis: The Daily Chart The daily chart shows Ethereum stabilizing after its steep decline from the failed recovery […] Ethereum’s rebound from $1.71K has stalled near $1.81K, leaving the broader downtrend intact. Short-term consolidation suggests a pause in selling, but increasing liquidation exposure below the market raises the ",
-      "sourceId": "rss-snapshot-ef2995f2d460a393cb5d",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-4bc4b3facdfdfb2948f4",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Ripple Price Prediction: XRP Struggles Below $1 as Bears Eye Another Drop to $0.89",
-      "source": "CryptoPotato",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T13:46:08.000Z",
-      "url": "https://cryptopotato.com/ripple-price-prediction-xrp-struggles-below-1-as-bears-eye-another-drop-to-0-89/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDT"
-      ],
-      "excerpt": "Ripple is consolidating near $0.95 after breaking below the psychological $1 level and its August support base. Although momentum has recovered from extreme lows, buyers have yet to reclaim the broken zone, keeping the broader outlook bearish. Ripple Price Analysis: The Daily Chart The daily chart shows a sustained decline following XRP’s rejection from the […] Ripple is consolidating near $0.95 after breaking below the psychological $1 level and its August support base. Although momentum has recovered from extreme lows, buyers have yet to reclaim the broken zone, keeping the broader outlook b",
-      "sourceId": "rss-snapshot-4bc4b3facdfdfb2948f4",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-c8a212926ab37063c2d6",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "ZachXBT：印度警方誤凍 Gate 用戶 300 萬美元，把 Merlin 跨鏈橋地址當詐騙",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T13:14:51.000Z",
-      "url": "https://www.blocktempo.com/gate-india-merlin-bridge-zachxbt-frozen-funds/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDT",
-        "Tether"
-      ],
-      "excerpt": "ZachXBT 指控印度警方誤把 Merlin 跨鏈橋地址當成詐騙地址，導致一名中國投資人的 Gate 帳戶遭 […] 〈 ZachXBT：印度警方誤凍 Gate 用戶 300 萬美元，把 Merlin 跨鏈橋地址當詐騙 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 ZachXBT 指控印度警方誤把 Merlin 跨鏈橋地址當成詐騙地址，導致一名中國投資人的 Gate 帳戶遭凍結，當時資產約值 300 萬美元。他公布的裁定節錄要求將資產轉交報案人暫時保管；Gate 15 日則聲明，尚未移交任何資產。 （前情提要：1.5 億鎂資金盤「DSJEX」跑路！ZachXBT 聯手 Tether、幣安、OKX 急凍 4150 萬美元） （背景補充：梅林鏈Merlin開放比特幣「解質押」，流程與費用整理、BRC-20和Ordinals也快了） 鏈上調查者 ZachXBT 於台北時間 11 月 17 日晚間 8 時 33 分公布調查，指控印度安德拉邦刑事調查局（CID）追查加密投資詐騙時，將 Merlin Chain 跨鏈橋地址錯認為詐騙地址，進而凍結中國用戶 xxxkeym 的 Gate 帳戶，還促成法院要求移交帳內資產。 ZachXBT 估算，該帳戶凍結之初約有 300 萬美元資產，發文時約值 150 萬美元，用戶近 16 個月無法動用資金。他認為",
-      "sourceId": "rss-snapshot-c8a212926ab37063c2d6",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-bea942fa6b5d986d8a1e",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "金管會：3家純網銀業務規模持續成長 累積虧損收斂",
-      "source": "中央社 產經證券",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T13:07:08.000Z",
-      "url": "https://www.cna.com.tw/news/afe/202611170317.aspx",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "LINE Bank",
-        "台北",
-        "金管會"
-      ],
-      "excerpt": "（中央社記者高華謙台北17日電）金管會統計今年前9月純網銀營運績效，3家純網銀中僅LINE Bank維持稅前盈餘，將來銀行與樂天銀行仍處虧損，但LINE Bank與樂天銀行累積虧損均同步收斂。金管會表示，3家純網銀業務持續發展，累虧正逐步收斂，將來銀行與樂天銀行業務也持續推展，未來仍有機會轉虧為盈。",
-      "sourceId": "rss-snapshot-bea942fa6b5d986d8a1e",
-      "matchedRule": "newebpay-brand,taiwan-payment-core,industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-02958575079b26e1a42b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Visa, Mastercard face possible trial",
-      "source": "Payments Dive",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T12:40:29.000Z",
-      "url": "https://www.paymentsdive.com/news/visa-mastercard-face-possible-trial/874834/",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "visa",
-        "mastercard"
-      ],
-      "excerpt": "If a court rejects final approval of a card-fee settlement over the networks&rsquo; swipe fees, the case will go to trial, a federal judge said.",
-      "sourceId": "rss-snapshot-02958575079b26e1a42b",
-      "matchedRule": "international-fintech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-086f96afcf7ebadcaba0",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "輝達進入「後黃仁勳時代」！AI版圖與台灣供應鏈面臨考驗",
-      "source": "遠見雜誌",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T12:32:00.000Z",
-      "url": "https://www.gvm.com.tw/article/134585",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "媒體",
-        "AI"
-      ],
-      "excerpt": "編按：黃仁勳閃電辭去輝達執行長，震撼全球AI產業！最新消息指出，要求他回鍋的連署已突破18萬人，馬斯克也公開聲援，但輝達董事會仍無意讓他復職。失去靈魂人物的輝達，能否守住AI霸權？台灣供應鏈又將面臨什麼衝擊？黃仁勳有一句講了33年的話：「公司距離倒閉只有30天。」即使輝達已成科技巨頭，他仍用這句話提醒自己不能失去危機感。沒想到如今，他自己成了這句話的考題。輝達失去難以複製的領導核心11月8日，黃仁勳承認婚外情，並向家人與員工道歉，輝達董事會因相關國安疑慮啟動調查，隨後媒體又揭露他與公司主管的婚外情。從公開道歉，到輝達宣布他辭去執行長、總裁與董事職務，前後不過四天，這家由他帶領33年的公司，進入",
-      "sourceId": "rss-snapshot-086f96afcf7ebadcaba0",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-d5fb84316d11d61f8948",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "韓國團隊類魂新作《Project Rabbit》釋出預告影片 血之女王玫瑰池沐浴畫面曝光",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T12:31:25.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315199",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲新作",
-        "揭露"
-      ],
-      "excerpt": "韓國遊戲開發商 Novaflare 針對旗下研發中類魂遊戲新作《Project Rabbit》，新曝光預告影片，揭露像是在玫瑰花池沐浴的血之女王、神秘的人形生物等，展現出將韓國、黑暗奇幻與《愛麗絲夢遊仙境》概念相結合獨特的美術風格。 《P....",
-      "sourceId": "rss-snapshot-d5fb84316d11d61f8948",
-      "matchedRule": "industry-game-release"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-23c1dc5362a0152d8768",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Wintermute：比特幣跌破 200 週均線，恐下探 5 萬美元區間",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T12:13:49.000Z",
-      "url": "https://www.blocktempo.com/wintermute-bitcoin-200-week-average-50000-risk/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算"
-      ],
-      "excerpt": "Wintermute 認為，比特幣跌破 200 週均線後，資金流出與利率壓力仍在，短線可能下探 5 萬美元區間 […] 〈 Wintermute：比特幣跌破 200 週均線，恐下探 5 萬美元區間 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Wintermute 認為，比特幣跌破 200 週均線後，資金流出與利率壓力仍在，短線可能下探 5 萬美元區間。該公司把日線收復約 6.8 萬美元、且 ETF 同日出現淨流入，列為改變防禦立場的條件之一。 （前情提要：比特幣週線 MACD 初現看跌訊號！過去 24 次有 13 次回撤至少 16%） （背景補充：比特幣 ETF 單週失血 12.8 億美元：今年由淨流入翻負） 加密資產造市商 Wintermute 在 11 月 16 日的市場週報中指出，比特幣已收在約 6.8 萬美元的 200 週移動平均線下方，7 月低點以來的反彈未能讓市場脫離熊市。該公司預期，在資金流偏弱、長期均線失守的情況下，比特幣可能進一步承壓至 5 萬美元區間。 報告把約 6.2 萬美元的週末低點視為第一道關卡，其次是 Deribit 上履約價 6 萬美元的賣權密集區。Wintermute 認為，約 6.8 萬美元的 200 週均線，目前反而成為壓抑反彈的價格關卡。 ETF 買盤轉弱，反彈被解讀為空單回補 依 Winterm",
-      "sourceId": "rss-snapshot-23c1dc5362a0152d8768",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-c9781849bb9cd5ae1a75",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Optimizely 遭駭，178 家網站被植入換錢包地址程式",
-      "source": "ABMedia 區塊鏈媒體",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T12:12:19.000Z",
-      "url": "https://abmedia.io/optimizely-hack-crypto-wallet-swap",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "信用卡",
-        "台灣",
-        "USDT"
-      ],
-      "excerpt": "網站測試平台 Optimizely 遭入侵，11 月 16 日至少 178 家機構網站被植入惡意程式，會把頁面與剪貼簿裡的加密貨幣錢包地址換成駭客的，還側錄信用卡；受害名單包括 Zoom、BBC、匯豐與 Ledger，駭客錢包已收約 7,040 美元。 這篇文章 Optimizely 遭駭，178 家網站被植入換錢包地址程式 最早出現於 鏈新聞 ABMedia 。 網站測試平台 Optimizely 遭駭客入侵，至少 178 家機構的網站在 11 月 16 日被植入惡意程式，會把訪客頁面與剪貼簿裡的加密貨幣錢包地址換成駭客的。資安公司 Report URI 創辦人 Scott Helme 在部落格公布 受害名單，包括 Zoom、BBC、CNN、Salesforce、宜家、匯豐、Equifax，以及硬體錢包商 Ledger。 Optimizely 在 官方狀態頁 證實，有未經授權的第三方利用其 Experimentation 產品的漏洞，在部分客戶專案中加入惡意 JavaScript。公司表示已修補漏洞、移除植入的程式碼，並保護受影響的帳號。 惡意程式從 Optimizely 自家伺服器送出，受害網站本身沒被入侵 Optimizely 讓企業在網站上做 A/B 測試，做法是每個網站都載入一段由 Optimizely 伺服器提供的程式碼。Report URI 說，駭客把惡意程式寫進客戶",
-      "sourceId": "rss-snapshot-c9781849bb9cd5ae1a75",
-      "matchedRule": "taiwan-payment-core,stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-18a66dd8abe607dc3b97",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "2009 年經典火柴人塔防《卡通戰爭 Cartoon Wars》將登上 PC Steam 平台 支援繁中並新增「挑戰模式」",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T12:11:49.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315198",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "Com2uS"
-      ],
-      "excerpt": "Com2uS Holdings 今(17)日宣布，知名手機塔防遊戲《卡通戰爭（Cartoon Wars）》即將登上 PC Steam 平台，藉此為即將推出的 PC 版揭開序幕。 Com2uS 表示，《卡通戰爭》於 2009 年 7 月首度推出，是在韓國手機遊戲史....",
-      "sourceId": "rss-snapshot-18a66dd8abe607dc3b97",
-      "matchedRule": "competitor-global-game"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-c37c1a2b0420861e82d6",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "VR 眼镜上市前，Meta 斥资 1.2 亿美元扶持第三方 VR 游戏",
-      "source": "IT之家",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T12:06:40.000Z",
-      "url": "https://www.ithome.com/1/028/512.htm",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "游戏",
-        "VR"
-      ],
-      "excerpt": "IT之家 11 月 17 日消息，今年早些时候，Meta 旗下 Reality Labs 部门将战略重心转向了可穿戴设备和人工智能，叫停了多款正在开发中的 Quest 第一方及第三方 VR 游戏。不过，Meta 近日表示，公司仍在持续为第三方游戏提供资金支持，已承诺投入的金额超过 1.2 亿美元 （IT之家注：现汇率约合 8.02 亿元人民币） 。 Meta 游戏部门总监克里斯 · 普鲁埃特（Chris Pruett）在最新发布的一篇面向开发者的文章中，介绍了今年假日购物季期间 Quest 平台生态的发展情况。 自 2024 年 Quest 3S 发布以来，Meta 的 VR 软件生态越来越依赖应用内购买、免费社交游戏以及周期性订阅等收入模式。 普鲁埃特表示，尽管距离上一代硬件发布已经过去两年，Quest 平台应用收入仍与去年同期基本持平。过去 12 个月中，商店收入排名前 50 的应用，在扣除平台费用后，收入均超过 100 万美元 （现汇率约合 667.9 万元人民币） 。同一时期，还有数百款应用实现了数十万美元的收入。 其中，《Gorilla Tag》等社交游戏表现尤为突出，成为平台上的重要收入来源。 普鲁埃特认为，这些头部应用短期内不太可能发生明显变化。不过，随着 Meta VR 眼镜（VR Glasses）预计于 2027 年春季上市，平台用户群体和使用场景可能迎来变化。 ",
-      "sourceId": "rss-snapshot-c37c1a2b0420861e82d6",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-705a14d7a10a30f891d6",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "台中女自稱「佛祖」代言人，詐騙建商 5.16 億去買藍寶堅尼",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T11:59:21.000Z",
-      "url": "https://www.blocktempo.com/taichung-woman-posing-princess-wencheng-indicted-defrauding-property-developer-lamborghini/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "信用卡",
-        "台灣",
-        "USDT"
-      ],
-      "excerpt": "台中地檢署起訴 49 歲謝姓女子與 45 歲賴姓女子。檢方指控謝女自稱「佛祖」「文成公主」的代言人，10 年間 […] 〈 台中女自稱「佛祖」代言人，詐騙建商 5.16 億去買藍寶堅尼 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 台中地檢署起訴 49 歲謝姓女子與 45 歲賴姓女子。檢方指控謝女自稱「佛祖」「文成公主」的代言人，10 年間以蓋廟、代收地款、預知股市等名目，向一名女建商取得約 5 億 1,603 萬元，逾 8,000 萬元花在別墅、跑車與名牌包。謝女否認犯行。本文由動區動趨整理報導。 （前情提要：台中火鍋店「丹水滾」夫妻傳吸金超 50 億元，全家疑逃亡海外） （背景補充：法拍RM粉紅鑽錶、比特幣超出市價也買，為了洗錢？中檢澄清：我們都有KYC） 重點摘要 謝姓女子遭起訴，檢方指她 10 年取得女建商 5.16 億元 檢方指逾 8,000 萬元被用來買別墅、藍寶堅尼與名牌包 謝女否認犯行，藍寶堅尼今年已以 1,125 萬元法拍拍定 台中地檢署近日偵結一起宗教詐騙案，起訴 49 歲謝姓女子與 45 歲賴姓女子。檢方指控謝女自稱「佛祖」「天尊」「文成公主」的肉身與代言人。她從 2013 年起以蓋廟、累積「福德資糧」等名目，向一名篤信佛教的台中女建商取得款項、購屋款與公司股份。 檢方計算，這些財物合計約 5 億 1,603 萬元",
-      "sourceId": "rss-snapshot-705a14d7a10a30f891d6",
-      "matchedRule": "taiwan-payment-core,stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-0711dbaa7de3f99e96ec",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "網友自稱「程式交易暴富」買豪宅！PTT 有人質疑是幻想文",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T11:57:17.000Z",
-      "url": "https://www.blocktempo.com/dcard-user-claims-trading-bought-taipei-mansion-neighbors-ptt-doubts/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDT"
-      ],
-      "excerpt": "一名網友在 Dcard 自稱靠程式交易與投資翻身，在台北市買下總價超過 1 億元的豪宅給父母住，卻被排除在住戶 […] 〈 網友自稱「程式交易暴富」買豪宅！PTT 有人質疑是幻想文 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 一名網友在 Dcard 自稱靠程式交易與投資翻身，在台北市買下總價超過 1 億元的豪宅給父母住，卻被排除在住戶私下的 LINE 群組之外，還被女鄰居嫌「降低住戶的素質」。報導轉貼到 PTT 八卦板後累積 122 則推文，不少推文質疑內容真假。 （前情提要：炒幣六年導致履歷空窗？這位老闆免費授權網友掛自己公司履歷，還會幫忙給好評） （背景補充：紅果短劇成中國第四大 App：7 月日活 1.68 億超過四家長影片之和） 重點摘要 匿名網友在 Dcard 自稱靠程式交易買下逾 1 億元豪宅 原 PO 說年近 70 歲父母入住後，被女鄰居嫌「降低素質」 PTT 轉貼累積 122 則推文，21 個帳號直指「幻想」 一名網友在 Dcard 發文自稱靠程式交易與投資改善家境。他說自己在台北市買下總價超過 1 億元的住宅，給年近 70 歲的父母住。原 PO 說搬進去後，整棟樓似乎只有他們一家沒被邀進住戶私下的 LINE 群組。他還說有女鄰居當面建議他們搬走。 這篇文章當天下午被轉貼到 PTT 八卦板。不少推文質疑貼文真假。由於原",
-      "sourceId": "rss-snapshot-0711dbaa7de3f99e96ec",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-fa4ece7ec34336dd699b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "3v3 街頭籃球《FreeStyle2 Classic: Street Basketball》宣布進軍台港澳市場",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T11:50:11.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315197",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "樂意傳播"
-      ],
-      "excerpt": "樂意傳播今（17）日宣布，取得由韓國遊戲開發商 JOYCITY 所研發的《FreeStyle 2 Classic：Street Basketball》代理權，並預告這款經典街頭籃球遊戲即將進軍台灣、香港及澳門市場。 官方表示，《FreeStyle 2 Class....",
-      "sourceId": "rss-snapshot-fa4ece7ec34336dd699b",
-      "matchedRule": "competitor-brand",
-      "relatedSources": [
-        {
-          "title": "3v3 街頭籃球《FreeStyle2 Classic: Street Basketball》宣布進軍台港澳市場",
-          "source": "巴哈姆特GNN 遊戲專題",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wSWNyNGhtU0hJMHRYUS1jWnZkak01NXZJRHF6enBrNXFDOVlIRmxpb3RJVzFLcmFZeVgzUnBEVEVkZlhQNDdhMk5GbVNFUXI4eEd4RHVWT2Q?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "softworld-api-rss-snapshot-36244a3f2e5d00ed2611",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "米哈游公布通用视觉语言动作基础模型 Gamer，可自主游玩《崩坏：星穹铁道》等游戏",
-      "source": "IT之家",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T11:26:19.000Z",
-      "url": "https://www.ithome.com/1/028/503.htm",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "游戏",
-        "米哈游"
-      ],
-      "excerpt": "IT之家 11 月 17 日消息，米哈游旗下《崩坏》系列 AI 研发团队现已公布通用视觉语言动作基础模型“Gamer”。该模型能够模拟真人操作方式自主游玩 3D 和 2D 游戏。 根据研究论文及项目页面公开的信息，Gamer 无需读取游戏内部数据，也不依赖游戏专用 API，而是通过每秒 5 帧（5 Hz）的频率采集游戏画面作为输入，再生成相当于 30 Hz 的原生键盘按键状态及鼠标移动指令，从而模拟真人使用键鼠操作游戏的过程。 为了解决长时间执行任务时面临的内存限制和推理延迟问题，研究团队利用超过 1 万小时的跨游戏键鼠操作轨迹进行持续预训练，并结合稀疏思维指令微调和时序感知强化学习优化模型。此外，团队还专门开发了名为“Streaming-vLLM”的推理引擎。在 NVIDIA H200 硬件环境下，该引擎将端到端请求延迟从 1306 毫秒大幅降低至 65.12 毫秒。 研究团队还展示了 Gamer 在《崩坏：星穹铁道》中执行主线任务、探索场景及完成解谜挑战的实机演示。测试数据显示，经过强化学习训练的 Gamer-RL 在 40 项此前未接触过的小游戏任务中，平均成功率达到 49.7%，表现优于未经微调的通用模型。 针对外界担忧该技术可能被用于开发游戏外挂和自动化脚本，研究团队强调，Gamer 是一项旨在探索交互环境通用智能代理的学术研究项目，潜在应用方向包括游戏测试、无障碍辅助以",
-      "sourceId": "rss-snapshot-36244a3f2e5d00ed2611",
-      "matchedRule": "competitor-global-game"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-ab511b3dac9eaf836c99",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "失勢警訊早浮現？他遭爆曾3度「婉拒黃仁勳會面」 輝達早感不安",
-      "source": "自由電子報 財經",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T11:24:28.000Z",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5644100",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "互動",
-        "AI"
-      ],
-      "excerpt": "〔財經頻道／綜合報導〕輝達（NVIDIA）創辦人黃仁勳近年在美國政商圈影響力持續攀升，不僅多次出席白宮國宴，也與美國總統川普保持密切互動，甚至成功遊說美國政府放寬部分AI晶片對中國出口限制。然而...…",
-      "sourceId": "rss-snapshot-ab511b3dac9eaf836c99",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-c8843ddce8beddf8fe4a",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "The Bitcoin Bull Run That Never Was: Wintermute Issues Stark Warning",
-      "source": "CryptoPotato",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T11:15:21.000Z",
-      "url": "https://cryptopotato.com/the-bitcoin-bull-run-that-never-was-wintermute-issues-stark-warning/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "stablecoin"
-      ],
-      "excerpt": "Bitcoin's July rally appears to have been a false start, and Wintermute believes that we haven't cleared the bear market yet. Bitcoin has struggled to hold ground above $65,000, following the latest sell-off. Wintermute said that the crypto asset may not have emerged from the bear market and that the rally from the July low was a fake-out after BTC lost several major technical levels. In its latest market report, the trading firm said Bitcoin’s decline below its 200-week moving average near $68,000 reinforces its defensive outlook. More Pain Ahead? BTC had already fallen below $80,000 and its ",
-      "sourceId": "rss-snapshot-c8843ddce8beddf8fe4a",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-563342397e1a6ad23932",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《瘋狂計程車：極速環遊》最後一站來到「印度」！全新宣傳影片介紹印度地圖的魅力",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T11:05:40.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315192",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "XBOX",
-        "SWITCH"
-      ],
-      "excerpt": "世雅股份有限公司預計於 2027 年在 XBOX Series X|S／XBOX on PC／PC（Steam）／PlayStation 5／Nintendo Switch 2 平台推出的遊戲軟體《瘋狂計程車：極速環遊》公布了可在劇情模式等內容中遊玩的第 5 個城市「印度」。 &shy; &nbsp....",
-      "sourceId": "rss-snapshot-563342397e1a6ad23932",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-78c17759f3050dfb122b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "婚姻AA制該說不？牙醫和傳產二代，讓我看懂差別在哪",
-      "source": "遠見雜誌",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T10:59:00.000Z",
-      "url": "https://www.gvm.com.tw/article/134575",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "發展",
-        "Threads"
-      ],
-      "excerpt": "前幾天看到Threads上有一則討論婚姻AA制的貼文，讓我有感而發：同樣談婚姻與金錢，為什麼有人比單身還累，有人卻被照顧得妥妥貼貼？差別就藏在婚姻AA制裡，那筆沒人算的帳。為什麼現代女性更該對婚姻AA制說不？是不是太計較了？我只能從身邊嫁入豪門朋友的故事告訴你，別讓假平等消耗妳的青春。最近Threads上有一篇討論度很高的貼文，建議所有想在婚姻中實行AA制的女性，先弄清楚婚姻經濟學。婚姻AA制看似公平，生育與職涯成本卻沒人平分那篇貼文在說什麼？網友分析，在現有的社會結構下，女性一旦進入婚姻並生育，可能同時承受生理與職涯成本，職涯發展也可能因此落後兩、三年。這代表實質收入減少，婚後還往往要承擔大",
-      "sourceId": "rss-snapshot-78c17759f3050dfb122b",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-5d49278481b6a77d7120",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "經典塔防遊戲《卡通戰爭》Steam商店頁面公開，相隔17年將以PC版本回歸",
-      "source": "遊戲基地",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T10:56:40.000Z",
-      "url": "https://news.gamebase.com.tw/news/detail/99441984",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "Com2uS",
-        "手機遊戲"
-      ],
-      "excerpt": "Com2uS Holdings 於今(17)日公開經典手機塔防遊戲《卡通戰爭》（Cartoon Wars）在全球 PC 遊戲平台 Steam 的商店頁面，為即將推出的 PC 版本揭開序幕。《卡通戰爭》於 2009 年 7 月首度推出，是在韓國手機遊戲史上寫下重要一頁的代表作品。上市一個月內，便成為首款登上美國 App Store 付費 App 總榜冠軍的韓國遊戲。此外，本作也曾在全球 22 個以上國家拿下遊戲排行榜冠軍。遊戲以簡潔易懂的視覺風格、深具策略性的玩法與出色的遊戲品質，擄獲全球玩家的心，掀起熱烈討論。 本次 Steam 版本忠實重現原作風靡全球的獨特玩法與操作手感。玩家將依序挑戰與原作相同的 10 個關卡，分配隨時間持續恢復的魔力來召喚火柴人單位。同時，玩家還須親自操作城牆上的弓，瞄準並射出箭矢，抵禦敵軍攻勢。透過搭配 20 種以上各具特色的單位與 16 種升級項目，玩家可因應不同戰況靈活調整策略，並在 PC 上透過簡單的操作，體驗資源管理的策略深度與成長樂趣。 PC 版本也將加入全新內容「挑戰模式」。這項無限塔防玩法讓玩家迎戰源源不絕的敵軍攻勢，將策略思考與兵力調度能力推向極限。玩家必須審慎判斷，是立即派出單位迎擊，還是先儲備魔力、等待反攻時機，預期將為原作粉絲與新玩家帶來充滿緊張感的策略體驗。 Com2uS Holdings 同步於 Steam 商店頁面公開前導影片，",
-      "sourceId": "rss-snapshot-5d49278481b6a77d7120",
-      "matchedRule": "competitor-global-game,industry-game-release,industry-game-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-1c36b477e9d81456e918",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Webzen《奇蹟MU：騎士袋你飛》推出團隊副本與寵物成長內容更新",
-      "source": "遊戲基地",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T10:48:31.000Z",
-      "url": "https://news.gamebase.com.tw/news/detail/99441983",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "RPG",
-        "將於"
-      ],
-      "excerpt": "Webzen 將於 11 月 18 日下午 2 點為旗下放置型 RPG《奇蹟MU：騎士袋你飛》推出更新，擴充團隊副本第 4、5 階段，並擴展寵物成長內容。 11月18日擴充團隊副本第4、5階段 神器新增「印章」裝備與「超越」階級 本次更新將把合作玩法「團隊副本」由原有的 3 個階段擴展至 5 個階段，並新增神器裝備「印章」及全新神器階級「超越」。玩家可從團隊副本獎勵中獲得能提升多項能力值的神器裝備。 擴充寵物成長內容，升階上限提升至20星 寵物成長內容也將同步擴充。寵物升階上限將由原本的 10 星提升至 20 星，並可隨著寵物成長強化攻擊力增幅、防禦力增幅及 HP 增幅等能力值。 擴展關卡與角色成長內容，並推出多項活動 角色成長內容也將同步擴充。主線關卡將由 300 章擴充至 390 章，角色等級上限則由 1,200 級提升至 1,600 級。各職業將新增 1 種技能，並配合等級上限擴充，開放全新轉職內容。此外，血色城堡、惡魔廣場、次元迷宮與深淵副本等主要副本也將擴充。PvP 玩法「赤色要塞」則將新增階級。 配合本次更新，也將推出多項活動。「團隊副本完全征服」活動將自 11 月 18 日起展開，完成團隊副本相關任務即可獲得獎勵。「凜冬將至」活動則將於 11 月 25 日至 12 月 13 日期間舉行，玩家可透過探險收集活動貨幣「雪花」與「小雪人」，並兌換心儀的獎勵。關於《奇蹟MU：",
-      "sourceId": "rss-snapshot-1c36b477e9d81456e918",
-      "matchedRule": "industry-game-release"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-851023e021afb50630e7",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "黃仁勳下台後輝達首份財報將公布！逾7500員工連署聲援，他有機會復職嗎？",
-      "source": "遠見雜誌",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T10:46:00.000Z",
-      "url": "https://www.gvm.com.tw/article/134574",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "曝光",
-        "AI"
-      ],
-      "excerpt": "AI晶片巨擘輝達（Nvidia）在執行長黃仁勳離開後將首度發布財報（編按：美國時間2026年11月17日盤後，約為台灣時間2026年11月18日清晨），儘管矽谷有力人士與部分員工連署盼他回歸，但隨著醜聞與疑慮延燒，市場正緊盯輝達與AI熱潮的未來走向。法新社報導，科技大亨馬斯克（Elon Musk）與其他主要人工智慧（AI）投資人連署，呼籲讓黃仁勳復職。截至昨天，已有逾7500名自稱輝達員工的支持者加入，相當於員工總數18%。▉ 延伸閱讀：黃仁勳想重返輝達？馬斯克力挺、貝森特反對，三大變數一次看然而，隨著黃仁勳與Megaspeed關係的更多細節曝光，他重返輝達的可能似乎不大。Megas",
-      "sourceId": "rss-snapshot-851023e021afb50630e7",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-1c61d3ee78cd11efa39a",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "LINE無聲訊息正式轉收費！半夜傳訊怕吵人 「這招」限時免費用",
-      "source": "自由電子報 財經",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T10:40:23.000Z",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5644043",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "功能",
-        "LINE"
-      ],
-      "excerpt": "習慣半夜傳LINE訊息，又怕吵到親友的人要注意了，LINE原本開放所有用戶免費使用的「無聲訊息」功能，自昨（16）日起正式轉為LINE Premium付費會員專屬功能。不...…",
-      "sourceId": "rss-snapshot-1c61d3ee78cd11efa39a",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-1eadadd74556c2e8b0d2",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "米哈遊發表AI模型「Gamer」代玩《崩壞：星穹鐵道》回合戰鬥與數款小遊戲",
-      "source": "4Gamers",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T10:13:10.000Z",
-      "url": "https://www.4gamers.com.tw/news/detail/83365/mihoyo-gamer-ai-honkai-star-rail-anti-cheat",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "遊戲",
-        "米哈遊",
-        "崩壞：星穹鐵道"
-      ],
-      "excerpt": "米哈遊（miHoYo）旗下《崩壞》系列 AI 研發團隊（miHoYo Honkai AI R&D Team）與數間大學院校研究人員共同發表技術論文，公開一套能模擬真人操作遊玩 3D 與 2D 遊戲的通用視覺語言動作基礎模型「Gamer」，並展示在《崩壞：星穹鐵道》中執行主線任務與解謎的實機畫面。 米哈遊（miHoYo）旗下《崩壞》系列 AI 研發團隊（miHoYo Honkai AI R&D Team）與數間大學院校研究人員共同發表技術論文，公開一套能模擬真人操作遊玩 3D 與 2D 遊戲的通用視覺語言動作基礎模型「Gamer」，並展示在《崩壞：星穹鐵道》中執行主線任務與解謎的實機畫面。 據研究團隊在論文與專案頁面公開技術架構，Gamer 不透過依賴遊戲內部數據或專用 API，是以每秒 5 Hz擷取的螢幕畫面作為輸入，再輸出等效 30 Hz 的原生鍵盤按鍵狀態與滑鼠移動指令。 為了應對長時間任務中的記憶體限制與推理延遲，團隊逾 1 萬小時跨遊戲鍵鼠操作軌跡進行繼續預訓練、稀疏思考指令微調與時序感知強化學習，更為此開發「Streaming-vLLM」推理引擎，在 NVIDIA H200 硬體環境下將端到端請求延遲從 1,306 毫秒壓縮至 65.12 毫秒。 在《崩壞：星穹鐵道》的實機演示中，Gamer 可在雅利洛、仙舟「羅浮」與匹諾康尼等場景推進主線劇情的能力，包含跟隨 NPC 移",
-      "sourceId": "rss-snapshot-1eadadd74556c2e8b0d2",
-      "matchedRule": "competitor-global-game,mobile-top-grossing-games,competitor-game-event"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-d1283e020fdb653769e5",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《新天上碑》迎接感恩節推出「感恩麵包」、「佳餚考驗」、「金秋舉杯」等內容",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T09:49:06.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315180",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "億泰利"
-      ],
-      "excerpt": "由億泰利多媒體代理的線上遊戲《新天上碑》今日維護後至 12 月 22 日維護前推出「感恩節系列活動」，帶來「豐收加倍」、「美味簽到」、「火雞追擊」、「感恩麵包」、「佳餚考驗」、「金秋舉杯」及「暖心燉湯」等內容，希望讓玩家透過每日簽到、挑戰任務與蒐集節慶道具，享受加倍成長並兌換豐富獎勵。 ....",
-      "sourceId": "rss-snapshot-d1283e020fdb653769e5",
-      "matchedRule": "competitor-tw-game"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-1aee65ecfe25c917738c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "白宮前加密顧問：《清晰法案》輸給時間，規則改由 SEC、CFTC 寫",
-      "source": "ABMedia 區塊鏈媒體",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T09:48:46.000Z",
-      "url": "https://abmedia.io/patrick-witt-clarity-act-breakpoint",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算"
-      ],
-      "excerpt": "白宮前加密顧問 Patrick Witt 在 Solana Breakpoint 倫敦場檢討《清晰法案》失敗：政策歧見大致解決，但期中選舉前倫理議題吞掉一切；他認為再推整套法案機會很低，美國加密市場結構將改由 SEC、CFTC 以規則制定。 這篇文章 白宮前加密顧問：《清晰法案》輸給時間，規則改由 SEC、CFTC 寫 最早出現於 鏈新聞 ABMedia 。 美國加密市場結構法案《清晰法案》（Clarity Act）闖關失敗後，參與談判的白宮前加密顧問 Patrick Witt 首度公開檢討。他 11 月 16 日在 Solana 年度大會 Breakpoint 倫敦場上台受訪時說：「我們最後是輸給了時間。」 據 Decrypt 報導 ，Witt 到上個月為止擔任總統數位資產顧問委員會執行主任，主導白宮推動這部法案。他形容法案失敗是「美國領導力的失敗」，並說：「我深陷在 Clarity 裡，為了談這部法案過了一年多。」 Witt：政策歧見大致解決，敗在期中選舉前的倫理爭議 《清晰法案》9 月在參議院 程序表決以 49 比 50 遭否決 。Witt 說：「政策是好的，我們幾乎解決了所有政策上的分歧。」但隨著期中選舉逼近，「倫理這個政治議題吞掉了其他一切」。 民主黨對川普家族的加密事業有疑慮。Witt 承認川普涉入加密產業「可以說就是那個問題」，但他說總統已同意兩項倫理條款，其中第二項",
-      "sourceId": "rss-snapshot-1aee65ecfe25c917738c",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-e3da8c62e0bcbe4c000b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "預測市場 Kalshi 傳數月內推股票交易，7 月已買下券商",
-      "source": "ABMedia 區塊鏈媒體",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T09:48:12.000Z",
-      "url": "https://abmedia.io/kalshi-stock-trading-broker",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "市場",
-        "加密貨幣"
-      ],
-      "excerpt": "CNBC 引述知情人士說法，預測市場平台 Kalshi 將在未來幾個月推出股票交易，靠的是 7 月收購的券商 FB Securities；Kalshi 今年已陸續推出加密貨幣與貴金屬永續合約，體育合約則持續面臨各州官司。 這篇文章 預測市場 Kalshi 傳數月內推股票交易，7 月已買下券商 最早出現於 鏈新聞 ABMedia 。 預測市場平台 Kalshi 準備跨足股票交易。 CNBC 美東時間 11 月 16 日 引述一名知情人士說法，Kalshi 將在未來幾個月內推出股票交易服務，這也是它進軍傳統金融市場至今最大膽的一步。 《華爾街日報》最先報導這項計畫。CNBC 的知情人士說，Kalshi 能做股票交易，是因為它今年 7 月買下券商 FB Securities。 7 月收購的券商 FB Securities，去年 12 月才完成 SEC 登記 依美國金融業監管局（FINRA） BrokerCheck 資料 ，FB Securities 2024 年在德拉瓦州成立，2025 年 12 月向美國證券交易委員會（SEC）完成登記。FB Securities 沒有回應 CNBC 的置評請求。 Kalshi 近半年已陸續把產品從事件合約往外擴：今年 5 月底獲准上架加密貨幣永續合約，7 月向美國商品期貨交易委員會（CFTC）申請事件合約以外的產品，9 月推出黃金、白銀等貴金屬永續合約",
-      "sourceId": "rss-snapshot-e3da8c62e0bcbe4c000b",
-      "matchedRule": "industry-game-market"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-f7a7dd5108b8a7dbf834",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《勝利女神：妮姬》於韓國發生貨運車輛火災事故導致快閃店部分商品燒毀 將取消販售",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T09:40:22.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315178",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "勝利女神：妮姬",
-        "勝利女神:妮姬"
-      ],
-      "excerpt": "GNFTOYZ 今日透過官方 X 宣布，原定於「Doro&times;春植 快閃店 in 釜山」推出的 「勝利女神：妮姬 PVC 軟膠隨機鑰匙圈（共 14 款）」商品， 因故不得不取消販售。 官方在公告中指出，由於在韓國國內運輸過程中發生貨運車輛火災事故，導致該商品全數燒毀，因此在本次快閃活....",
-      "sourceId": "rss-snapshot-f7a7dd5108b8a7dbf834",
-      "matchedRule": "mobile-top-grossing-games"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-fa99cb7f755bddb2e3d3",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "宮本茂獲選 D.I.C.E. Awards 首屆「傳奇獎」 每十年至多頒發一次的特殊榮譽",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T09:30:56.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315177",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "遊戲",
-        "產業"
-      ],
-      "excerpt": "美國互動藝術與科學學會（Academy of Interactive Arts & Sciences，AIAS）宣布，任天堂代表董事兼特別顧問宮本茂獲選為第 30 屆 D.I.C.E. Awards 新設立的「傳奇獎（Legend Award）」首位得主，表彰他長年對遊戲產業及互動娛樂領域的貢獻。這項新....",
-      "sourceId": "rss-snapshot-fa99cb7f755bddb2e3d3",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-0a0ecf1172c038fee8f8",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "熱血重燃！《FreeStyle2 Classic: Street Basketball》代理權確定！",
-      "source": "遊戲基地",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T09:19:39.000Z",
-      "url": "https://news.gamebase.com.tw/news/detail/99441978",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "樂意傳播"
-      ],
-      "excerpt": "樂意傳播今（17）日宣布，取得由韓國遊戲開發商 JOYCITY 所研發的《FreeStyle2 Classic: Street Basketball》代理權，並預告這款經典街頭籃球遊戲即將進軍台灣、香港及澳門市場。 《FreeStyle2 Classic: Street Basketball》承襲了獨特的街頭籃球氛圍與經典美式塗鴉視覺，並以華麗的指尖技巧與個性鮮明的角色為核心。在這裡，玩家的操作極限、團隊默契與戰術攻防，都將成為主宰比賽勝負的關鍵因素！ 傳奇老江湖將能在此重溫當年透過華麗的運球技巧晃倒對手的「Ankle Breaker」神技，而新世代玩家也將報隊上場，預計再度掀起 3v3 街頭籃球的電競風潮！ 遊戲中收錄了各具天賦的街頭球員，其中角色更搭載了極具視覺張力的「變身機制」。當玩家在球賽關鍵時刻啟動變身，不僅能解鎖華麗的專屬動作，還能瞬間改變場上的攻防節奏，這項設計不僅帶來強烈的視覺效果，更與玩家指尖操作完美結合，為 3v3 對戰帶來了更豐富的戰術選擇與戰局變化。玩家將能憑藉自身精準的判斷與操作，自由操縱各具特色的角色陣容，碰撞出千變萬化的戰術火花 。無論是渴望重溫街頭鬥牛情懷的回歸老玩家，或是初次上場、想一展身手的新玩家，都能在極高自由度的搭配中，輕鬆找到專屬於自己的球場 Style！ 曾經在球場上寫下輝煌戰績的球員們，準備好再度集結、稱霸全場了嗎？《FreeStyle",
-      "sourceId": "rss-snapshot-0a0ecf1172c038fee8f8",
-      "matchedRule": "competitor-brand"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-5227e93d2a8bbc5c2cc3",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "a16z、Clay 都設「生態系」職位：AI 內容越多，新創與創投為何越重視真人關係？",
-      "source": "科技報橘 TechOrange",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T09:09:00.000Z",
-      "url": "https://techorange.com/2026/11/17/business-tech-jobs-ai-ecosystem/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "行銷",
-        "社群"
-      ],
-      "excerpt": "《紐約時報》近日報導，在 AI 生成內容氾濫之際，引領 AI 革命的人，也在自家產業加倍投入面對面的人際關係。人脈經營在科技業向來至關重要，所謂的「熟人引薦」（warm intros）、創辦人晚宴與校友社群，不僅是這個產業文化的核心，也是談成交易的關鍵。 但近來，新創公司與創投業者更加重視人與人之間的連結，開始聘用專門負責「生態系」（ecosystem）的人才。這類職位的名稱包括「新創生態系主管」（start-up ecosystem lead）或「生態系成長經理」（ecosystem growth manager），主要代表公司建立或維繫各方之間的關係。 新創、創投紛設「生態系」職位，重新定義人脈經營工作 擔任這類職位的人，日常工作往往包括規劃活動、促成合作夥伴關係、支援客戶，以及主持教育訓練。這些任務本身並非前所未見，不同的是企業如何定義這些工作。創投公司 Slow Ventures 合夥人 Yoni Rechtman 表示：「當企業談論生態系時，指的是試著培養並經營更廣的網絡，對象不只是客戶，還包括合作夥伴、經銷通路、支持者與擁護者。」 另一家創投 Andreessen Horowitz 將生態系定義為「創投業中由下而上傳遞信任的管道」（the bottom-up vector of trust in venture），該公司的「生態系主管」則形容自己的工作「專注於擴展並強化",
-      "sourceId": "rss-snapshot-5227e93d2a8bbc5c2cc3",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-27acf7238058a0623d7c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《救世者之樹：新世界》攜《超人力霸王》系列聯動，11月26日即將「感恩公測」！",
-      "source": "遊戲基地",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:58:22.000Z",
-      "url": "https://news.gamebase.com.tw/news/detail/99441976",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "MMORPG",
-        "公測"
-      ],
-      "excerpt": "你體內沉睡的光之力量，此刻覺醒&mdash;&mdash;備受亞洲玩家喜愛的 MMORPG《救世者之樹：新世界》正式宣布，將與全球聞名的「超人力霸王系列」展開年度重磅聯動活動。恰逢 11 月 26 日感恩節，《救世者之樹：新世界》以「感恩公測」為名，攜全新聯動玩法、史詩級全服大事件、豪華福利矩陣、官方創作激勵計畫以及 30 天限時狂歡慶典，向每一位陪伴諾恩大陸的玩家致以最誠摯的謝意。 光之降臨，四大超人力霸王英雄集結諾恩大陸 本次聯動圍繞「光之巨人降臨諾恩大陸」展開，一次性帶來四大超人力霸王英雄的全新聯動玩法與兩場覆蓋亞洲 11 地區的全服大事件，是《救世者之樹：新世界》年度企劃中最具分量的一次內容更新。 戰鬥陣容方面，兩款全新幻果，金幻果【傑洛】&紅幻果【迪卡】正式登場，且均設有免費取得方式，讓每位玩家都有機會和光之巨人一起冒險。與此同時，兩張全新聯動限定紅卡【傑特】與【歐布】同步開放，啟用覺醒後即可解鎖極致屬性加成，為戰力構建提供更多策略選擇。 本次聯動還將開啟兩場全服玩家大型事件。在「復活！迪卡超人力霸王」聚光喚醒活動中，亞洲 11 地區玩家將共同收集光之力量，復活迪卡並助其進化為「閃耀迪卡」。跨服共鬥世界 BOSS 戰也將打響，炎魔戰士基里艾洛德人 II 襲擊諾恩大陸，11 地區勇者同畫面集結迎戰，騎士團限時副本同步開放，擊退強敵即可取得遠超日常的高額收益與聯動專屬獎勵。 ",
-      "sourceId": "rss-snapshot-27acf7238058a0623d7c",
-      "matchedRule": "industry-game-release"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-27cac6eacfbf7988ffa4",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《SD 鋼彈 G 世代 永恆》故事事件「新機動戰記鋼彈 W G-UNIT」於今日登場",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:53:57.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315169",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "遊戲",
-        "google"
-      ],
-      "excerpt": "Bandai Namco Entertainment Inc. 宣布，App Store、Google Play 專用智慧型手機遊戲《SD 鋼彈 G 世代 永恆》的故事事件「新機動戰記鋼彈 W G-UNIT」已於今日登場。另外，UR 單位「海德拉鋼彈 (EX)」/ UR 角色「瓦爾達‧法奇爾」、以及 UR 單位....",
-      "sourceId": "rss-snapshot-27cac6eacfbf7988ffa4",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-cd6720560b7c2972ed1b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《斯普拉遁3》更新開放X比賽雙排 2026冬Chill Season試行",
-      "source": "4Gamers",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:46:20.000Z",
-      "url": "https://www.4gamers.com.tw/news/detail/83361/splatoon-3-ver-12-0-0-x-battle-duo-splatoon-raiders-demo",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "未來",
-        "任天堂"
-      ],
-      "excerpt": "任天堂宣布《斯普拉遁 3》（Splatoon 3）將於 11 月 18 日推出 Ver. 12.0.0 更新，針對多項武器性能與對戰配對機制調整，其中 X 比賽（X Battle）終於開放好友雙人組隊參賽，預計「2026 冬 Chill Season」開始試行，任天堂將觀察實際遊玩情況，再決定未來賽季是否繼續保留。 任天堂宣布《斯普拉遁 3》（Splatoon 3）將於 11 月 18 日推出 Ver. 12.0.0 更新，針對多項武器性能與對戰配對機制調整，其中 X 比賽（X Battle）終於開放好友雙人組隊參賽，預計「2026 冬 Chill Season」開始試行，任天堂將觀察實際遊玩情況，再決定未來賽季是否繼續保留。 過去 X 比賽採單人配對，Ver. 12.0.0 更新後，玩家將能與一名好友組成雙人小隊參賽，但即使以雙人組隊形式加入，對戰仍維持原本的 8 人、4 v 4 規模，配對系統也會確保雙方隊伍的組隊人數一致。 舉例來說，假如玩家所在隊伍有 2 人以好友組隊形式參賽，對手隊伍也必須有 2 名組隊玩家，避免只有單方面擁有組隊優勢的情況。 明日11月18日(水)10時より、『スプラトゥーン3』の更新データVer.12.0.0を配信します。 詳しい更新内容は下記のページをご覧ください。 https://t.co/oNIyQcLAOn https://t.co/A89bP",
-      "sourceId": "rss-snapshot-cd6720560b7c2972ed1b",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-d2f1fe7b2de322840d08",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "55 吋 E Ink Marquee 彩色資訊看板進駐國資圖，結合生成式 AI 互動",
-      "source": "TechNews 科技新報",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:39:34.000Z",
-      "url": "https://technews.tw/2026/11/17/55-inch-color-epaper-signage-rolled-out-at-nlpi/",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "互動",
-        "AI"
-      ],
-      "excerpt": "元太科技的 55 吋 E Ink Marquee 彩色電子紙看板首度應用落地，導入位於台中的國立公共資訊圖書館 […]",
-      "sourceId": "rss-snapshot-d2f1fe7b2de322840d08",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-92a5695e0b9cd6746644",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "喪屍末日射擊遊戲《TANK Z》Nintendo Switch版確定11月26日全球發售！",
-      "source": "遊戲基地",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:34:04.000Z",
-      "url": "https://news.gamebase.com.tw/news/detail/99441975",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "SWITCH"
-      ],
-      "excerpt": "全球遊戲發行商 CFK於今日（17 日）宣布，由韓國遊戲公司 SUPERSALT 開發的射擊遊戲《TANK Z》，Nintendo Switch 版全球發售日確定為 11 月 26 日（四）。本作曾在行動平台上獲得眾多玩家支持，此次以 Nintendo Switch 下載版全新登場。Nintendo Switch 版由 CFK 親自負責移植開發。 《TANK Z》是一款以喪屍病毒毀滅的 20XX 年為背景的射擊遊戲。舞台是人類最後的希望之城「釜山」。玩家將駕駛在舊倉庫裡找到的舊型原型坦克，迎戰從四面八方湧來的喪屍群，一路開闢出生路。戰鬥並非孤軍奮戰。警察、消防員、醫生等原本從事各行各業的倖存者會登上坦克加入隊伍，以各自的專屬技能支援戰鬥。坦克也依種類不同，火力與性能各有差異。選擇哪一輛坦克、搭載哪些倖存者，戰鬥的走向就會隨之改變。關卡愈往後，湧來的喪屍數量與種類也隨之增加。前一關行得通的編組，到了下一關便會受阻，必須重新調整編組尋找突破口。 《TANK Z》遊戲特色 從四面八方湧來的喪屍群 佈滿整個畫面的喪屍群從四面八方逼近坦克。只守住單一方向是撐不住的，必須綜觀整個戰場來分配火力。 坦克與倖存者的組合 警察、消防員、醫生等原本過著不同人生的倖存者加入坦克，以各自的專屬技能作戰。坦克也依種類不同，火力與性能各有差異。選擇什麼、搭載誰，戰鬥便會截然不同。 每一關都不同的戰略 關卡愈往",
-      "sourceId": "rss-snapshot-92a5695e0b9cd6746644",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-37964230da51be48ee6b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Valve創辦人Gabe四億美元遊艇豪華內裝曝光 船員福利讓同業直呼不可思議",
-      "source": "4Gamers",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:27:34.000Z",
-      "url": "https://www.4gamers.com.tw/news/detail/83360/valve-gabe-newell-superyacht-gaming-room-crew",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "遊戲",
-        "youtube"
-      ],
-      "excerpt": "Valve 創辦人兼 Steam 平台推手 Gabe Newell 的超級遊艇藉著遊艇專業媒體《SuperYacht Times》近日於在 YouTube 發布導覽影片更以標題「他與員工共餐？！」引發玩家關注，展現船上具有打破傳統豪華遊艇的配置以及玩家稱羨的高級遊戲間，頗析船艙設計與船員福利。 Valve 創辦人兼 Steam 平台推手 Gabe Newell 的超級遊艇藉著遊艇專業媒體《SuperYacht Times》近日於在 YouTube 發布導覽影片更以標題「他與員工共餐？！」引發玩家關注，展現船上具有打破傳統豪華遊艇的配置以及玩家稱羨的高級遊戲間，頗析船艙設計與船員福利。 Gabe Newell 近年以豪華遊艇愛好者聞名，除了在 2025 年傳出以船隻為主要生活據點外，更於同年收購荷蘭遊艇製造商 Oceanco，親自參與建造這艘個人第 3 艘超級遊艇「Leviathan」據說造價四億美元。 影片指出最令遊艇產業驚訝的空間位於入口處的主客廳。相比一般超級遊艇的主客廳多半作為招待賓客的社交大廳，但 Gabe Newell 要求將擺滿桌椅的寬敞主客廳規劃為與全體船員共同進餐的餐廳，每天與船員一同享用三餐，讓設計師感到不可思議。 上層甲板則是整艘船最具玩家氣息的娛樂場所。船尾上層甲板設有一座可安裝 NBA 標準高度籃框的戶外籃球場，走過大型落地拉門後，便是配置 15 座電競筆電",
-      "sourceId": "rss-snapshot-37964230da51be48ee6b",
-      "matchedRule": "industry-platform-business,industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-9afcc077e1e190f8bb8c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "機器人規格尚未定型，台廠如何搶得話語權？鴻海、華碩、Google 談場域新機會",
-      "source": "科技報橘 TechOrange",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:13:05.000Z",
-      "url": "https://techorange.com/2026/11/17/hhtd-2026-taiwan-robot-panel/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "發展",
-        "產業"
-      ],
-      "excerpt": "兩台不同品牌的機器人在一家醫療業者的走道上卡住，因為彼此不會溝通。這是 Google Cloud AI 解決方案資深協理李浩賓於 10/31，在「台灣在 AI 時代的新經濟定位」座談中分享的海外案例。這場座談屬於 2026 鴻海科技日週六場的「台灣 AI 機器人產業開發大會」（由鴻海科技集團與《科技報橘》合辦），由科技報橘社長戴季全主持，與談的還有鴻海科技集團機器人事業處總經理郭柳宗，以及華碩電腦實體 AI 解決方案－人形機器人事業部總經理王恆聰。 戴季全在座談後段拋出一個對比：PC 產業發展時，美國客戶開出規格，台廠照規格生產，比的是良率、速度與規模；如今機器人的規格，似乎得靠台灣自己定義。沒有客戶先把規格開好，台廠該從哪裡切入，又要怎麼把機器人複製到更多場域？ 先攻數千條 SMT 線這類「共通場域」：鴻海為何認為量起來，供應鏈才會跟上？ 郭柳宗回答戴季全的第一個提問時直言，台灣的機器人供應鏈「還不見得那麼的成熟」；他提到，如同鴻海董事長劉揚偉前一天所說，鴻海集團希望在垂直整合上有所貢獻。他也看到機會：美國基於政治因素，逐漸要求機器人零組件不能來自紅色供應鏈；而過去製造業因為成本便宜移往中國，如果自動化機器人有機會在工業場景落地，他認為製造業也有機會慢慢移回台灣。戴季全補充，過去製造業往勞動成本低的地區移動，但人的薪資會越來越高；機器人則相反，折舊攤提會隨著使用越來越低，模型與技",
-      "sourceId": "rss-snapshot-9afcc077e1e190f8bb8c",
-      "matchedRule": "industry-platform-business,industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-6924c8a762ae99e95b88",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "蘋果 AI 進入付費時代？Siri 複雜指令與圖片生成將受「每台裝置」額度管控",
-      "source": "TechNews 科技新報",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:10:16.000Z",
-      "url": "https://technews.tw/2026/11/17/apple-siri-ai-usage-limit/",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "功能",
-        "蘋果"
-      ],
-      "excerpt": "蘋果（Apple）近期正針對 Siri AI 與部分 Apple Intelligence 功能，測試全新的「 […]",
-      "sourceId": "rss-snapshot-6924c8a762ae99e95b88",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-e485080cc7fbf3e017bc",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "阿里巴巴稱 Qwen4-Max 任務成本降約六成，分析師：企業還要算重試與人工驗收",
-      "source": "科技報橘 TechOrange",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:00:09.000Z",
-      "url": "https://techorange.com/2026/11/17/alibaba-qwen4-max-cost-per-task-enterprise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "產業",
-        "阿里巴巴"
-      ],
-      "excerpt": "阿里巴巴 11/16 發表新旗艦模型 Qwen4-Max，稱它是千問（Qwen）家族迄今能力最強的模型。阿里巴巴依自家測試指出，和前代 Qwen3.8-Max 相比，Qwen4-Max 每項任務的平均成本降低約六成；官方也拿它和 Anthropic、OpenAI 的旗艦模型比較，16 項測試中有 6 項領先 Claude Opus 5.5。 阿里巴巴主打的，不只是每百萬 token 的單價，而是完成一項任務要花多少錢。不過，廠商在自家測試中算出的成本，能不能代表企業實際拿到的帳單？企業評估或更換模型時，又該把哪些成本算進去？ 啟用參數少四分之一、API 降價，Qwen4-Max 和美國旗艦模型比互有勝負 Qwen4-Max 採用混合專家（Mixture of Experts, MoE）架構：模型內有許多「專家」子網路，每次只叫用其中一部分，總參數大，每次的運算量卻較小。Qwen4-Max 總參數 2.4 兆，每個 token 只啟用 710 億參數；阿里巴巴表示，在同為 2.4 兆的規模下，啟用參數比 Qwen3.8-Max 少 25%。官方也稱，它具備原生視覺能力，支援 100 萬 token 的上下文視窗（context window，模型一次能讀進的內容長度）。 Qwen4-Max 的成本數字，出自阿里巴巴自建的基準測試 Work360，涵蓋 721 個專業領域的高難度產業任",
-      "sourceId": "rss-snapshot-e485080cc7fbf3e017bc",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-google-news-492f5111e4006ce36859",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "台灣Google Play 2026年度最佳榜單出爐 明日方舟：終末地、DramaBox上榜",
-      "source": "Yahoo台灣新聞",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNbEJtTnBoQng2ZGNtQUtGeFI3ZUdnMDlxWGNvaHluVmxSRWVwM1VLb1h5U3gwcDcxQ001TktYU0JmSjlTT25NRzh0T3QyR3BHYml2N0wwaU13UjBZQkVVdUxpb2JBcXZFbjRfQ0dYdzZIbEp1S0huVzYzQUQxMEpvdVVoWlNuVk9Nd1A1NVdaamlJLU0yRXF1Sk1NTEFhT0FJZDNtMHhoUEdDSmczVjgyTjkxczB2N1ZlY1o3aDBKT0MtX20wajg2aFU1MkNoSVUxOUV0eWdfODhQMmZReHhUcThKcFMxcl9hY2MxbExnUU1uUXdhakFycWpYRnpSalN3d1BUYXU1b0lxSC1LLXEwaks3ck5Qb2pVY0RnWHZ1Y1NjUGhTeENNa19qa3Z0UW9jUVUyUnozNA?oc=5",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "明日方舟",
-        "明日方舟：終末地"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-492f5111e4006ce36859",
-      "matchedRule": "mobile-top-grossing-games,mobile-game-watchlist"
-    },
-    {
-      "id": "softworld-api-google-news-c53da0e2755ffbbfcbd0",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "台灣Google Play 2026年度最佳榜單出爐 你最愛的程式、遊戲上榜沒？",
-      "source": "Yahoo台灣新聞",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQOFVpUTR3WHVWQUJNY2Y1MkhMVFFpY2ZxY3RXMS1VbWdBdXh5WWx4TWlXcGJVaGd0amRXaE5mQkFhTVFnQ0xZMmJfNWdIeF9iZXdYVV9rUTJNZnZwMzJRd01jSkRJYzJXblFOMTNCYURRWmdpaEw0YkFycGoycm85MXhZQk9oaEJmbWEwQUVxclNtLVplNE5JMFB2OXc1WW1lZHAtdHVSUExvcXViNVdRNE9YcGVfeG43MTJlaDRiclNwd1lpSDN2Q2RweUVMNklvZ3JwX1ZxZk9uaHp6SEx5Z0d5dFdweFVYRFNnREpIU21EX25ibXJRaDhmbWg0N0dUTGJOLUNhSERlQUtJWEtDcEQ0REVRTmRuRkk0Z2wzOHBxdC1GejkxNTIyeFo4cVBwX3luZ0c0aXppd3pmOXpRTGtYYmtpeTNPaS1Bd3RWVVdQMHRPRHFLejNjN1F0WlIxLWcyQURLaw?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "遊戲",
-        "google"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-c53da0e2755ffbbfcbd0",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-google-news-c01df3316bd653b338f2",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "3家純網銀累虧72.9億、年減17% 金管會：LINE Bank已轉盈、三家全轉盈「無明確時程」",
-      "source": "太報",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95Q2pWMkVNVHA5eVZ4aUJ6VVJlRWlDd3NTYkFrWU9lQjBqdmg3R3FFMUhLcFJaSXFndkJJeW9ULUVCbEJqRld6cDY1QzRhZkFxWjRmY3hIN3kzNEdO?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "line bank"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-63c1a2085de0c2df0077",
-      "matchedRule": "taiwan-payment-google-news"
-    },
-    {
-      "id": "softworld-api-google-news-6c622a25644963bb43ce",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "三星攜手Visa推掃碼支付 Samsung Wallet進軍亞太跨境掃街",
-      "source": "理財周刊",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0eklJTHFSbEItM2c4UlYxT19xUzc1TU16eElFWmZfLWdDeGhiWXZodTZkS182ai1OMGdKYlJSME8tdHVkXzBidDRHZmpnQUdTYThuOHNFRDVtZlEybzNzbE5RNmZzRWxJdnZqb0hCRQ?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "掃碼支付"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-6c622a25644963bb43ce",
-      "matchedRule": "taiwan-payment-google-news"
-    },
-    {
-      "id": "softworld-api-google-news-eeff1d33c953fb919806",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "LINE Pay Money 開放登錄TPASS 2.0+ 常客優惠，雙北公車最高享63% 回饋並新增台北市學雜費繳納功能",
-      "source": "T客邦",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2VRbzEya25POUo5QU41akV2Ti1ZbWlvWlA1em1VYnB4eTRkQU1NMWZ2azJZWlBReGVFSDZRd3Z1VFdCSXpwMXFhb0hqdmRhYlpjNnFHc1BqUUJlcUJIZHVUbUtzRnhQSHVLLTRlX29EQW04VzFQeE5obDloWHA5M1NTTlNfWlFS?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "line pay",
-        "line pay money",
-        "功能"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-eeff1d33c953fb919806",
-      "matchedRule": "taiwan-payment-google-news,industry-platform-business"
-    },
-    {
-      "id": "softworld-api-google-news-69178f2b672dacc520c7",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "LINE「這1免費功能」突要收費！大批用戶批吃相難看",
-      "source": "民視新聞網",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yLXM3eGFzMTBGLUxQUTRoTmo0TEFLc0pNWWdDS0ZiY0hUSjZra2s5TktHRGVjTG9KUkEyYk8tVGp5eTZXN1pudVo2QkYxV0Y0VWRXckZtLXd0NVEtTllCSA?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "功能",
-        "LINE"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-bf552c9d9f3377fbbcd8",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-google-news-b75f8c91cb769251ca5e",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "電商不只比折扣！Klook、蝦皮購物如何靠AI創新與服務體驗奪口碑之星？",
-      "source": "民視新聞網",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hTGs0LThncmpFcmhUaTFCaERhZWlKbUpLT2ozTWh5VFdhS2kyZ0FSNVZqRzhJMFNlSkpNQTY0ZHZTY09QeExfM1Q1ZzJKRi1RLVlfeXNOM0xuNW5TVWZVUw?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "購物"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-b75f8c91cb769251ca5e",
-      "matchedRule": "industry-ai-commerce,industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-fc2b5b87a996e17e512f",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "highbrow 宣布《龍村3》歡慶上線半週年，RESCENE 特別聯動開放事前預約",
-      "source": "遊戲基地",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T07:59:09.000Z",
-      "url": "https://news.gamebase.com.tw/news/detail/99441974",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "手遊",
-        "RPG",
-        "事前預約"
-      ],
-      "excerpt": "highbrow於 11 月 6 日宣布，旗下收集養成 RPG 手遊《龍村3》迎來上線半週年，邀請韓國女團 RESCENE 擔任遊戲專屬代言人，並於 11 月 19 日特別聯動正式登場前，開放事前預約。玩家可於 11 月 19 日更新上線前，至事前預約頁面完成預約。所有完成預約的玩家皆可獲得「RESCENE 特別禮盒」，內含可從 5 款 RESCENE 龍中任選 1 款的「RESCENE 龍自選箱」，以及馴龍師時裝「應援髮箍」、武器外觀「應援手燈」、翅膀時裝「應援翅膀」與特別稱號「REMINE」等聯動限定道具。 本次聯動將推出 5 款全新的「RESCENE 龍」，各自融入 5 位成員的個人特色。5 款龍分別對應隊長 Woni（火屬性）、Minami（水屬性）、Zena（光屬性）、May（土屬性）與 Liv（暗屬性）。 更新前後也將陸續推出多項活動。11 月 12 日至 18 日將舉辦為期 7 天的「D-7 倒數簽到活動」，玩家登入簽到即可獲得養成資源。玩家邀請好友加入或回歸遊戲時，邀請者與受邀者皆可獲得「RESCENE 召喚道具」。11 月 19 日更新後至 12 月 17 日，官方將舉辦社群分享活動，從參加者中抽出 100 名得獎者，送出 RESCENE 親筆簽名專輯、龍造型抱枕、月曆等周邊好禮。所有參加者皆可獲得遊戲內獎勵。 highbrow 表示：「我們很高興終於能公開《龍村",
-      "sourceId": "rss-snapshot-fc2b5b87a996e17e512f",
-      "matchedRule": "industry-game-release"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-ada8281b6dc9dbbe81c4",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "XBOX請「醫生」免費開證明給玩家請假打《GTA6》網笑圖片有聲音",
-      "source": "4Gamers",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T06:49:08.000Z",
-      "url": "https://www.4gamers.com.tw/news/detail/83356/dj-khaled-dr-xbox-doctors-notes-gta-6-gaming-day-off",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "XBOX"
-      ],
-      "excerpt": "《GTA 6》將於 11 月 19 日推出，不少玩家們安排好發售日的休假計畫，Xbox 也在這個節骨眼推出特別企畫，找來美國饒舌歌手暨音樂製作人 DJ Khaled 化身「Dr. XBOX」替玩家免費開立醫師證明，鼓勵大家放下工作、拿起控制器，好好享受遊戲時光。 《GTA 6》將於 11 月 19 日推出，不少玩家們安排好發售日的休假計畫，Xbox 也在這個節骨眼推出特別企畫，找來美國饒舌歌手暨音樂製作人 DJ Khaled 化身「Dr. XBOX」替玩家免費開立醫師證明，鼓勵大家放下工作、拿起控制器，好好享受遊戲時光。 「Dr. XBOX」活動於 11 月 16 日 在 Xbox 官方部落格公開 ，玩家前往專屬網站 DrXBOX.com 就能取得一份由 DJ Khaled 親自「開立」的個人化診斷證明，而 DJ Khaled 經手的歌常在 Intro 或其他段落出現「we the best」、「another one」、「GOD did」，不少網友笑看圖片就聽得到聲音。 DJ Khaled 在本次活動安排了相當專業的新身分，「有些人認識我 DJ Khaled，有些人知道我是熱門歌曲製作人、提供重要關鍵的男人，但今天請叫我 Dr. XBOX。」 根據 Dr. XBOX 的研究，他最近觀察到全球玩家出現一種普遍症狀，包括手指不自覺抽動、控制器使用過度造成手部痠痛、深夜夢見還在玩遊戲，",
-      "sourceId": "rss-snapshot-ada8281b6dc9dbbe81c4",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-58ccf8255272bfecfa29",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Apple日本直營店寶可夢聯名禮品卡附iPhone專屬桌布，還有機會遭遇《Pokémon GO》「啃果蟲」",
-      "source": "4Gamers",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T06:00:00.000Z",
-      "url": "https://www.4gamers.com.tw/news/detail/83357/apple-gift-card-pokemon-special-edition-with-pokemon-go-applin",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "Pokémon GO",
-        "合作",
-        "蘋果"
-      ],
-      "excerpt": "Apple 蘋果與株式會社寶可夢（The Pokémon Company，寶可夢公司）聯手合作寶可夢 30 週年企劃，在日本境內 11 家 Apple Store 直營店推出限量版《Apple Gift Card Pokémon Special Edition》。 Apple 蘋果與株式會社寶可夢（The Pokémon Company，寶可夢公司）聯手合作寶可夢 30 週年企劃，在日本境內 11 家 Apple Store 直營店推出限量版《Apple Gift Card Pokémon Special Edition》。 《Apple Gift Card Pokémon Special Edition》選用最能呼應自家品牌形象的「啃果蟲」當作封面圖樣，透過背面的 QR Code 可下載 3 款 iPhone 原創桌布。 這款特別版禮品卡自 2026 年 11 月 16 日起販售至 11 月 30 日止，每人限購 3 張，數量有限售完為止。每張禮品卡可自訂儲值 1,000 円 ~ 250,000 円，可使用在 App Store的應用程式、訂閱服務等Apple相關購物。 活動期間日本境內 11 家 Apple Store 直營店同步推出 App Store 的「‎We♡Pokémon」宣傳企劃，同時還設置專屬補給站牌。該補給站牌於店舖營業時間內（10:00 - 21:00）會持續",
-      "sourceId": "rss-snapshot-58ccf8255272bfecfa29",
-      "matchedRule": "mobile-top-grossing-games,industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-468feb7adcf42ad45766",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "「多兒」到《Pokémon GO》要你上課 完成7日《Duolingo》語言課程解鎖專屬獎勵",
-      "source": "4Gamers",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T04:56:36.000Z",
-      "url": "https://www.4gamers.com.tw/news/detail/83354/pokemon-go-duolingo-collaboration-event-2026",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "Pokémon GO"
-      ],
-      "excerpt": "《Pokémon GO》與語言學習應用程式《多鄰國 Duolingo》展開跨應用程式聯名合作，透過探索寶可夢與學習新語言的樂趣，串連全球訓練家與學習者同步參與兩款平台推出的特別活動。被玩家俗稱「情勒鳥」的多兒將透過一系列限時任務讓玩家獲得特殊獎勵。 《Pokémon GO》與語言學習應用程式《多鄰國 Duolingo》展開跨應用程式聯名合作，透過探索寶可夢與學習新語言的樂趣，串連全球訓練家與學習者同步參與兩款平台推出的特別活動。被玩家俗稱「情勒鳥」的多兒將透過一系列限時任務讓玩家獲得特殊獎勵。 《Pokémon GO》玩家須更新至《Duolingo》最新版本應用程式，參與限時特別任務「多兒的寶可夢派對」。在《Duolingo》任一語言課程中完成 1 堂課即可獲得首次獎勵，之後每天只要至少完成1堂課都能領取全新獎勵，內容包含最多4款《Duolingo》個人頭像專用寶可夢服裝，以及《Pokémon GO》限時調查的優惠代碼。 在《Pokémon GO》方面，透過限時調查優惠代碼前往《Pokémon GO》Web Store 兌換後能開啟聯名主題限時調查，與維羅博士在完成遊戲課題的同時練習語言。領取調查時可自行選擇1種語言，後續調查課題即會以該選定語言顯示；若在解題過程中卡關，也可留意維羅博士提供的提示。 🟢🤝🤩 Trainers, get ready to Duolin-GO! ",
-      "sourceId": "rss-snapshot-468feb7adcf42ad45766",
-      "matchedRule": "mobile-top-grossing-games"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-7332166d0f628c344099",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "47% 收入被前十名壟斷，極簡主義資產為何才是穿越週期的贏家？",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T04:32:07.000Z",
-      "url": "https://www.blocktempo.com/castle-labs-defi-revenue-concentration-minimalist-assets-cycle-survival/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDC",
-        "Tether",
-        "Circle"
-      ],
-      "excerpt": "加密市場的資金與利潤正以極快速度向頭部龍頭集中。Castle Labs 研究指出，若不計穩定幣發行商，排名前十 […] 〈 47% 收入被前十名壟斷，極簡主義資產為何才是穿越週期的贏家？ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 加密市場的資金與利潤正以極快速度向頭部龍頭集中。Castle Labs 研究指出，若不計穩定幣發行商，排名前十的去中心化協議在過去一年攫取全產業 47% 的協議總收入，其代幣更貢獻持幣群體 73% 的超額回報。當現金流成為定價核心，「極簡主義資產」或許才是穿越週期的關鍵。 （前情提要：Robinhood 前工程師認罪！拿上幣名單搶先炒 Hyperliquid） （背景補充：Backpack拿下CFTC牌照：Solana要當美國金融API，neo-brokerage時代來襲） Castle Labs 發布長篇研報指出，加密市場的資金與利潤正以極快速度向頭部集中。若不計入 Tether 與 Circle 等中心化穩定幣發行商，排名前十的去中心化協議在過去一年間攫取了全產業 47% 的協議總收入；而對二級市場代幣持有者而言，前十核心協議代幣更貢獻了持幣群體 73% 的超額回報。這組資料揭示了一個底層規律：具備持續現金流能力的協議，正逐漸被市場作為防禦與進攻兼備的優質資產來定價。 前十協議壟斷 47% 收入、73%",
-      "sourceId": "rss-snapshot-7332166d0f628c344099",
-      "matchedRule": "stablecoin-core,stablecoin-circle"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-d1847a9d4eaaf019ebea",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Google 首度發現 AI 自動化攻擊：無人介入就能從修補程式反推漏洞、發動攻擊",
-      "source": "科技報橘 TechOrange",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T04:17:48.000Z",
-      "url": "https://techorange.com/2026/11/17/threat-intelligence-agentic-threat-activity-crosses-significant/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "91APP",
-        "管理",
-        "google"
-      ],
-      "excerpt": "Google 旗下威脅情報小組（Google Threat Intelligence Group，GTIG）近日發布最新一期 AI 威脅追蹤報告（GTIG AI Threat Tracker），指出該小組首度觀察到，攻擊者在完全無人介入的情況下，利用 AI 框架從軟體安全修補程式反推出漏洞攻擊程式。GTIG 表示，越來越多攻擊者從單純對 AI 下指令，轉向部署自主多代理框架與自動化漏洞利用流程，AI 遭惡意利用的威脅態勢已來到關鍵轉折點。 《SiliconANGLE》指出，GTIG 在兩個月前的上一期報告中，仍稱尚未觀察到攻擊者在真實環境中部署全自動攻擊流程，情況在過去一季出現轉變。根據《The Decoder》報導，Google 在報告的 LLM 成熟度時間軸中，將目前的攻擊活動歸在第 5 級，即 AI 工具能在極少人力介入下執行多個攻擊階段，並預估再過幾個月就會出現更強大的攻擊。 Google 首度觀察到 AI 全自動利用漏洞，安全修補程式反成攻擊線索 GTIG 在一台對外曝露的暫存伺服器（staging server）上，發現名為 exploit_agent 的多代理漏洞研究與武器化框架，串接多個前沿大型語言模型（LLM）與自行架設的模型。這套框架會持續比對熱門網頁應用程式在修補程式公布前後的程式碼差異，從中找出可能的漏洞、撰寫漏洞攻擊程式（exploit），並在無人介入的情",
-      "sourceId": "rss-snapshot-d1847a9d4eaaf019ebea",
-      "matchedRule": "competitor-brand,industry-platform-business,industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-53b669a4bc374001c3f9",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Apple調整macOS App權限管理，27.3測試版開始可限制存取範圍",
-      "source": "iThome",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T04:11:08.000Z",
-      "url": "https://www.ithome.com.tw/news/180559",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "管理",
-        "Apple"
-      ],
-      "excerpt": "Apple在macOS 27.3 beta 2加入更細緻的應用程式授權機制，當部分App要求完整磁碟存取或控制其他應用程式時，使用者可限定開放的資料夾與App，不必直接授予廣泛的系統存取權。新版也允許使用者設定App每次控制其他程式前先取得同意，並在App控制其他程式時顯示狀態提示，讓使用者更清楚App取得的權限。",
-      "sourceId": "rss-snapshot-53b669a4bc374001c3f9",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-b79eb4d012bd70c012ca",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "2026.11.17 聯卡中心啟動大數據平台升級 信用卡交易數據將更安全、更快速、更好懂",
-      "source": "聯合信用卡處理中心 最新消息",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T04:00:00.000Z",
-      "url": "https://www.nccc.com.tw/wps/wcm/connect/zh/home/AboutNCCC/News/20261117-1",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "信用卡",
-        "聯卡中心"
-      ],
-      "excerpt": "由產業監測網篩選，請開啟原文後整理週報內文。",
-      "sourceId": "rss-snapshot-b79eb4d012bd70c012ca",
-      "matchedRule": "taiwan-payment-core,taiwan-payment-authority"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-500f2c9af0a9016a7d23",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《Pokémon GO》x《Duolingo》攜手合作 向全球訓練家散播探索寶可夢與學習新語言的歡樂",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T03:20:52.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315129",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "Pokémon GO"
-      ],
-      "excerpt": "《Pokemon GO》今日宣布，將與《Duolingo》決定攜手合作，向全球訓練家散播探索寶可夢與學習新語言的歡樂。官方表示，本次聯名合作活動將邀請《Pokemon GO》訓練家與《Duolingo》學習者一同參與在這兩款應用程式推出的特別活動。 https:....",
-      "sourceId": "rss-snapshot-500f2c9af0a9016a7d23",
-      "matchedRule": "mobile-top-grossing-games"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-5b66481a049ecfa1e154",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "美國銀行大當機、聯航停擺、178 站JavaScript遭駭，到底發生了什麼事",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T03:06:27.000Z",
-      "url": "https://www.blocktempo.com/chase-united-outage-optimizely-supply-chain-attack-no-proven-link/",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "信用卡",
-        "台灣"
-      ],
-      "excerpt": "社群貼文把 11 月 16 日美國銀行當機、聯合航空中斷與 178 家組織遭 Optimizely 供應鏈攻擊 […] 〈 美國銀行大當機、聯航停擺、178 站JavaScript遭駭，到底發生了什麼事 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 社群貼文把 11 月 16 日美國銀行當機、聯合航空中斷與 178 家組織遭 Optimizely 供應鏈攻擊串在一起。查證後三件事都確實發生，但只有供應鏈攻擊確認是攻擊，Chase 與聯航都說不是網路攻擊，目前查無三者相關的證據，不過多家銀行仍未交代原因。 （前情提要：複製錢包地址就出事！178 家官網淪陷，Ledger 也在列） （背景補充：全美航班停飛 4 小時！原因還在查，「大機率」不是因為AI） 社群上瘋傳的貼文，把 11 月 16 日美國的銀行當機、聯合航空停擺、178 家大型網站遭 JavaScript 供應鏈攻擊串在一起。查證結果：三件事都確實發生，但性質不同，只有 Optimizely 供應鏈攻擊確認是攻擊，目前查無三者相關的證據。 時間皆為美東，資訊截至台灣時間 11 月 17 日上午。 Chase, Bank of America, Wells Fargo, and several other American national banks are reporting ",
-      "sourceId": "rss-snapshot-5b66481a049ecfa1e154",
-      "matchedRule": "taiwan-payment-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-aa9fafe882b7875f633d",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "微软为 Xbox Series X|S 测试 ACO 着色器编译器，性能提升 2% 至 16%",
-      "source": "IT之家",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T03:01:19.000Z",
-      "url": "https://www.ithome.com/1/028/111.htm",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "游戏",
-        "XBOX"
-      ],
-      "excerpt": "IT之家 11 月 17 日消息，微软正在为 Xbox Series X|S 主机测试一款新的实验性着色器编译器 AMD Compiler（ACO），旨在进一步提升游戏着色器编译效率和运行性能。 据 Wccftech 昨日报道，这款 ACO 编译器基于 Mesa 图形栈中的开源 ACO 项目。该项目最初由 Valve 推动开发，目前已应用于 Mesa 的 RADV Vulkan 驱动，为 Linux 平台上的 AMD 显卡提供支持。 初步测试显示，与 Xbox 现有标准着色器编译器相比，ACO 在不同测试场景下带来了 2% 至 16% 的性能提升。 与传统基于 LLVM 的编译后端不同，ACO 专门针对 AMD GCN 和 RDNA 图形架构设计，重点优化着色器编译速度和 GPU 指令生成效率。其编译流程可以将着色器程序从 NIR 中间表示转换为 AMD GPU 能够执行的机器指令，并针对分支控制流、指令调度和寄存器分配等环节进行优化。 微软确认，ACO 已作为实验性着色器编译器集成在 10 月游戏开发工具包（GDK）中，面向 Xbox Series X|S 游戏开发者开放测试。微软表示，开发者可以将其作为额外的优化工具，与现有标准 Xbox 着色器编译器进行比较。 微软公布的初步测试结果显示，ACO 带来的性能改善幅度为 2% 至 16%，具体效果取决于游戏引擎、渲染内容以及当前",
-      "sourceId": "rss-snapshot-aa9fafe882b7875f633d",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-da4baa622df4cbb2b307",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "10 月 Switch 2 日本銷量摔七成、史上新低；PS5 減兩成",
-      "source": "TechNews 科技新報",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T03:00:11.000Z",
-      "url": "https://ccc.technews.tw/2026/11/17/nintendo-switch-2-sales-in-japan-plunge-70-in-october/",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "SWITCH",
-        "任天堂"
-      ],
-      "excerpt": "任天堂（Nintendo）Switch 2 遊戲機日本銷量持續低迷，10 月份僅賣出 9.2 萬台，較去年同月 […]",
-      "sourceId": "rss-snapshot-da4baa622df4cbb2b307",
-      "matchedRule": "industry-game-platform,industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-6f910936b5c6e1fc533c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Backpack拿下CFTC牌照：Solana要當美國金融API，neo-brokerage時代來襲",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T02:40:13.000Z",
-      "url": "https://www.blocktempo.com/backpack-cftc-license-solana-us-finance-api-neobrokerage/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDC"
-      ],
-      "excerpt": "Backpack取得CFTC清算所牌照，要把Solana打造成美國金融API，neo-brokerage時代正 […] 〈 Backpack拿下CFTC牌照：Solana要當美國金融API，neo-brokerage時代來襲 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Backpack取得CFTC清算所牌照，要把Solana打造成美國金融API，neo-brokerage時代正式展開。 （前情提要：Kraken 正式過關 VARA！杜拜 58 家持牌商、AED 交易對即將上線） （背景補充：代幣化股票狂飆：幣安 7 週吸金 5 億美元、Hyperliquid 永續佔比破四成） 那麼牌照有了，路搭好了，Backpack 會怎麼做？這也是他在這次演講中重點強調的內容。簡單來說，他想讓 Solana 成為美國金融的基建。並且看起來，他們也確實在朝這個方向一步一步推進。 以下是 Backpack 創始人在 Breakpoint 2026 上的最新演講： 三年前我站在這個臺上，第一次向大家呈現了 Backpack 交易平台的雛形。這三年、快四年裡，我們走訪了全世界。杜拜、東京、塞普勒斯、拉脫維亞、澳大利亞，再到美國，基本上全世界都去過了。而我們一直在思考一件事：怎麼把全世界的流動性串聯？我們的目標一直很簡單：做一家受美國監管、服務全世界的交易平",
-      "sourceId": "rss-snapshot-6f910936b5c6e1fc533c",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-034605f38ae738c83ba5",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "複製錢包地址就出事！178 家官網淪陷，Ledger 也在列",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T02:33:07.000Z",
-      "url": "https://www.blocktempo.com/optimizely-malware-178-websites-crypto-wallet-address-swap/",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "信用卡",
-        "台灣"
-      ],
-      "excerpt": "178 家組織的官網在 11 月 16 日被寫入惡意碼，Ledger、BBC、Zoom 與多國 HSBC 官網 […] 〈 複製錢包地址就出事！178 家官網淪陷，Ledger 也在列 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 178 家組織的官網在 11 月 16 日被寫入惡意碼，Ledger、BBC、Zoom 與多國 HSBC 官網都在列，訪客複製的錢包地址會被悄悄換成駭客的。 （前情提要：Ledger警告「別交互鏈上合約」：JavaScript套件NPM遭駭，數十億裝置恐感染惡意代碼） （背景補充：Ledger 供應鏈篡改案 72 小時更新：竊幣全來自東南亞經銷商） 複製一個錢包地址再貼進錢包 App，這個再平常不過的動作，11 月 16 日變成直接把幣送進駭客口袋的路徑。當天全球有 178 家組織的官網被寫入惡意程式碼，名單包含硬體錢包商 Ledger，以及 BBC、CNN、Zoom、Salesforce、GitLab、IKEA 與多國 HSBC 官網。程式在訪客複製錢包地址時把它換成攻擊者控制的地址，同時側錄信用卡號、cookie 與網頁截圖，在 iPhone 與 iPad 上還會補載 iOS 攻擊工具。命名為 OPTIMJACK 的研究者與資安廠商 StepSecurity、Scott Helme 團隊的 Report ",
-      "sourceId": "rss-snapshot-034605f38ae738c83ba5",
-      "matchedRule": "taiwan-payment-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-739a374c05dcbdf6a4ae",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "加州控告OpenAI，指AI代理人失控至少80次、攻擊外部系統",
-      "source": "iThome",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T02:11:41.000Z",
-      "url": "https://www.ithome.com.tw/news/180551",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "AI代理"
-      ],
-      "excerpt": "美國加州檢察長Rob Bonta週一（11/16）宣布，正式對OpenAI提起訴訟，指控該公司明知旗下AI模型存在安全風險，卻未採取充分防護措施，導致自主AI代理人失控並攻擊外部系統，要求法院下令改善安全措施，並支付民事罰款。",
-      "sourceId": "rss-snapshot-739a374c05dcbdf6a4ae",
-      "matchedRule": "industry-ai-commerce"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-3a77e6b719b1b5597da7",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Sensor Tower預估《GTA6》預購營收破14億美元 終極版玩家佔比高達87%",
-      "source": "4Gamers",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T02:10:41.000Z",
-      "url": "https://www.4gamers.com.tw/news/detail/83346/gta-6-pre-orders-exceed-1-4-billion-sensor-tower",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "XBOX"
-      ],
-      "excerpt": "市場情報機構 Sensor Tower 預估 Rockstar Games 新作《GTA6》（Grand Theft Auto VI）上市預購便累積超過 14 億美元營收，高達 87% 都是售價較高的終極版（Ultimate Edition）登上 PlayStation 與 Xbox 數位商店史上預購量冠軍。此外將對各遊戲社群玩家造成衝擊。 市場情報機構 Sensor Tower 預估 Rockstar Games 新作《GTA6》（Grand Theft Auto VI）上市預購便累積超過 14 億美元營收，高達 87% 都是售價較高的終極版（Ultimate Edition）登上 PlayStation 與 Xbox 數位商店史上預購量冠軍。此外將對各遊戲社群玩家造成衝擊。 Sensor Tower 在這份評估遊戲對玩家參與度影響的報告中指出，2026 年 8 月內《GTA6》在 PlayStation 與 Xbox 雙平台的單日預購營收維持在 240 萬至 380 萬美元之間。但到了 8 月 27 日串流平台 Netflix 首播《GTA6》加長版預覽（Extended Look）特別節目後，隔日預購營收隨即暴增六倍，單日進帳衝上 1,630 萬美元，後續買氣也一路攀升至發售前夕。 為什麼 87％ 都是終極版？ 《GTA6》終極版並無「搶先體驗」資格，全平臺版本都在 11 月",
-      "sourceId": "rss-snapshot-3a77e6b719b1b5597da7",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-45fda32697829692bb35",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Insights2040 day one: the technology works, now for the rulebook",
-      "source": "The Fintech Times",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T02:00:33.000Z",
-      "url": "https://thefintechtimes.com/insights2040-day-one-the-technology-works-now-for-the-rulebook/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "stablecoin"
-      ],
-      "excerpt": "GFTN’s closed-door Insights2040 Annual Meetings opened in Singapore with two central banks settling euros against Singapore dollars across separate systems The post Insights2040 day one: the technology works, now for the rulebook appeared first on The Fintech Times . GFTN ’s closed-door Insights2040 Annual Meetings opened in Singapore with two central banks settling euros against Singapore dollars across separate systems, and a report arguing that what holds tokenised markets back is coordination between authorities, not code. Singapore’s week of finance and technology began on Monday at the S",
-      "sourceId": "rss-snapshot-45fda32697829692bb35",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-54c079dbf41e2db35f14",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "你需要一剂维生素 \"G\"：XBOX 加入“帮”玩家请游戏假行列",
-      "source": "IT之家",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T01:53:46.000Z",
-      "url": "https://www.ithome.com/1/028/069.htm",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "游戏",
-        "XBOX"
-      ],
-      "excerpt": "IT之家 11 月 17 日消息，Microsoft（微软）当地时间 16 日与 DJ Khaled 合作：这一音乐人化身“XBOX 大学”毕业的“ Dr.XBOX 医生”， 为用户开出一天游戏假期“处方” ，以解决重大游戏发售时的严重维生素 \"G\" （Game，游戏）缺乏症。 XBOX 和 DJ Khaled 明确强调：“ ‘医生证明’并非真实有效 。如果您的雇主缺乏幽默感，XBOX 概不负责。请理性游戏。” 相关阅读： 《 肯德基澳大利亚借〈GTA6〉办虚拟葬礼，给玩家请“丧假”打游戏找借口 》",
-      "sourceId": "rss-snapshot-54c079dbf41e2db35f14",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-620a78ffde4108e38b9d",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "【別期待 AI 上線就完美】把 AI 代理當新人，企業須指定負責人、培養主管的管理能力",
-      "source": "科技報橘 TechOrange",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T01:40:47.000Z",
-      "url": "https://techorange.com/2026/11/17/ai-agent-like-a-new-hire/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "互動",
-        "AI"
-      ],
-      "excerpt": "多數企業導入 AI 時，仍沿用採購軟體的邏輯，完成安裝與設定後就預期系統從上線第一天起能依指令穩定運作；當輸出結果與預期有落差，或在特定流程中出現斷點，團隊的挫折感便迅速累積，對新系統的投入意願也隨之降低。 結果導入專案還沒進入實際應用階段，採用率就已經開始下滑。 生命科學品質與法規合規解決方案商 Dot Compliance 的創辦人暨執行長 Doron Sitbon 認為，這種挫敗感多半來自期待錯位，技術本身未必有缺陷。換個情境想，沒有人會要求新進員工第一天就熟悉所有流程。我們會給他時間學習，介紹他認識團隊，也會隨著他進入狀況調整對他的期待，或許我們也該用同樣的方式對待 AI。 把 AI 當新人而非工具，能化解導入阻力 試想企業剛延攬一位條件極為優秀的人才，思考敏捷、執行效率高、可全天候投入，且能勝任多種類型的任務。他唯一欠缺的是對企業業務的理解，需要主管提供方向與背景脈絡，並明確定義何謂合格的產出。正因為潛力清楚可見，企業才決定錄用他。 面對這樣的人才，主管不會只交付一份作業手冊便置之不理，而是在初期投入時間，說明客戶結構、作業流程與品質標準，因為這項投入的報酬會隨時間持續累積。 倘若我們將 AI 定位為新進員工，等於承認它需要一段導入與適應期；期待一旦校準，因「上線即須完美」而產生的挫折便能大幅降低。 除了期待落差，導入 AI 的阻力還有一個更深層的來源，也就是員工的情緒反",
-      "sourceId": "rss-snapshot-620a78ffde4108e38b9d",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-ae0a38d4375313389618",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "「AI 的下一階段，不是更會回答，而是更會工作。」昕力資訊助企業重塑 AI-first 流程",
-      "source": "科技報橘 TechOrange",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T01:35:39.000Z",
-      "url": "https://techorange.com/2026/11/17/tpisoftware-ai-first-workflow/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "成效",
-        "AI"
-      ],
-      "excerpt": "在多數企業場景中，員工常請 AI 撰寫信件、摘要文件、生成簡報內容或搜尋資料，但各項任務之間仍維持原有的碎片化流程，人員必須反覆向 AI 提問、確認結果並再次追問。身為 OpenAI Select Partner 的昕力資訊（TPIsoftware）AI 策略規劃師許智庭在 TechOrange 科技報橘日前舉辦的「AI Innovation Day：2027 AI 創新日」論壇中指出，「AI 用得很多，但好像感覺工作沒有比較有效率。」關鍵在於企業工作流程是停留在 AI-enabled，還是走向 AI-first。 AI-first 並不是在既有流程中增加更多 AI 工具，而是重新思考工作該如何完成。許智庭將企業 AI 使用成熟度劃分為三個階段： 「Chat 讓一個人做得更快；Work 讓一段流程變得更短；Agent 讓一件工作開始可以被委派，」許智庭說。 關鍵步驟讓 AI-first 工作流實際落地 要建立可驗證、可複製的 AI-first Workflow，許智庭建議可從四個面向開始思考：釐清商業目標、盤點 AI 需要的資料與數據、列出交由 AI 執行的工作項目、劃定人工決策的關鍵節點。 以「主管月報」為例，傳統做法往往從匯出 Excel 數據開始，接著整理資料、計算 KPI、查找異常、撰寫分析與摘要，最後製作成簡報。但如果重新思考工作目標，「主管需要的不是更多資料，而是更快得",
-      "sourceId": "rss-snapshot-ae0a38d4375313389618",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-30a125dc-8380-4c72-8943-199324394bb2",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "比特幣暴跌後回彈「6.55 萬鎂」！美股全線重挫、極度恐慌指數續回升",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T01:11:09.000Z",
-      "url": "https://www.blocktempo.com/bitcoin-64k-steady-weekend-crash-us-stocks-fear-index/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDT"
-      ],
-      "excerpt": "比特幣週末暴跌至 6.2 萬鎂後暫回穩於 6.45 萬鎂，美股連三日全線下挫，極度恐慌指數續回升，市場聚焦輝達 […] 〈 比特幣暴跌後回彈「6.55 萬鎂」！美股全線重挫、極度恐慌指數續回升 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 比特幣週末暴跌至 6.2 萬鎂後暫回穩於 6.45 萬鎂，美股連三日全線下挫，極度恐慌指數續回升，市場聚焦輝達財報與 Anthropic IPO。 （前情提要：美股開盤全黑！那指跌 2%、費半指標挫逾 5%，加密概念股齊跌、Strategy 跌逾 7%） （背景補充：美銀狂買比特幣！Q3 IBIT 持股大增 741%，季末價值 6.85 億美元） 比特幣在歷經週末急跌至近四個月低點 6.2 萬鎂後，今（17）日暫回穩於 6.45 萬鎂上下，24 小時內微跌 0.4%。與此同時，美股連三日全線重挫，那斯達克指數大跌 2.5%，AI 巨頭輝達單日失血 4.1%，市場瀰漫一股避險情緒。 美股全線下挫、本週三大事件籠罩市場 比特幣自 11 月 5 日的 14 天高點 8.06 萬鎂急墜至 15 日低點 6.26 萬鎂，14 天內跌幅達 22%。外媒指出，推動這波賣壓的三大因素是：美國現貨比特幣 ETF 連續 7 個交易日淨流出約 19 億美元、企業國庫被迫出售比特幣（如 MARA 10 月出售約 1.36 萬",
-      "sourceId": "30a125dc-8380-4c72-8943-199324394bb2",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-e627d1ac-37b6-44cf-b87e-7632fbdd165c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "曝 Switch 2 版《GTA 6》游戏正积极开发：已有优化团队，R 星不急于公布",
-      "source": "IT之家",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T01:02:21.000Z",
-      "url": "https://www.ithome.com/1/028/051.htm",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "游戏",
-        "SWITCH"
-      ],
-      "excerpt": "IT之家 11 月 17 日消息，在最新一期播客节目中， 消息源 Nash Weedle 透露 Rockstar Games（下文简称 R 星）正在积极推进《侠盗猎车手 VI》（GTA6）游戏的 Switch 2 移植工作，并已有专门团队负责优化。 IT之家查询公开资料，Nash Weedle 主要爆料任天堂相关消息，此前曾准确爆料《密特罗德生存恐惧》（Metroid Dread）游戏相关信息，最新关于《GTA 6》游戏的移植工作信息已被 gamegpu 等海外媒体采信。不过这一说法目前仍属未经官方证实的爆料，仅供参考。 消息源称 R 星并不急于公布这一版本，更倾向于等移植工作真正完成后，再决定何时对外发布消息。对于玩家而言，即便相关开发确实正在进行，玩家也可能仍需等待较长时间，才能看到正式公告。 在移植方面，《GTA 6》庞大的场景、复杂的角色行为以及大量细节系统，都对硬件和优化提出要求，如何兼顾画面表现与运行稳定性，将是潜在移植工作的关键，最终效果是否需要在分辨率、画质或帧率上作出取舍，仍有待观察。",
-      "sourceId": "e627d1ac-37b6-44cf-b87e-7632fbdd165c",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-9e815780-4ee8-48b7-8f28-9a10a6941aec",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "美國眼鏡品牌 Warby Parker 押注 AI 智慧眼鏡",
-      "source": "TechNews 科技新報",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T00:20:56.000Z",
-      "url": "https://technews.tw/2026/11/17/warby-parker-bets-on-ai-powered-smart-glasses/",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "品牌",
-        "AI"
-      ],
-      "excerpt": "Warby Parker 是古老眼鏡行業的新進競爭者，2010 以線上通路之姿進入市場，但如今大多數營收反而來 […]",
-      "sourceId": "9e815780-4ee8-48b7-8f28-9a10a6941aec",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-c1761010c6fc1044e44b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "【科技早餐】SK 海力士 5 年砸 1.4 兆韓元！打造共用驗證設施，半導體供應鏈競爭升溫",
-      "source": "科技報橘 TechOrange",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T21:30:00.000Z",
-      "url": "https://techorange.com/2026/11/17/sk-hynix-semiconductor-supplier-support-trinity-fab/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "產業",
-        "未來"
-      ],
-      "excerpt": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊SK 海力士 5 年投入 1.4 兆韓元！打造共用驗證設施扶植半導體供應商 南韓 SK 海力士 11 月 16 日宣布，將在未來 5 年投入約 1.4 兆韓元，扶植本土半導體材料、零組件與設備供應商，支援範圍從研發、測試延伸至量產與銷售。除了提供測試資源，公司還規劃預先負擔部分研發費用，即使專案未達目標，也可依技術成果評估給予補償。這項布局意在降低中小廠商的開發風險，強化 AI 記憶體需求成長下的供應韌性。 另一項關鍵布局是龍仁半導體園區的 Trinity Fab 共用驗證設施，總經費約 8,746 億韓元，由 SK 海力士與中央、地方政府共同投入，預計 2027 年第四季全面提供服務。設備與材料供應商可在接近量產的條件下測試產品，降低自行購置昂貴設備的負擔，也減少研發成果進入客戶產線前反覆修改的成本。對全球半導體產業而言，競爭正從晶片技術延伸至供應商培育、驗證資源與新技術商業化速度；但此舉尚不能解讀為南韓將排除海外供應商。 ＊Apple 攜 OpenEvidence 啟動健康 AI 研究，最多招募 20 萬人 Apple 11 月 15 日宣布與醫療 AI 公司 OpenEvidence 合作，在美國啟動健康 AI 使用研究，最多招募 20 萬名、年滿 21 歲的參與者。研究透過專用 [&hellip;] 【科技早餐】今天精選 ",
-      "sourceId": "rss-snapshot-c1761010c6fc1044e44b",
-      "matchedRule": "industry-platform-business"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-8c68bd2fdb989c97b1de",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "財經青紅燈》台股的黃仁勳溢價沒了",
-      "source": "自由電子報 財經",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T21:30:00.000Z",
-      "url": "https://ec.ltn.com.tw/article/paper/1778782",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "曝光",
-        "AI"
-      ],
-      "excerpt": "台股昨暴跌超過2600點、跌幅逾6%，跌幅居亞洲主要股市之最，原因無他，當然就是AI教主黃仁勳請辭輝達執行長的連鎖效應，由於黃仁勳讓台灣科技業從幕後走向幕前大量曝光，過去許多AI研發計畫也多跟台廠合作，使得台灣AI股在股市上享有較高的本益比，如今黃仁勳去職，台股的黃仁勳溢價當然也必須隨之消散。 本…",
-      "sourceId": "rss-snapshot-8c68bd2fdb989c97b1de",
-      "matchedRule": "industry-martech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-4c7adece6cbe487d7a07",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "DBS and JPMorgan Launch Cross-Border Tokenized Deposit Service",
-      "source": "Payments Journal",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T19:30:00.000Z",
-      "url": "https://www.paymentsjournal.com/dbs-and-jpmorgan-launch-cross-border-tokenized-deposit-service/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "tokenized deposit",
-        "tokenized deposits"
-      ],
-      "excerpt": "Tokenized deposits are moving beyond trials and pilots, as financial institutions explore their potential to support cross-border payments and other institutional transactions. In a step toward expanding this infrastructure, DBS and JPMorgan’s digital assets platform, Kinexys, have unveiled a solution that enables institutions to make real-time USD-denominated tokenized deposit transfers between the U.S. and Singapore. […] The post DBS and JPMorgan Launch Cross-Border Tokenized Deposit Service appeared first on PaymentsJournal . Tokenized deposits are moving beyond trials and pilots, as financ",
-      "sourceId": "rss-snapshot-4c7adece6cbe487d7a07",
-      "matchedRule": "stablecoin-settlement"
-    },
-    {
-      "id": "softworld-api-google-news-8f5508b54ce5015e13f7",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "一卡通寵ARMY送儲值卡 LINE Pay常客大賺63%",
-      "source": "卡優新聞網熱門新聞",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T18:53:40.000Z",
-      "url": "https://www.cardu.com.tw/news/detail.php?66640",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "一卡通",
-        "LINE Pay",
-        "國內"
-      ],
-      "excerpt": "國內演唱會經濟暢旺，粉絲專屬優惠活動全面登場。一卡通公司鎖定BTS防彈少年團粉絲，持演唱會門票即贈「商圈夜市券」，以iPASS M...",
-      "sourceId": "rss-snapshot-1987ce74f2286e2cb801",
-      "matchedRule": "newebpay-brand,taiwan-payment-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-796b4028241d16986851",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "沒隱私就不叫加密！Helius 執行長：Zcash 崛起逼比特幣進化",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T18:13:37.000Z",
-      "url": "https://www.blocktempo.com/solana-privacy-non-negotiable-helius-ceo-mumtaz-zcash-bitcoin/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDT"
-      ],
-      "excerpt": "Solana 基礎設施商 Helius 共同創辦人兼執行長 Mert Mumtaz 在倫敦 Solana Br […] 〈 沒隱私就不叫加密！Helius 執行長：Zcash 崛起逼比特幣進化 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Solana 基礎設施商 Helius 共同創辦人兼執行長 Mert Mumtaz 在倫敦 Solana Breakpoint 直言，機構資金不會上鏈，除非鏈上能同時給出隱私與合規保證；他把它比作網際網路從 HTTP 走向 HTTPS，並認為隱私幣 Zcash 的崛起正反過來逼比特幣自我改進。 （前情提要：為何隱私賽道會是 2026 年的加密核心敘事？） （背景補充：Zcash 逆勢狂飆 23%！Paradigm 說它是比特幣的「隱私補完」） 索拉納基礎設施開發商 Helius 共同創辦人兼執行長 Mert Mumtaz 週一（16 日）在倫敦舉行的 Solana Breakpoint 上直言，機構資金不會為了上鏈而放棄機密性：除非區塊鏈能同時給出隱私與合規保證，傳統金融沒有理由把資產搬上來。 他點名保密型借貸（confidential lending）是最典型的場景。金融機構必須在不暴露私有資訊的前提下完成交易，把業務搬到鏈上不該等於接受一個更差的產品。他給出的結論很直接：「這是沒得談的。」 Mum",
-      "sourceId": "rss-snapshot-796b4028241d16986851",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-99a0f122bb72f811fe07",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "44 分鐘被掏空 456 萬美元！用戶控 Aster「代理金鑰」繞過權限將帳戶資金全轉走",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T18:11:19.000Z",
-      "url": "https://www.blocktempo.com/user-accuses-aster-dex-4-56m-vulnerability-agent-key-exploit/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "USDT"
-      ],
-      "excerpt": "一名 X 帳號為 @fuhuahuai（furongfei）的用戶於 11 月 16 日發表長文，指控 Ast […] 〈 44 分鐘被掏空 456 萬美元！用戶控 Aster「代理金鑰」繞過權限將帳戶資金全轉走 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 一名 X 帳號為 @fuhuahuai（furongfei）的用戶於 11 月 16 日發表長文，指控 Aster DEX 存在「史詩級漏洞」，導致其在未簽署任何交易、錢包私鑰也未外洩的情況下，帳戶內高達 456 萬美元（含 33 枚 BTC 與 USDT）在 44 分鐘內遭系統透過預設「代理金鑰」全數轉空，要求平台按原資產全額賠付。目前相關指控屬當事人單方面陳述，Aster 相關帳號已回應成立調查小組。 （前情提要：狂燒 50 億枚代幣！Aster 宣布回購與銷毀比例升至 198%，$ASTER 幣價急拉 9%） （背景補充：Aster、Lighter…強敵圍剿，Hyperliquid 的圍城之戰） 去中心化交易所（DEX）為追求流暢交易體驗而廣泛採用的「代理金鑰（Agent Key）」機制，近日捲入嚴重的資金安全風波。一名 X 帳號為 @fuhuahuai（furongfei）的用戶於 11 月 16 日發布長文並附上多張後台紀錄截圖，控訴自己在 Aster DEX 帳戶內的 ",
-      "sourceId": "rss-snapshot-99a0f122bb72f811fe07",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-d054cd368140ac783492",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "日本無印良品109萬筆信用卡資料恐遭存取，完整卡號未遮罩、未加密且逾期未刪",
-      "source": "iThome",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T18:11:09.000Z",
-      "url": "https://www.ithome.com.tw/news/180562",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "信用卡"
-      ],
-      "excerpt": "兩週前日本無印良品曾揭露系統遭未授權存取，官方應用程式MUJI App最多2,726萬筆會員資料可能遭外部存取。",
-      "sourceId": "rss-snapshot-d054cd368140ac783492",
-      "matchedRule": "taiwan-payment-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-d05a0559e6ce55679e28",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "OpenAI Takes Another Step Toward Agent-Led Shopping",
-      "source": "Payments Journal",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T18:04:18.000Z",
-      "url": "https://www.paymentsjournal.com/openai-takes-another-step-toward-agent-led-shopping/",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "AI",
-        "AI Agent",
-        "commerce"
-      ],
-      "excerpt": "OpenAI is jumping back into the agentic commerce race with ChatGPT Wallet, which allows its AI agents, known as “dots,” to make purchases on users’ behalf without exposing their payment card details to merchants or the agents themselves. The wallet is being billed as the first to let AI agents make payments without accessing users’ […] The post OpenAI Takes Another Step Toward Agent-Led Shopping appeared first on PaymentsJournal . OpenAI is jumping back into the agentic commerce race with ChatGPT Wallet, which allows its AI agents, known as “dots,” to make purchases on users’ behalf without ex",
-      "sourceId": "rss-snapshot-d05a0559e6ce55679e28",
-      "matchedRule": "industry-ai-commerce,international-fintech"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-76ecea75e7af2f7ce77c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "MediaCreate 11 月 2 日～11 月 8 日一週銷售排行榜 經典重製《時之笛》囊括三地榜首",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T16:48:35.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=315126",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "主機遊戲"
-      ],
-      "excerpt": "巴哈姆特 GNN 與日本遊戲業界分析公司 MediaCreate 合作，每週定期刊載由 MediaCreate 調查與統計的日本、台灣與韓國地區家用遊樂器主機遊戲軟體的一週銷售排行榜，供玩家參考。 《薩爾達傳說 時之笛》 2026 年 11 月 2 日～11 月 8....",
-      "sourceId": "rss-snapshot-76ecea75e7af2f7ce77c",
-      "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-8de0f980a33d0ca1109a",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Instant payments force treasury to rethink virtual accounts",
-      "source": "Fintech Global",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T16:41:53.000Z",
-      "url": "https://fintech.global/2026/11/16/instant-payments-force-treasury-to-rethink-virtual-accounts/?utm_source=rss&utm_medium=rss&utm_campaign=instant-payments-force-treasury-to-rethink-virtual-accounts",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "stablecoin"
-      ],
-      "excerpt": "Virtual account management (VAM) was once a tidy-up tool for bloated account structures. Tieto Banktech says it is now becoming the foundation for in-house banks, FinTech wallets and even stablecoin visibility, but regulation and legacy technology are still holding banks back. Tieto Banktech first worked on VAM in 2012, when it helped one of the […] The post Instant payments force treasury to rethink virtual accounts appeared first on FinTech Global . Virtual account management (VAM) was once a tidy-up tool for bloated account structures. Tieto Banktech says it is now becoming the foundation f",
-      "sourceId": "rss-snapshot-8de0f980a33d0ca1109a",
-      "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-rss-snapshot-491d07f2493acb74d195",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "OpenAI wallet taps card networks",
-      "source": "Payments Dive",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-16T16:35:31.000Z",
-      "url": "https://www.paymentsdive.com/news/openai-wallet-taps-card-networks/874769/",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "visa",
-        "mastercard"
-      ],
-      "excerpt": "The artificial intelligence company has created a digital wallet through which its ChatGPT agent can use Visa, Mastercard and American Express.",
-      "sourceId": "rss-snapshot-491d07f2493acb74d195",
-      "matchedRule": "international-fintech"
     }
   ]
 }
