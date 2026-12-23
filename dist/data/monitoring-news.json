@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.3.0",
-  "generatedAt": "2026-12-22T22:12:57.728Z",
-  "syncedAt": "2026-12-22T23:50:32.648Z",
+  "generatedAt": "2026-12-23T05:03:09.351517Z",
+  "syncedAt": "2026-12-23T05:54:53.831Z",
   "freshness": {
     "expectedSyncHours": 1,
     "syncWarningHours": 3,
@@ -10,16 +10,16 @@
   "watchlistVersion": "2026-10-02-complete-api-v4",
   "source": {
     "label": "智冠產業監測（完整 API）",
-    "totalItems": 2620,
-    "matchedItems": 2432,
+    "totalItems": 2642,
+    "matchedItems": 2449,
     "sources": [
       {
         "id": "softworld-api",
         "label": "智冠產業監測（完整 API）",
         "url": "https://softworld-monitoring-api.media-monitoring-worker.workers.dev/api/articles",
-        "totalItems": 2620,
-        "matchedItems": 2573,
-        "generatedAt": "2026-12-22T22:12:57.728Z",
+        "totalItems": 2642,
+        "matchedItems": 2596,
+        "generatedAt": "2026-12-23T05:03:09.351517Z",
         "range": {
           "from": "2026-10-23",
           "to": "2026-12-23"
@@ -28,6 +28,781 @@
     ]
   },
   "items": [
+    {
+      "id": "softworld-api-google-news-1e566e613abbb8b202ac",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "鋼彈系列最新手機遊戲《鋼彈激戰指令》今日開放事前登錄 同步釋出系統介紹 PV",
+      "source": "巴哈姆特GNN 遊戲專題",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T04:37:31Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwaUkzX1JGbXpUc3YwajEySWdYNTFuUG90T1hJMlNnMHllRFRVaHJpNjE5VmJRZnRlTnF3NnZ3anBwZ2Q0M3VCWUNlUzdNUWJ3Ry1EUnk0MGQ?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "手機遊戲",
+        "事前登錄"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-1e566e613abbb8b202ac",
+      "matchedRule": "industry-game-release",
+      "publisherUrl": "https://gnn.gamer.com.tw/detail.php?sn=317324"
+    },
+    {
+      "id": "softworld-api-google-news-de99eb4e2409636f8398",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "加到蔣萬安的LINE了！陳沂公開「世紀同框照」曝私下互動",
+      "source": "TVBS新聞網",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T04:02:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmWGJsYUZuQ2tnaldCNmRuR09BNDZra2M2bGhERHNYVVpfcldRRW5yLW1YcURoNlU0NE5GeDdiSjRWd0lSQlBQdlQ4eWVRd1JHNjNJ?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "互動",
+        "LINE"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-de99eb4e2409636f8398",
+      "matchedRule": "industry-martech",
+      "publisherUrl": "https://news.tvbs.com.tw/politics/4069349"
+    },
+    {
+      "id": "softworld-api-google-news-f38a7d1ee56c5c56fe5c",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "OCC考慮調整穩定幣發行商營運費用儲備要求，2027年1月18日生效日期不變",
+      "source": "鉅亨網",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T04:00:05Z",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmQXo1Q2hsT0Z6Z3o2QldRcmItR01wSV9VOEktTXgzYjdTcUVKajBaRC1neHFWSnZyRnZJTk4yMWpkR0FFRTlVZm9DLXdKM1U?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-f38a7d1ee56c5c56fe5c",
+      "matchedRule": "stablecoin-core",
+      "publisherUrl": "https://news.cnyes.com/news/id/6702453"
+    },
+    {
+      "id": "softworld-api-google-news-b15ebf1bd578e25ca399",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《明日方舟：終末地》玩家看過來！ 統一布丁推出聯名限定包裝 買小布丁3入組還送限定虛寶",
+      "source": "財訊",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:56:19Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xc21XMnZlVko0eTVTSE9yU0lvVWpMOXNYVlVDdkVWdHpXVDJBVzl1Y1ZqMUVGdjE5UDNzUDZFQ2ttRkNPZTB6c05LOFhGclJuZmZyUlZocjlDVk9vSENRbEdWM2piWndkWndLWmpBNGgtWmZ5VkRmQVY1WQ?oc=5",
+      "topic": "遊戲產業",
+      "reportGroup": "industry-new-games",
+      "priority": "中",
+      "tags": [
+        "市場新遊",
+        "重點遊戲",
+        "明日方舟",
+        "明日方舟：終末地"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-b15ebf1bd578e25ca399",
+      "matchedRule": "mobile-top-grossing-games,mobile-game-watchlist",
+      "publisherUrl": "https://www.wealth.com.tw/articles/2f67a85b-6b7c-4d02-9582-ac6a24162346"
+    },
+    {
+      "id": "softworld-api-google-news-f882fe325c89e14fc920",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "2027台北電玩展參展陣容公開！獨立遊戲規模創高 任天堂、CAPCOM與Ubisoft登場",
+      "source": "Yahoo台灣新聞",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:56:15Z",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNa2hxM3BZb1NRMUJfRXFpRlVvbDNhSFdicXV2aHoxRXd1aTBOWXVueloyYmRiTEFuc3Z2aXVxdEt1QnZYM0NvMDVXd0lXYmNYeWVDZ2JEMnB0V2tuX0lKbmJ5RUo2VTRmV2NTYUUzT1lCUmV2QUgtTkdCYXNPeHd3ZWh0dzZ6SndhMzQzNUpBbzNMdS1jakR4V0l1UnBtSnpFaUc5MTU1VGpnSk9nMGEtUVZXdDV2ZndoV2lSZll4VWx6aUdyZDBHR1dMYjY1alhSUDhET2xFMGRIYzdLOEhxRUZxQ1EtZVBEaXZVZmk1ZVZRbkJzbUVfWHBzMHNTMzd6MkNtVXpzQzlPUkpoVFFyakpmbko0czB3ZmJtdUxLSzRQQk5pRi1mN0EtRnZkd0dBOUNjeU91S0xkQkd0UVFLbGQ4dWZfTXZ1eFhZdGtIWTNFT21wRFpuWFF2MG9hVTJfU2NiY0R3SWJGSTF5V2FBbko1NThrSUozWWxFUG45VEl4ZWdJc0lUR01CaXlmOWt0WDZZMjZiZzh5dw?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "遊戲",
+        "CAPCOM",
+        "任天堂"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-f882fe325c89e14fc920",
+      "matchedRule": "competitor-global-game,industry-platform-business",
+      "relatedSources": [
+        {
+          "title": "2027台北電玩展參展陣容公開！獨立遊戲規模創高 任天堂、CAPCOM與Ubisoft登場",
+          "source": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yVGFWZVpZM3M3R0xMQkhUV0h1cFI0NWpHMVFpTmdIMmNVejhUZlMtWFNBUjItajNvTmtCNGN1SnlEZTRDX2FsMjFyeWttTjF3VjJmdW9n?oc=5"
+        },
+        {
+          "title": "2027台北電玩展參展陣容公開！獨立遊戲規模創高 任天堂、CAPCOM與Ubisoft登場",
+          "source": "鏡傳媒／鏡週刊",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52SDVWNFFfZnE3bjY1Q1EtM3dzMW9oaGw4WVBLZlN5M1VWdEJpZGdXZ2dhaUdLTDRDR2lGX0MzUDlzX3lWczJRWENBY1hLUUNBQ3BMYWlIRDFrdFBpZ1FOeWdwbkQ?oc=5"
+        }
+      ],
+      "publisherUrl": "https://tw.news.yahoo.com/2027%E5%8F%B0%E5%8C%97%E9%9B%BB%E7%8E%A9%E5%B1%95%E5%8F%83%E5%B1%95%E9%99%A3%E5%AE%B9%E5%85%AC%E9%96%8B-%E7%8D%A8%E7%AB%8B%E9%81%8A%E6%88%B2%E8%A6%8F%E6%A8%A1%E5%89%B5%E9%AB%98-%E4%BB%BB%E5%A4%A9%E5%A0%82-capcom%E8%88%87ubisoft%E7%99%BB%E5%A0%B4-031500769.html"
+    },
+    {
+      "id": "softworld-api-google-news-4a7b870ff989ff0d9c82",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《金融股》遠東銀獲雙ISO暨BSI標章強化AI客服體驗- 上市櫃",
+      "source": "中國時報／中時新聞網",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:53:49Z",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pSnIwODJ2UGE4RFV2cGgzWDZGYlpaZWZrbkhRWTN1amhqdm5Kd3IzRGtOTE5jZHF2X2VRWEVmWlhUYkwwdlRXdWFFU2JHX1Q2ZWtvMy1kREd1X3J3Qk9NYTBudUdIQ0lTbkE?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "客服"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-4a7b870ff989ff0d9c82",
+      "matchedRule": "industry-ai-commerce",
+      "publisherUrl": "https://wantrich.chinatimes.com/news/20261223900168-420101"
+    },
+    {
+      "id": "softworld-api-google-news-2fbdb5292f6c12b547e2",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "輝達聯手三星電子 雲端遊戲導入新一代HDR技術",
+      "source": "LINE TODAY",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:48:33Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rWWV6TDNkVC00Y3BOczZXTEF5MUZpR0xsdk9GVU16OWk3ZkExVUdobjNYWGNEeV85b01rNFlJWTlubWdNNm03LUFBWWpBQ3R1ZzJ0T1F3?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "遊戲",
+        "雲端遊戲"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-2fbdb5292f6c12b547e2",
+      "matchedRule": "industry-game-cloud",
+      "relatedSources": [
+        {
+          "title": "輝達聯手三星電子 雲端遊戲導入新一代HDR技術",
+          "source": "PChome新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUVBMDFVVmswU29xTlEyX25UTlc3MUJWQ2doZDFUaGZkUGZYMjRfdWpBSmE3OUl1MGJua25UNTlvTWxBTTBhbzduRXlZNXJjU3hVR2Z2dmhKUkNiX2F6Nkg3SERnbVRWd1lHaVdjelRFSkk0NTFCQS1iZENFSFN4QlNBSXctNHkwSTk4ZQ?oc=5"
+        }
+      ],
+      "publisherUrl": "https://today.line.me/tw/v3/article/Op3R5N6"
+    },
+    {
+      "id": "softworld-api-google-news-1263d56823b21f49536f",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Pokémon GO冬季活動登場！異色寶可夢、免費新衣、孵蛋優惠一次看 | 遊戲 | 電玩",
+      "source": "NOWnews今日新聞",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:48:05Z",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xRjdTZnVhNFdwc2ZWUnV1VFg2LUNmZ1l5ME85ekpNUEJPVWFWbnZPdElHSGlENXU1RS1tQzAtOS1jWXZGMlpoRFNoNkg?oc=5",
+      "topic": "遊戲產業",
+      "reportGroup": "industry-new-games",
+      "priority": "中",
+      "tags": [
+        "市場新遊",
+        "重點遊戲",
+        "Pokémon GO"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-1263d56823b21f49536f",
+      "matchedRule": "mobile-top-grossing-games",
+      "publisherUrl": "https://www.nownews.com/news/6903037"
+    },
+    {
+      "id": "softworld-api-google-news-4488eafe45bbdd60b65b",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "程曦資訊（6898）以AI轉型領軍客服委外 11月營收受專案波動拖累 前11月仍年增6.61%",
+      "source": "理財周刊",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:47:35Z",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NcGFLNlRNYWtSUjZOTnNJLVg2V0NRQXNIT1l5Vms0ZHFaZHB5NnduVUh2TDFwcFUyc0prY1hFbEFSVTdKTHM4YzllVHRqSW5RamJleENvclk1ZGR0cXMxcXBPamxIV2puTEpRZV9yNA?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "客服"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-4488eafe45bbdd60b65b",
+      "matchedRule": "industry-ai-commerce",
+      "publisherUrl": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/273021"
+    },
+    {
+      "id": "softworld-api-google-news-9247b4b46fda9e9728e7",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《金融股》遠東銀獲雙ISO暨BSI標章強化AI客服體驗- 證券",
+      "source": "工商時報",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:40:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwdjlMMTVncTB0cTZlaGhKMkszMTFNNlVTTk9FaVZKeHNQSDdLZndKZFJ5dU55VXY1d3R4RDBMbFVYVUE1dlpNMUFyMWdHT1VMcFJrdXFkSnFraUhwalJF?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "客服"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-9247b4b46fda9e9728e7",
+      "matchedRule": "industry-ai-commerce",
+      "publisherUrl": "https://www.ctee.com.tw/news/20261223701072-430201"
+    },
+    {
+      "id": "softworld-api-google-news-6e9167f5275afd669f73",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "2027信用卡辦哪張？6張神卡曝光 指定通路最高12.5%",
+      "source": "東森財經／東森新聞",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:39:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Xc1BDYUN6UHl6aHRURV84bmR6dUdJWE9YczNTVXRwOWdWS0xKVnpReG9WZEduVWZzSjA5WDJhdDkxbjdzLUUwME9mWW94MUlKVTdpY3lHVQ?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "信用卡"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-6e9167f5275afd669f73",
+      "matchedRule": "taiwan-payment-google-news",
+      "publisherUrl": "https://news.ebc.net.tw/news/business/587087"
+    },
+    {
+      "id": "softworld-api-google-news-19a543fef6a1b1009aee",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "TIKTOK下嚴令！全新2功能「防ＡＩ盜用」",
+      "source": "ETtoday新聞雲",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:35:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUHlfX3ppb1ZtRnB0dFUyaHcyV3FuUWRCWXh1WklLTHFPOUdaM0VPOUo2bHpnVllkNVJrSDhJcnlqZlVHRTJBLVU2WkU2R3dJVUxESjB0T0dKcklWRUHSAUtBVV95cUxNVlgxcERjNUhjRzR1anFNVmNEQlJCenJ6XzJ1bTl6MkhKMVJwX01aRWFvcXFaWl9EbzJJNzdqUFN5bXBnb1F4UGJ3VXc?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "功能",
+        "TikTok"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-19a543fef6a1b1009aee",
+      "matchedRule": "industry-platform-business",
+      "publisherUrl": "https://www.ettoday.net/news/20261223/3293445.htm"
+    },
+    {
+      "id": "softworld-api-google-news-c5c1f9d76a387cd4151f",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "滙豐推信用卡安全鎖 交易權限可自行開關、重要操作即時通知",
+      "source": "經濟日報 金融",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:24:23Z",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjZyWDFzTzgtMU5OMG1XVXh0d2haTFZoZmVraFk0THpMMnU5UFBuNmEzT04zaUNlMDlnaGloenZDVTNOVWZzcWczcktfcVRDY3F0YUNhRS1zXzNnaXpBRXZTdnJSY01BM01FWHprbkw2TnFqcTdHU2hYOVZ6YkxwVtIBX0FVX3lxTE4tU0RUUmpEWVBNQXNJeE9kR2s3dS10WEVHdklPZy0xR1NXM0tPMldsWDhPWjFtQTNCVHhabHI0WjZLdi1xenIwNWpJaXhnZTY2V3FyeE5sdm1fTDVIbUxn?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "信用卡"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-c5c1f9d76a387cd4151f",
+      "matchedRule": "taiwan-payment-google-news",
+      "relatedSources": [
+        {
+          "title": "滙豐推信用卡安全鎖 交易權限可自行開關、重要操作即時通知",
+          "source": "經濟日報 金融",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsZ1FSM2FHT1R3SlQzRV9Fc0hhYjZvMEk2WlZVUllJTm5rWWZmbG5KdjBtN0FsWnlqYnE4aHlxSnlTNFRTcmpQekZrZFZvSldCWmpfNkVPZzlVTVByMWNySmxRcElnQTJySFFJWEFMLTVIV1NFZWVMVGljTFA3d9IBX0FVX3lxTE4tU0RUUmpEWVBNQXNJeE9kR2s3dS10WEVHdklPZy0xR1NXM0tPMldsWDhPWjFtQTNCVHhabHI0WjZLdi1xenIwNWpJaXhnZTY2V3FyeE5sdm1fTDVIbUxn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "softworld-api-google-news-3f42f2e2116751fea8db",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "信用卡能自己上鎖！滙豐推「卡片安全鎖」",
+      "source": "鏡傳媒／鏡週刊",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:51:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sRm03QVdNNVFROE03WTdLblNjdmhUcHJOMjJ1NWgyczAxVFJ2Q3c3YmdZN3FGV1d5Wl9lSktjUEc1MjVfTUZTVXpPZk5LaGoyRWtmU2F0a2hyY3BW?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "信用卡"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-3f42f2e2116751fea8db",
+      "matchedRule": "taiwan-payment-google-news"
+    },
+    {
+      "id": "softworld-api-google-news-ea8e8122d329bb809399",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "黃仁勳野心曝光 美國AI霸權靠台灣撐腰 | NOWNEWS今日新聞",
+      "source": "LINE TODAY",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:47:12Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1odjR0SHlfRE5NU3VmVU04UUdLRnRmal9GNjFDSE5WRkYxS0xiZFAweEtyd2QwUlI5Q2tGZW5GSzN5Vk9Zd25sWVNJZUhGN1FBdWxaTERR?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "曝光",
+        "AI"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-ea8e8122d329bb809399",
+      "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-94bfed50ac646f05d920",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "傳統系統櫃導入AI與工程電商 家簡成櫥啟動國際布局- 商情",
+      "source": "工商時報",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:44:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5heEJJM0VJTVRhM3g4QVpCT1lxRW1DZFdWZVhDNlJod0hRM0FpUTZ5S2V2N19YSEs3ZTVORnNsYUZOOE50aGppLWp6enJZeGlyT0FEdFNlVXMzTnZCUGRN?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "電商"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-94bfed50ac646f05d920",
+      "matchedRule": "industry-ai-commerce"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-c8f13a4a30651c2090a1",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "「失去一切反而是好事」Sky(MakerDAO) 創辦人坦承槓桿+錯誤決策耗盡七年身家",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:20:31.000Z",
+      "url": "https://www.blocktempo.com/sky-cofounder-rune-christensen-says-leverage-wiped-out-his-wealth/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算"
+      ],
+      "excerpt": "去中心化穩定幣協議 Sky（前身為 MakerDAO）共同創辦人 Rune Christensen 發文坦承， […] 〈 「失去一切反而是好事」Sky(MakerDAO) 創辦人坦承槓桿+錯誤決策耗盡七年身家 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 去中心化穩定幣協議 Sky（前身為 MakerDAO）共同創辦人 Rune Christensen 發文坦承，過去七年自己帳面上極度富有，如今卻因過度槓桿與一連串糟糕決策，在財務上已「基本歸零」。這番自白距離他透過 Galaxy 牽頭的 1.03 億美元代幣交易清償巨額債務、並辭去基金會董事職務，才過了不到三週。 （前情提要：Sky（MakerDAO）要暴雷了？資金池1.6億美元沒錢還，外傳近半被創辦人借走） （背景補充：Spark 11 月淨收入飆 30% 回購近翻倍，SPK 市值卻縮三成） 重點摘要 Sky 共同創辦人稱因槓桿與決策失誤已財務歸零 三週前剛賣出 32.27 億枚 SKY 償還債務 他稱跌到谷底讓自己清醒，預告將捲土重來 去中心化金融（DeFi）老牌協議 Sky（前身為 MakerDAO）共同創辦人 Rune Christensen 於台灣時間 12 月 23 日凌晨 3 點 26 分在 X 平台發布長文，親口證實自己因槓桿操作與連串失策，在財務上已「基本歸零（es",
+      "sourceId": "rss-snapshot-c8f13a4a30651c2090a1",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-google-news-895b799a65a0583db5eb",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "法巴人壽推數位服務活動 申辦最多送500點LINE Points | 財富管理 | 商情",
+      "source": "經濟日報 金融",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:19:06Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUlRYQUVjZlJJaF9OQlB5NWp0TUNCRmJrUjZiV3o1YkFGZVBiYzFUc2lwd28xQzRDQUVxZkNQM21Zdi1uMlQzYU9sVTBUMFNGSjZsSjJaaVBtZw?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "管理",
+        "LINE"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-895b799a65a0583db5eb",
+      "matchedRule": "industry-platform-business"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-1614d94350fe02bb5413",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "凱基金控攜手幣安、BNB Chain 簽合作備忘錄，探索 RWA 與穩定幣",
+      "source": "ABMedia 區塊鏈媒體",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:16:26.000Z",
+      "url": "https://abmedia.io/kgi-financial-binance-bnb-chain-mou",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "Tether"
+      ],
+      "excerpt": "凱基金控 12 月 23 日宣布與幣安、BNB Chain 簽署合作備忘錄，三方將探索 RWA 代幣化、數位資產銀行服務、穩定幣基礎設施、資金管理與跨境金融服務五個領域，具體商品與時程尚未公布。 這篇文章 凱基金控攜手幣安、BNB Chain 簽合作備忘錄，探索 RWA 與穩定幣 最早出現於 鏈新聞 ABMedia 。 凱基金控 12 月 23 日宣布，與加密貨幣交易所幣安（Binance）及區塊鏈 BNB Chain 簽署合作備忘錄（MOU）。三方將建立全球性的合作框架，探索傳統金融與數位資產的合作機會。 合作聚焦五個領域：RWA（真實世界資產）代幣化、數位資產銀行服務、穩定幣基礎設施、資金管理，以及跨境金融服務。凱基金控這次沒有公布具體商品、上線時程或金額。 三方分工：凱基金控出金融網路，BNB Chain 出區塊鏈技術 分工上，凱基金控提供金融服務專業與跨市場的業務網路，幣安提供全球數位資產生態系與市場基礎設施，BNB Chain 提供區塊鏈技術。 凱基金控資深副總許維銘表示，凱基金控持續投入 Web 3.0 與數位資產等新興業務模式，這次合作將擴大集團與國際數位資產生態系的交流，為全球投資人帶來更多元的金融服務選擇。 幣安交易所及交易業務負責人詹勳業指出，傳統金融與數位資產的融合是全球金融體系演進的重要一步，與凱基金控及 BNB Chain 合作可望發揮三方互補優勢，讓全球",
+      "sourceId": "rss-snapshot-1614d94350fe02bb5413",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-eb172e2a7d67339b4d3a",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Bitwise：今年熊市與過去三輪週期截然不同，反彈看執行與總經",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:10:50.000Z",
+      "url": "https://www.blocktempo.com/bitwise-cio-matt-hougan-outlook-says-crypto-bull-market-rebound/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "穩定幣支付",
+        "代幣化貨幣"
+      ],
+      "excerpt": "Bitwise 投資長 Matt Hougan 於 12 月 22 日發表年度收官備忘錄《2027 年展望》， […] 〈 Bitwise：今年熊市與過去三輪週期截然不同，反彈看執行與總經 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Bitwise 投資長 Matt Hougan 於 12 月 22 日發表年度收官備忘錄《2027 年展望》，指出 2026 年加密熊市與過去三輪週期截然不同。這輪下跌沒有爆發產業內部崩盤或醜聞，主因在於聯準會升息、AI 吸金與美國期中選舉等外部逆風。 （前情提要：比特幣歹年冬，美國前 20 大加密股中位數跌近 45%） （背景補充：SEC 代幣化貨幣基金首破 30 億美元，貝萊德、富達全入列） 重點摘要 2026 熊市源於外部總經與 AI 吸金，非幣圈內部崩盤 代幣化股年增 600%，穩定幣支付達 4,820 億美元 抗量子升級路徑明確，若總經轉好牛市重啟恐快於預期 資產管理機構 Bitwise 投資長 Matt Hougan 於 22 日發表今年最後一篇 CIO 備忘錄《The Outlook for 2027》。他直指 2026 年雖是加密市場極為殘酷的一年，但這輪熊市與 2014、2018、2022 年有著本質差異。 這次市場不用苦等未知的新突破，也不必耗費數年重修信任，只要總體環境轉佳，牛市重啟",
+      "sourceId": "rss-snapshot-eb172e2a7d67339b4d3a",
+      "matchedRule": "stablecoin-core,stablecoin-settlement"
+    },
+    {
+      "id": "softworld-api-google-news-12185f43abcb7fd7b460",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《明日方舟：終末地》玩家看過來！ 統一布丁推出聯名限定包裝買小布丁3入組還送限定虛寶| 唐可欣 | 品味生活",
+      "source": "風傳媒",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15TGdBTVY5MVJBV1pSWWxfY2t5R09CWmpkMUlEcUkxbVVwYWxKbExUZFI2aGp0VHdPMlgzR3lyeWJlSmVPUXBKN1pySTZFZw?oc=5",
+      "topic": "遊戲產業",
+      "reportGroup": "industry-new-games",
+      "priority": "中",
+      "tags": [
+        "市場新遊",
+        "重點遊戲",
+        "明日方舟",
+        "明日方舟：終末地"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-12185f43abcb7fd7b460",
+      "matchedRule": "mobile-top-grossing-games,mobile-game-watchlist"
+    },
+    {
+      "id": "softworld-api-google-news-e682249650ef14307d79",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "LINE Bank 輸在哪裡？在 Asia K-BANKER school 見識到韓國數位金融實力| 讀者投書",
+      "source": "新頭殼",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:59:22Z",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Tb09TT0dFN09pWTU5dzFKMmZ4NTN6MUhkVWJkWEQzajYyWEtYa0NDQzZVVXlmdldta3pzOHd6eHlfTGRsNTdQa2tzUFM0Zw?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "高",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "line bank"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-e682249650ef14307d79",
+      "matchedRule": "taiwan-payment-google-news"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-024276e7d70bb215dbbe",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Anthropic 開源密碼學筆記222篇「加密貨幣仍安全」！ZEC 、比特幣瘋漲",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:27:36.000Z",
+      "url": "https://www.blocktempo.com/anthropic-publishes-crypto-notes-zcash-surges-bitcoin-post-quantum-upgrade/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDT"
+      ],
+      "excerpt": "Anthropic 把 222 篇密碼學筆記放上 GitHub，其中一篇拿 Zcash 的下一代協議 Tach […] 〈 Anthropic 開源密碼學筆記222篇「加密貨幣仍安全」！ZEC 、比特幣瘋漲 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Anthropic 把 222 篇密碼學筆記放上 GitHub，其中一篇拿 Zcash 的下一代協議 Tachyon 當試煉場，拼出 12 套後量子實驗帳本，開場一句「Zcash 跑著或許是史上最先進的密碼學」讓 ZEC 單日從約 600 美元衝上 750 美元之上；另一篇審閱比特幣開發者 Poinsot 等人的抗量子設計，翻出 Tripwire 自毀開關可被繞過的漏洞，並提出收緊區塊空間佔用的辦法。 （前情提要：比特幣抗量子設計出爐！改用 SHRINCS 與 P-521，secp256k1 退場） （背景補充：IOSG：隱私幣藏不住鎖，量子與數學雙重威脅下誰在換鎖？） 隱私幣 Zcash 的原生代幣 ZEC 週二（22 日）單日大漲 25%，從約 600 美元一路衝上 750 美元之上，同一時間比特幣也反彈約 5%，重新站回 47,500 美元。這波漲勢的起點既不是鏈上資料，也不是 ETF 資金流，而是一份當天悄悄出現在 GitHub 上的密碼學研究筆記。 ZEC/USDT 近 48 ",
+      "sourceId": "rss-snapshot-024276e7d70bb215dbbe",
+      "matchedRule": "stablecoin-core"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-0a4bbb413f2df7713edd",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Antalpha（NASDAQ: ANTA）旗下 Nina 品牌升級為 Reticle：從 AI 交易助手到 Vibe Trading 應用平台",
+      "source": "動區動趨 BlockTempo",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:00:46.000Z",
+      "url": "https://www.blocktempo.com/antalpha-nina-reticle-vibe-trading-ai-bot-platform-launch-s1/",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "品牌",
+        "AI",
+        "USDT"
+      ],
+      "excerpt": "Antalpha（NASDAQ: ANTA）旗下 AI 交易助手 Nina 品牌升級為 Reticle，從分析 […] 〈 Antalpha（NASDAQ: ANTA）旗下 Nina 品牌升級為 Reticle：從 AI 交易助手到 Vibe Trading 應用平台 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Antalpha（NASDAQ: ANTA）旗下 AI 交易助手 Nina 品牌升級為 Reticle，從分析行情的工具轉型為 Vibe Trading 應用平台，讓使用者用自然語言建立、驗證並執行交易策略。Reticle 採非託管設計，首波支援加密貨幣交易，並推出機器人賽季「S1 全面啟動」，提供 USDT 獎勵。 （前情提要：Tether 與 Antalpha 打造新 DAT 公司，正募集 2 億美元 XAUT 黃金穩定幣儲備） （本文為廣編稿，由 Antalpha 撰文、提供，不代表動區立場，亦非投資建議、購買或出售建議。詳見文末責任警示。） 總部位於新加坡的 Antalpha（NASDAQ: ANTA）旗下 AI 交易助手 Nina 正式品牌升級為 Reticle。升級後，Reticle 將從協助使用者分析行情的 AI 交易 agent，轉型為替使用者建立、驗證並執行交易策略的 Vibe Trading 應用平台。與此",
+      "sourceId": "rss-snapshot-0a4bbb413f2df7713edd",
+      "matchedRule": "industry-martech,stablecoin-core"
+    },
+    {
+      "id": "softworld-api-google-news-568577decc8993184dd9",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《明日特攻隊2》12月22日正式上線3D卡通風格Roguelike 爽快射擊割草末日射擊手遊| 開服送3333抽 | 百種天賦技能自由搭配英雄武器輕鬆收集拯救末日世界！",
+      "source": "Mobile01",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:46:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56ejdMSW1QQ0hiWEx2MEVzYnVqVFNERDQ0bmp2RVh2clIxd096c3pRcWtOaWY3VWxYanF4d0pBcFZ1b1NvZUk5aGNyaHZlZldrWTdhNHlYeUdZWVV5TEU2bmt4MVVYWEk?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "手遊",
+        "正式上線",
+        "開服"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-568577decc8993184dd9",
+      "matchedRule": "industry-game-release"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-8c97146f0de2d136f588",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
+      "source": "IT之家",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:20:49.000Z",
+      "url": "https://www.ithome.com/1/046/031.htm",
+      "topic": "遊戲產業",
+      "reportGroup": "industry-new-games",
+      "priority": "中",
+      "tags": [
+        "市場新遊",
+        "重點遊戲",
+        "Roblox"
+      ],
+      "excerpt": "IT之家 12 月 23 日消息，据网络安全媒体 BleepingComputer 昨日报道，攻击者向 Vercel 旗下 AI 智能体技能平台 skills.sh 投放了数千个恶意技能（Skills），并使其霸占热门排行榜前列，借此传播 Windows 窃密恶意软件，窃取浏览器数据、加密货币钱包以及 Steam 和 Roblox 的登录会话信息。 Vercel 迅速作出回应，下架了冒充热门正版技能的恶意内容，并敦促用户检查安装命令或终端历史记录中的来源网址，确认其域名及 GitHub 代码仓库是否与正版项目一致。 伪装成诊断脚本，诱导 AI 智能体执行恶意代码 软件供应链安全公司 JFrog 旗下的安全扫描工具最初检测到一个恶意技能，进而揭开了这场大规模攻击的面纱。 研究人员发现，这些假冒技能会指示用户的 AI 编程智能体运行一段看似正常的诊断脚本，但其中暗藏恶意软件加载程序。 该加载程序随后会下载一款伪装成图形处理工具的窃密木马，文件名为“ dxgibudget.exe ”，专门窃取 Windows 系统中的浏览器密码、会话 Cookie 和加密货币钱包数据。 此外，该恶意软件还能截取屏幕画面、读取剪贴板内容、收集系统信息，并窃取 Steam 和 Roblox 的登录会话。 部分恶意技能安装量合计高达 1.01 亿次 IT之家注意到，Vercel 成立于 2015 年，是一家美",
+      "sourceId": "rss-snapshot-8c97146f0de2d136f588",
+      "matchedRule": "mobile-top-grossing-games"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-d8fff5b750cf8c0f0a29",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "封鎖 Muse、ChatGPT 後，亞馬遜開放 AI 代理 Instinct 推薦商品，為何結帳仍留自家？",
+      "source": "科技報橘 TechOrange",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://techorange.com/2026/12/23/amazon-lets-instinct-recommend-products/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "AI 代理"
+      ],
+      "excerpt": "越來越多人開始用 AI 代理處理日常事務，但一碰到「買東西」，電商巨頭亞馬遜（Amazon）的態度向來非常強硬——不僅封鎖 Meta 的 Muse、OpenAI 的 ChatGPT 等外部 AI 代理，不讓它們爬取網站，還曾對 AI 新創 Perplexity 提告。沒想到就在 2026 年 12 月 21 日，亞馬遜罕見點頭，宣布與個人 AI 助理新創 Instinct 展開購物合作。據《CNBC》報導，這是亞馬遜首次與外部 AI 平台建立購物合作關係；《The Verge》也指出，Instinct 成為首個獲得亞馬遜核准、整合購物功能的第三方個人 AI 助理。 不過，這扇門只開了一半。美國用戶現在跟 Instinct 聊天找東西時，推薦內容可能包含亞馬遜的商品，但 Instinct 不能替你刷卡下單，想買還是得乖乖點連結、回到亞馬遜的 App 或網站自己結帳。對於 AI 代理新創、零售科技服務商與電商平台經營者來說，亞馬遜這步棋提供了一個觀察案例：平台如何開放 AI 入口，同時把結帳留在自家。 AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優化（AEO）的 關鍵趨勢。 不用設定、免綁帳號：「代理對代理」怎麼運作？ 從消費者的角度來看，這項新功能主打的就是無痛上手。亞馬遜官方公告指出，12 月 21 日起",
+      "sourceId": "rss-snapshot-d8fff5b750cf8c0f0a29",
+      "matchedRule": "industry-ai-commerce,industry-platform-business,industry-new-business,industry-martech"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-38fbbe0f92e1c9aaa139",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI晶片出口管制法案卡關！川普簽署意願曝光 僅回「1句話」",
+      "source": "自由電子報 財經",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T23:51:28.000Z",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5680980",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "曝光",
+        "AI"
+      ],
+      "excerpt": "〔財經頻道／綜合報導〕美國總統川普對是否簽署加強人工智慧（AI）晶片出口管制的兩黨法案，仍未表態。面對媒體詢問，他僅以「我們拭目以待」回應，未承諾簽署。由於本屆國會閉幕在即，兩院議員也已離開華盛...…",
+      "sourceId": "rss-snapshot-38fbbe0f92e1c9aaa139",
+      "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-fca3ac8ab52832f1b8b2",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "宥勝轉行再爆爭議！店家怒控招商承諾落空，私人IG關閉、近況曝光 | 魏甫丞 | 風生活",
+      "source": "風傳媒",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T23:22:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xREJlSUhMbm51b29RSjEzWFFpRmprVjRISy02NFZKZTMtbEpJbVJ6dWJYeHdvZktkS2JpcGs1Smg3RDh0MUs3eHJBc0poenFw?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "曝光",
+        "IG"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-fca3ac8ab52832f1b8b2",
+      "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-f8911affba9958974bd4",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Google聖誕節彩蛋來了！點首頁驚見聖誕老人追蹤器、32款免費遊戲 | 3C車市 | 生活",
+      "source": "NOWnews今日新聞",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T22:59:37Z",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ReEhmYzVURmhkb2ZUM1BEeHNadnpGMTFxakoySFpaamw4U1BWbFU5MEdYdlVRUnlNdWc2ZkdzRG1naWZCQUpkWDBFUWw?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "遊戲",
+        "google"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-f8911affba9958974bd4",
+      "matchedRule": "industry-platform-business"
+    },
+    {
+      "id": "softworld-api-google-news-8430cdfa9d8a58c4ee07",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "以色列遊戲產業產值衝上36億美元 包辦全球5%手遊下載量 | 商傳媒",
+      "source": "LINE TODAY",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T22:37:45Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51T0llTnRFcnlSeUJCdkM3V0wzX0w0SVYybGtUd1U5WkxmOWtISkhfN0V1SjhjYmpSR09kZDA5RklSc0dSWnNBcl9FbE1nRXl1WXRRTEt3?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "產值",
+        "手遊"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-8430cdfa9d8a58c4ee07",
+      "matchedRule": "industry-game-market",
+      "relatedSources": [
+        {
+          "title": "以色列遊戲產業產值衝上36億美元 包辦全球5%手遊下載量",
+          "source": "PChome新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa1JEMG55ZzRZek9haTNvYnpKdnRnZlZ1RjRZT0JfU1k4UHZZV2lidm11QjlrN0xnRTl3MncwZHA0bXhoY0hiZ3VTVHhzSkQyeUFfVjRyZXlidTN4Y0ozbGpGVldleUh5UGdXMVNQcURVZkJHZWhZZlpRSkR4RFExVGlGaTkwZEhQVi1nMg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "softworld-api-rss-snapshot-3d28084c79ea55e3ecc6",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Circle 承諾 3 億美元，Variational 永續合約遷至 Arc",
+      "source": "ABMedia 區塊鏈媒體",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T22:35:00.000Z",
+      "url": "https://abmedia.io/circle-variational-omni-arc-300m",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "USDC",
+        "Circle",
+        "加密貨幣"
+      ],
+      "excerpt": "USDC 發行商 Circle 12 月 22 日宣布與 Variational Research 結盟並承諾 3 億美元：1 億美元現金認購 Variational B 輪特別股，另以最高 2 億美元的股票或現金出資雙方合資公司。Variational 的永續合約交易平台 Omni 將從 Arbitrum 遷到 Circle 的 Layer 1 區塊鏈 Arc，交易仍待交割條件完成。 這篇文章 Circle 承諾 3 億美元，Variational 永續合約遷至 Arc 最早出現於 鏈新聞 ABMedia 。 USDC 發行商 Circle 12 月 22 日宣布與鏈上衍生性商品開發商 Variational Research 結盟，承諾投入 3 億美元，Variational 旗下的永續合約交易平台 Omni 將遷到 Circle 開發的 Layer 1 區塊鏈 Arc。依 Circle 同日向美國證券交易委員會（SEC）提交的 8-K 申報 ，相關協議在 12 月 21 日簽署，仍須滿足慣例交割條件才會完成。 3 億美元分兩筆：1 億現金入股 B 輪，2 億出資合資公司 第一筆是 1 億美元現金，認購 Variational 的 B 輪特別股。第二筆是對雙方合資公司 Vela Cayman LLC 的出資，申報寫明以最高 2 億美元的 Circle A 類普通股支付，Circ",
+      "sourceId": "rss-snapshot-3d28084c79ea55e3ecc6",
+      "matchedRule": "stablecoin-core,stablecoin-circle"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-e677468b6dfb7128a039",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "三星Exynos 2700 GPU性能提升33%，聯手《崩壞：星穹鐵道》及多款遊戲提供最佳化體驗",
+      "source": "4Gamers",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T22:00:00.000Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84153/samsung-launches-exynos-2700-with-side-by-side-packaging",
+      "topic": "遊戲產業",
+      "reportGroup": "industry-new-games",
+      "priority": "中",
+      "tags": [
+        "市場新遊",
+        "重點遊戲",
+        "崩壞：星穹鐵道",
+        "崩壞:星穹鐵道"
+      ],
+      "excerpt": "Samsung 三星正式推出新一代行動處理器 Exynos 2700 與其內建通訊晶片 Exynos Modem 2700，現已進入量產階段，預計在 2027 年新推出的 Galaxy S 系列旗艦智慧型手機導入。 Samsung 三星正式推出新一代行動處理器 Exynos 2700 與其內建通訊晶片 Exynos Modem 2700，現已進入量產階段，預計在 2027 年新推出的 Galaxy S 系列旗艦智慧型手機導入。 Exynos 2700 使用自家第二代 2nm GAA 製程工藝，導入 Arm 最新的 C2-Ultra 和 C2-Pro 架構核心。CPU 配置 1 顆 4.24 GHz 的 C2-Ultra Prime 核心、1 顆 3.36 GHz 的 C2-Ultra 核心、4 顆 3.74 GHz 的 C2-Pro 核心與 4 顆 2.88 GHz 的 C2-Pro 核心，共計 10 核心。 透過重新設計的核心配置，並且把支援 Arm SME2（Scalable Matrix Extension 2，可擴展矩陣延伸指令集 2）的專用矩陣運算單元數量從一個增加到兩個，三星聲稱其 CPU 性能較前代 Exynos 2600 提升 19%。 內建的 Xclipse 970 GPU 據稱可能整合了 AMD RDNA5 衍生架構，配備 8 組處理單元，搭配專用的 WMMA ",
+      "sourceId": "rss-snapshot-e677468b6dfb7128a039",
+      "matchedRule": "mobile-top-grossing-games"
+    },
     {
       "id": "softworld-api-rss-snapshot-7d8fdb975e8d7781edc4",
       "origin": "monitoring",
@@ -74,6 +849,37 @@
       "publisherUrl": "https://www.storm.mg/article/11192254"
     },
     {
+      "id": "softworld-api-google-news-e9ff5400d494718e8ec6",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "硬體漲價與AI氾濫夾擊 PC遊戲社群逆勢展現韌性 | 商傳媒",
+      "source": "LINE TODAY",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T21:17:37Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLRzV0SzdsSHhpT1ZWQTcxTG95MDdGYm5NeWxjRktPUVE3amFwd0FUWXAzc0MyQzBqcHQ3MjRLNGxaNWUyVWhiMWo1N1Q5M3VRS3V5UktR?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "社群",
+        "AI"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-e9ff5400d494718e8ec6",
+      "matchedRule": "industry-martech",
+      "relatedSources": [
+        {
+          "title": "硬體漲價與AI氾濫夾擊 PC遊戲社群逆勢展現韌性",
+          "source": "PChome新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTNGVGdCaERZQ3BPeHd0aVpBbW9YbzdDWmpPYW9tREJ1RXI2a3J3SXJSZ2pmdlJWTllWWFZua1dhS1BNLWNHQ2ZLNDhRTXVENU5CUjNHd291eTRQcmxteE11U3Jtem1nYVZaUTgtMWZsVkRseFNDM005UVFEdHBMYjd4NWhfb3MyUk1oRg?oc=5"
+        }
+      ],
+      "publisherUrl": "https://today.line.me/tw/v3/article/9mw8oMg"
+    },
+    {
       "id": "softworld-api-rss-snapshot-d65a5b447cc5d71c7cfc",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -118,34 +924,10 @@
       "matchedRule": "stablecoin-core"
     },
     {
-      "id": "softworld-api-google-news-e9ff5400d494718e8ec6",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "硬體漲價與AI氾濫夾擊 PC遊戲社群逆勢展現韌性 | 商傳媒",
-      "source": "LINE TODAY",
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T21:07:37Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLRzV0SzdsSHhpT1ZWQTcxTG95MDdGYm5NeWxjRktPUVE3amFwd0FUWXAzc0MyQzBqcHQ3MjRLNGxaNWUyVWhiMWo1N1Q5M3VRS3V5UktR?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "社群",
-        "AI"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-e9ff5400d494718e8ec6",
-      "matchedRule": "industry-martech",
-      "publisherUrl": "https://today.line.me/tw/v3/article/9mw8oMg"
-    },
-    {
       "id": "softworld-api-google-news-50c0234cf43a40f213e4",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
-      "title": "泰國旅遊支付雙管齊下 信用卡為主賺高回饋",
+      "title": "泰國旅遊支付攻略篇 刷卡為主帶台幣付現",
       "source": "PChome新聞",
       "date": "2026-12-23",
       "publishedAt": "2026-12-22T20:00:19Z",
@@ -156,12 +938,33 @@
       "tags": [
         "金融支付",
         "產業監測",
-        "信用卡"
+        "刷卡"
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-50c0234cf43a40f213e4",
       "matchedRule": "taiwan-payment-google-news",
       "publisherUrl": "https://news.pchome.com.tw/finance/cardu/20261223/index-17979696191251841003.html"
+    },
+    {
+      "id": "softworld-api-rss-snapshot-c6646bc22c1b393e4bc0",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "台新卡優先搶徐佳瑩 uniopen卡爭看櫻花季",
+      "source": "卡優新聞網熱門新聞",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T20:00:05.000Z",
+      "url": "https://www.cardu.com.tw/news/detail.php?67407",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "高",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "卡友"
+      ],
+      "excerpt": "追星族又將迎來好消息。台新銀行冠名贊助「徐佳瑩《人為什麼要唱歌》巡迴演唱會」，台新卡友於明(2027)年1月8日優先購票。7-EL...",
+      "sourceId": "rss-snapshot-c6646bc22c1b393e4bc0",
+      "matchedRule": "taiwan-payment-core"
     },
     {
       "id": "softworld-api-rss-snapshot-4420f750a5467efce796",
@@ -191,7 +994,7 @@
       "title": "AI進入獲利變現期！法人點名2027三大主軸 它持股曝光卡位趨勢",
       "source": "三立新聞網",
       "date": "2026-12-23",
-      "publishedAt": "2026-12-22T19:42:48Z",
+      "publishedAt": "2026-12-22T19:43:06Z",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5USVNJMG1pak5FcE1mZzN4X3pLekVMdUNESm1HNDdCaHhYeW1CeXBoNy15UVVRTGVqVnVxQ0Q4UWFLVXNiZFhEUkFtaw?oc=5",
       "topic": "競品與產業",
       "reportGroup": "industry-other",
@@ -232,6 +1035,41 @@
       "matchedRule": "international-fintech,stablecoin-core,stablecoin-circle"
     },
     {
+      "id": "softworld-api-google-news-f6a6c87e6bf8e33bd8d4",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "美國人事管理局推AI客服 首日接1.6萬通電話解決三分之一 | 商傳媒",
+      "source": "LINE TODAY",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T18:02:18Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yR1dOTTZ3d3BncmxScUU3Z2s5Y1paaFdjVWZZZ2JyR1NiR2t4eGxrS3JVOGNmRkJCMW1zM0swcDdCd04zQjFqTHItLXJQVDRBcU4yMFp3?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "客服"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-7cf4098e31c4b2540610",
+      "matchedRule": "industry-ai-commerce",
+      "relatedSources": [
+        {
+          "title": "美國人事管理局推AI客服 首日接1.6萬通電話解決三分之一",
+          "source": "理財周刊",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FbEhqY1NVYkRBT25sb05rclhUdkxkakVYR05vV2J2U3d0UlppWFVnZjhGRDBBY042dkxOMkF6T1BZN0c0YzZqQmVLWWFTbXRiQTBxVEdiQlJzcmtoYkRKZnZyaHM3T1lPOElHUkhRYw?oc=5"
+        },
+        {
+          "title": "美國人事管理局推AI客服 首日接1.6萬通電話解決三分之一",
+          "source": "PChome新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWVZUkpqeGFnUldGc3h0Zko1bHBTanV6aDlKSzdDRElHUzlSVzlOM0RBdVpLaTh6d1NocmpqVGl0LWdyQnFSQkpXWENLWHdVemFwMFZjeTFVTkJua1hISlZMdzRyTHRBT3FCZHZoV1ViNEpibzk0cnpHR1pQRy1aazBtMEF6RUtjWnZjQw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "softworld-api-rss-snapshot-8c8908138a62f8987c15",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -252,37 +1090,6 @@
       "excerpt": "Glassnode 最新週報預期，比特幣假期期間將在 4.1 萬至 5.1 萬美元之間整理，成交量偏低、波動中 […] 〈 Glassnode：比特幣假期恐困在 4.1 萬至 5.1 萬美元，過去向上突破有一半失守 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Glassnode 最新週報預期，比特幣假期期間將在 4.1 萬至 5.1 萬美元之間整理，成交量偏低、波動中等，短期趨勢仍偏空。過去 15 次大跌後有 12 次向上突破，但其中一半在三個月內又跌回區間下方。 （前情提要：比特幣槓桿炸彈還沒拆！Glassnode 警告：跌破 3.8 萬恐再殺一波，但六個月後看好） （背景補充：比特幣 24 小時跌近 16%，最低探至 4.2 萬） 鏈上分析機構 Glassnode 在最新一期週報指出，比特幣在 12 月 5 日的急跌中，從約 6 萬美元一路跌到最低 4.1 萬美元，四天後被買盤推回 5.1 萬美元。之後價格橫盤已經超過兩週。 隨著假期接近，市場交易轉淡。Glassnode 預期假期期間會是成交量偏低、波動中等，並伴隨一些來回震盪的區間整理。 價格被擠進三角形，過去向上突破有一半失守 Glassnode 點出兩個要看的區域。上方 4.87 萬至 5.1 萬美元，是前兩次反彈停下來的位置。下方 4.1 萬至 4.25 萬美元，則是買盤",
       "sourceId": "rss-snapshot-8c8908138a62f8987c15",
       "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-google-news-f6a6c87e6bf8e33bd8d4",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "美國人事管理局推AI客服 首日接1.6萬通電話解決三分之一",
-      "source": "理財周刊",
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T17:51:03Z",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FbEhqY1NVYkRBT25sb05rclhUdkxkakVYR05vV2J2U3d0UlppWFVnZjhGRDBBY042dkxOMkF6T1BZN0c0YzZqQmVLWWFTbXRiQTBxVEdiQlJzcmtoYkRKZnZyaHM3T1lPOElHUkhRYw?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "客服"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-f6a6c87e6bf8e33bd8d4",
-      "matchedRule": "industry-ai-commerce",
-      "relatedSources": [
-        {
-          "title": "美國人事管理局推AI客服 首日接1.6萬通電話解決三分之一 | 商傳媒",
-          "source": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yR1dOTTZ3d3BncmxScUU3Z2s5Y1paaFdjVWZZZ2JyR1NiR2t4eGxrS3JVOGNmRkJCMW1zM0swcDdCd04zQjFqTHItLXJQVDRBcU4yMFp3?oc=5"
-        }
-      ],
-      "publisherUrl": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/272874"
     },
     {
       "id": "softworld-api-rss-snapshot-4f8e5ef066cfc60e87a4",
@@ -394,36 +1201,13 @@
       "matchedRule": "stablecoin-core"
     },
     {
-      "id": "softworld-api-google-news-7ad539df919b0c082e88",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "微軟Xbox服務突發大規模故障，數千名用戶無法登入或存取遊戲",
-      "source": "鉅亨網",
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T16:19:41Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PeThfVXB4ZWwwUUVaOG1aLVEyOWdDYjRYU1RQV0E3R29qVnpMdWFkMW5SVTNGTGlnR284RmtWbVVHdllyTnZpSG05YlNUcktpVEtn?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "XBOX"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-7ad539df919b0c082e88",
-      "matchedRule": "industry-game-platform",
-      "publisherUrl": "https://news.cnyes.com/news/print/6701989"
-    },
-    {
       "id": "softworld-api-google-news-9bacc788ce1bf324d2b7",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
       "title": "三星結盟輝達 2027上半年將HDR10+引進雲端遊戲平台 | 商傳媒",
       "source": "LINE TODAY",
       "date": "2026-12-23",
-      "publishedAt": "2026-12-22T16:18:33Z",
+      "publishedAt": "2026-12-22T16:27:23Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JeW03Z09OUU41RElZSDBTRmpaMjlvX2E1Rzhxdy1NT09hYmlQRzc5Rkp1ZGx5YXB3bUFTV3pDQ05SY3ZLSXVNX09vdHJtczJiX2p6TkZR?oc=5",
       "topic": "競品與產業",
       "reportGroup": "industry-games",
@@ -476,7 +1260,7 @@
       "title": "《LINE Bubble 2》攜手《夏目友人帳》推出限定合作活動",
       "source": "PChome新聞",
       "date": "2026-12-22",
-      "publishedAt": "2026-12-22T15:45:00Z",
+      "publishedAt": "2026-12-22T15:54:44Z",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcnBfU0VRb2l0NHBYVl8zYUFvdUp1ek5XNFlZLUxlRlo4TGpQVlgyQWoyclQ2MjhxUnpBRVVOUVlOV1JSRGxCZkU2VGRobDFuVjE3MmZ0R0hXYXhHbVVyMFJ6bGUxb0tRTm9UVXZmQ3ljbU9lUUVhcGlIVWtBZmQwMUFBRTFjVk0?oc=5",
       "topic": "競品與產業",
       "reportGroup": "industry-other",
@@ -538,30 +1322,6 @@
       "matchedRule": "competitor-global-game"
     },
     {
-      "id": "softworld-api-google-news-d64f10b4ac6f015f9c22",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "2027美股怎麼押？華爾街四大共識曝光 「買AI應用股」真有那麼簡單？",
-      "source": "鉅亨網",
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T15:17:10Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlpac3hOVDVKWDVLaVFrSkRrZXpuWTl1bVdxdXJqeDR6LWxYeHZrMzYyV2VYOFMxVlRMSG44dTBBeFNSMXpLN1RIU09ucG9CNkFlVVdhVG1pc0hkRzlOLUM3MUN1dVdQT2FYRzZBX3JwbWFOODI4Vm1sczAtT2xqN0FKelZjQnZUdVE3NHUwYnRlYmhlbElfQkhYUWdxWHdkMjNGQl9R?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "曝光",
-        "AI"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-d64f10b4ac6f015f9c22",
-      "matchedRule": "industry-martech",
-      "publisherUrl": "https://news.cnyes.com/news/print/6701850?utm_source=B2Bconcordsa248602fd6bf&utm_medium=NewsApi&embed=1"
-    },
-    {
       "id": "softworld-api-google-news-6ea7637072930586df02",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -606,27 +1366,6 @@
       "sourceId": "google-news-2f647277440cb8845349",
       "matchedRule": "stablecoin-core",
       "publisherUrl": "https://news.cnyes.com/news/id/6701944"
-    },
-    {
-      "id": "softworld-api-google-news-76c8e4748ea65a46c94c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Solana基金會設定2027年增長目標，RWA與穩定幣規模分別達500億美元和250億美元",
-      "source": "鉅亨網",
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T15:00:08Z",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sMDQyOS0wczcydlZBUHJUQjJPMTVBRFBGYllWUTl5djFma0RZVzFWcGdSSUxOcHFNQjZqcTFySWR4bEJBc1I5ejhiMDNNZTg?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-76c8e4748ea65a46c94c",
-      "matchedRule": "stablecoin-core",
-      "publisherUrl": "https://news.cnyes.com/news/id/6701934"
     },
     {
       "id": "softworld-api-rss-snapshot-7324de91512a94ae2e53",
@@ -691,6 +1430,35 @@
       "excerpt": "Squarespace, a design-led platform for entrepreneurs building and running online businesses, has teamed up with Stripe to let merchants pay physical cash into their Squarespace Balance accounts. The new feature, called Cash Acceptance, uses Green Dot’s retail network to turn notes and coins into money that merchants can spend from their account. It is the […] The post Squarespace and Stripe bring cash deposits to Balance appeared first on FinTech Global . Squarespace , a design-led platform for entrepreneurs building and running online businesses, has teamed up with Stripe to let merchants pay",
       "sourceId": "rss-snapshot-82d103f8f10cc33d93a2",
       "matchedRule": "international-fintech"
+    },
+    {
+      "id": "softworld-api-google-news-b46b9e8554be8e218a71",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI 跑付熱潮背後,一條以 USDT 結算的算力產業鏈正在浮現",
+      "source": "鉅亨網",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T14:16:22Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rTFgwT3ZobU53WFlPRi1aUERIVTVkOGd4ajVEOVBhQjZlbHQwVVBaZXdOTUh4eWhWeEkwZW9lR3lyeWp2LVJxMDNQSHBMeG1HQnlF?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "usdt",
+        "USDT"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-b46b9e8554be8e218a71",
+      "matchedRule": "stablecoin-core",
+      "relatedSources": [
+        {
+          "title": "AI 跑付熱潮背後,一條以 USDT 結算的算力產業鏈正在浮現",
+          "source": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IQk5TdjdrMzlhNzlITmFOTW5tUGJNcnlQVFY0UGlyQnRmOWEzekVyTDZNRXBfTkxucUtvaU5uc1pzQkF6UUd4djJqaWF1b1k?oc=5"
+        }
+      ]
     },
     {
       "id": "softworld-api-google-news-a05478021cb979b17202",
@@ -1349,6 +2117,28 @@
       "excerpt": "Google 把搜尋引擎改造成 AI 答案產生器，以對抗 ChatGPT，卻也動搖自家最賺錢的廣告生意。《華爾 […]",
       "sourceId": "rss-snapshot-9f98677c66c2a3140eb1",
       "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-433c47239649bde95452",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "HyperScale簽署協議採購1000台DOGE及LTC礦機，總價150萬枚USDC",
+      "source": "鉅亨網",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T10:00:04Z",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yZ04xV01rdU05Q0x3M2ZVTUpkNG82WlE4VGVJOF9KeWxZWVdRMDV0ei1sblIyWmdJcXZQb2dGSHl3VTFERkxFZzMwM01tZ1U?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "usdc",
+        "USDC"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-433c47239649bde95452",
+      "matchedRule": "stablecoin-core"
     },
     {
       "id": "softworld-api-rss-snapshot-1b4b345319c2aecc4af8",
@@ -2015,53 +2805,6 @@
       "matchedRule": "stablecoin-core,stablecoin-brand"
     },
     {
-      "id": "softworld-api-rss-snapshot-0a4bbb413f2df7713edd",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Antalpha（NASDAQ: ANTA）旗下 Nina 品牌升級為 Reticle：從 AI 交易助手到 Vibe Trading 應用平台",
-      "source": "動區動趨 BlockTempo",
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T07:42:46.000Z",
-      "url": "https://www.blocktempo.com/antalpha-nina-reticle-vibe-trading-ai-bot-platform-launch-s1/",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "品牌",
-        "AI",
-        "USDT"
-      ],
-      "excerpt": "Antalpha（NASDAQ: ANTA）旗下 AI 交易助手 Nina 品牌升級為 Reticle，從分析 […] 〈 Antalpha（NASDAQ: ANTA）旗下 Nina 品牌升級為 Reticle：從 AI 交易助手到 Vibe Trading 應用平台 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 Antalpha（NASDAQ: ANTA）旗下 AI 交易助手 Nina 品牌升級為 Reticle，從分析行情的工具轉型為 Vibe Trading 應用平台，讓使用者用自然語言建立、驗證並執行交易策略。Reticle 採非託管設計，首波支援加密貨幣交易，並推出機器人賽季「S1 全面啟動」，提供 USDT 獎勵。 （前情提要：Tether 與 Antalpha 打造新 DAT 公司，正募集 2 億美元 XAUT 黃金穩定幣儲備） （本文為廣編稿，由 Antalpha 撰文、提供，不代表動區立場，亦非投資建議、購買或出售建議。詳見文末責任警示。） 總部位於新加坡的 Antalpha（NASDAQ: ANTA）旗下 AI 交易助手 Nina 正式品牌升級為 Reticle。升級後，Reticle 將從協助使用者分析行情的 AI 交易 agent，轉型為替使用者建立、驗證並執行交易策略的 Vibe Trading 應用平台。與此",
-      "sourceId": "rss-snapshot-0a4bbb413f2df7713edd",
-      "matchedRule": "industry-martech,stablecoin-core"
-    },
-    {
-      "id": "softworld-api-google-news-88d0c491ac3988eef089",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "年末掃除商機升溫！PChome 24h購物「掃地機器人」銷量週增8成 吸塵器、空氣清淨機銷量同步雙位數成長 智慧家電助攻省力掃除 「年末犒賞季」集結智慧清潔家電21折起 聯名卡最高享18%回饋",
-      "source": "PChome新聞",
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T07:42:03Z",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3Q5dTMyOHRBOEFuNC1qRjNxMW5TVVJYSEdVTEhoQkxiVV9rUjktSloyWl9YYUwyMnFpWGRRYmFvYkhiMGRnN2RqdE5GeHY2YVNmUXhHckdlUUpsdWQtbFdaeWlKQWRRVS1ZY3gxRXlvYlZaOGZ2Zk1RT0JIbXJBalJjdXN5VGRUQWZKMTdJWQ?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "成長",
-        "pchome"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-88d0c491ac3988eef089",
-      "matchedRule": "industry-platform-business",
-      "publisherUrl": "https://news.pchome.com.tw/politics/marketing/20261222/index-17979253232668690001.html"
-    },
-    {
       "id": "softworld-api-rss-snapshot-1feadd1c1c2c59fee554",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -2115,8 +2858,8 @@
       "title": "歐買尬 公告本公司董事會重大決議事項 - 台股 - 新聞",
       "source": "MoneyDJ 理財網",
       "date": "2026-12-22",
-      "publishedAt": "2026-12-22T07:09:00Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ21OWEgxczBRb0dUckJacEJKR3JpZzlVSUxZUFZqcHJfTWk2VTRSaTZyZHcxTldvU0ZDV250aVhjOUVfeTRBM0trakxodEV0YWkxeEg1b1duNXJQcWJsVFIzMmcxcTBXU0JzQThobHNDUVhPRHpKdm51d3plQll6UG1yay1tWWRaMDBqZVB5RlRRZGJpRUFDZ2htTQ?oc=5",
+      "publishedAt": "2026-12-22T07:32:53Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tM2hCcFlkMnVsazdQYk95S3Q3TXNiSjJxTHlpTkRJYThuU1hiekdKUDdycTVDNjRYVmxjRTYya2tSaXNETDV4cXZCcVF3VmtWcXY0OXB1REYzWFhObEFDLUYxOWcyN2dWajh5Ukl6dlNHVGNfRXVoLTM4bw?oc=5",
       "topic": "競品與產業",
       "reportGroup": "industry-games",
       "priority": "中",
@@ -2126,9 +2869,8 @@
         "歐買尬"
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-f0f6da646f5ee17dbdfb",
-      "matchedRule": "competitor-brand",
-      "publisherUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1668fe66-cce8-433e-b1b4-b4e69c471164&c=MB06"
+      "sourceId": "google-news-eafd6f559b92058ad63e",
+      "matchedRule": "competitor-brand"
     },
     {
       "id": "softworld-api-rss-snapshot-71c54eb66560b1566f82",
@@ -2277,29 +3019,6 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzNfQktqS0pRZHhPM3ljVERjNUhoRkNjTzl6R2FrbDJCRUJpN2dFcnFiTDJnTGFaZmV4WFB4ejVydnZYTFF2NE1XMi15RWM0Y3ExTTZUVHBaOVdFUUw2U0YwR0tXbGtWcXVmWWZaRkVBWWJTZ0dxLTNtbjVOa0JoS3hFNDIwUUlzanJSaTYyeldwZw?oc=5"
         }
       ]
-    },
-    {
-      "id": "softworld-api-google-news-48bac75c281360f62f9a",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《科技》AI眼鏡要起飛了！蘋果、Google助攻明年出貨衝2540萬副- 產業",
-      "source": "工商時報",
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T06:22:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85NWlBalAySlVwQ1RmS1BjMDJnU01KbEFDOVE4V0l0QkRWQ2F4MGFNcXljZC0tU0F2RVVFV3V1amZLU24xV2h5RWtYQlRTOWNtamJ3Q1FmZ2hfQng4b2Zn?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "產業",
-        "google"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-48bac75c281360f62f9a",
-      "matchedRule": "industry-platform-business"
     },
     {
       "id": "softworld-api-rss-snapshot-eb1e65a2d85bd9bc76bd",
@@ -2586,6 +3305,29 @@
       "matchedRule": "industry-platform-business"
     },
     {
+      "id": "softworld-api-google-news-7705c2fa549b45a5f1b1",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "從 AI 試妝到社群回覆率翻倍，e.l.f. Beauty 如何拓展美妝品牌的顧客接觸管道？ | TechOrange 科技報橘",
+      "source": "LINE TODAY",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T03:32:41Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBab1NCZjZzMUY3WWszRm5vbFU3aGVweUw3aVgyb19IYzF5LUgtb0VaUUxNT21rdlNsUTRHYmdoRlM0dGlYTllkNFVGM0FuT2Y3bnM1TlN3?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "品牌",
+        "社群"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-7705c2fa549b45a5f1b1",
+      "matchedRule": "industry-martech"
+    },
+    {
       "id": "softworld-api-rss-snapshot-37a984fa98354f35f4ba",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -2717,6 +3459,63 @@
       "matchedRule": "competitor-global-game"
     },
     {
+      "id": "softworld-api-google-news-1edddfd2b66757ab381a",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "鈊象 - 分時圖",
+      "source": "MoneyDJ 理財網",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T02:07:56Z",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BSms5eS1PZGRuUDlMQkVwLWUwUkd3SkQ0eW9pa3JBcmF0b2J1TW5JbjBjTFVOT2lYdjdLRzJWRk42M1FObU1lOHJHUmNYRnFwMXJIOXdwMDZDOHZMdnc?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "鈊象"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-3e60e5df0d2073da706f",
+      "matchedRule": "competitor-brand",
+      "relatedSources": [
+        {
+          "title": "鈊象 - 分時圖",
+          "source": "MoneyDJ 理財網",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01WnNKVWwtZE9kZUhqcElreTQ2d0JyX012MjVRTjdva19haG55eElNTkdidlV5ZUhxeDBLVTcxazZqcmVzU2pYMjJUcWdUWHp3cXpMRnFYbUhQWXR1QXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "softworld-api-google-news-f0da6ac173c3fb3d6c2e",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Xbox大舉跨足好萊塢 鎖定Halo與Diablo等10大遊戲改編影視 | 商傳媒",
+      "source": "LINE TODAY",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T02:02:25Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTRLRFFkM1RldzZTV1FKVkRtTjVIZ2ZwUk05VDVQTWpvQktkUUVDUjZmdlZUanhJb2U1VzNIXzRDa3hYZkdmM0dpbFpJTmVjTDhqQnE4X1F0aHdMakNfZS1jUzVPU1V5aURKcUJteFNIZDRQalplWnkycHcwNk01c2E4bw?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "遊戲",
+        "XBOX"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-26cb51af98316fdf6b5d",
+      "matchedRule": "industry-game-platform",
+      "relatedSources": [
+        {
+          "title": "Xbox大舉跨足好萊塢 鎖定Halo與Diablo等10大遊戲改編影視",
+          "source": "PChome新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdm9JSzZhc29lUnZqdHYzbE50VFlDemNMcmZDcWxQcnE5TmFjMklqaVNmTi1XcWVnYkc0SERYYzZVNVp3RERXTXpjRGdVbVIxY1cxYnBMMmtoM2hlLUV2Z3NlSTRwV3JVQ1UyTXJxRjVDOFRWMWRabHplX3J3QjdRSTdXRVFzemtVSHFQZw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "softworld-api-google-news-f91a5842282b8e6de46d",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -2724,7 +3523,7 @@
       "source": "經濟日報 金融",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T02:02:01Z",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WeHFEMnVtMVptUDY3UGl3RW14eWVKV05tRmFyNXBSMFBLczdodzdzOWZvb2R0bUh6eXhqaDIwamU1NE9zV2dHbW5ib3BPSE9SMEt3Qi1IQ2d0VTA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlTlFfSGRTUDZ2MjhwbzBwcjVTUFNXX0NuSjVFVFV2SFNKaTR2eWRqUE93TWg2dTdTZEk4eThmbmtMNmI0U19VNFRrWk1Da2lTVEVjYjBwX1kzeURranNUenEta1NuT1lULWhBMDVOaV83dlI1Ynlleld2S0NIQQ?oc=5",
       "topic": "競品與產業",
       "reportGroup": "industry-other",
       "priority": "中",
@@ -2736,8 +3535,15 @@
         "AI Agent"
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-e27857f4a70d81bb4393",
-      "matchedRule": "industry-ai-commerce"
+      "sourceId": "google-news-f91a5842282b8e6de46d",
+      "matchedRule": "industry-ai-commerce",
+      "relatedSources": [
+        {
+          "title": "AI Agent掀起電商革命 AIFIAN「伴伴」打造全新消費模式 | 產業動態 | 商情",
+          "source": "經濟日報 金融",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WeHFEMnVtMVptUDY3UGl3RW14eWVKV05tRmFyNXBSMFBLczdodzdzOWZvb2R0bUh6eXhqaDIwamU1NE9zV2dHbW5ib3BPSE9SMEt3Qi1IQ2d0VTA?oc=5"
+        }
+      ]
     },
     {
       "id": "softworld-api-google-news-f55175f3293f5426e455",
@@ -2806,35 +3612,6 @@
       "excerpt": "歐洲央行監事會委員 Anneli Tuominen 在德國《Handelsblatt》專訪中指出，2026 年 […] 〈 銀行駭客案通報翻倍到 90 件！歐洲央行：AI 讓贓款更難追回 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 歐洲央行監事會委員 Anneli Tuominen 在德國《Handelsblatt》專訪中指出，2026 年銀行通報的網攻事件倍增至 90 件，約四成與第三方服務商有關；她點名 AI 讓攻擊更難防、加密貨幣讓贓款更難追，並呼籲設立專責的歐盟資安機構。法國 Crédit Mutuel Arkéa 案初步估計損失 2.2 億歐元，部分贓款已被換成以太幣與門羅幣。 （前情提要：CertiK：2026 加密失竊金額衝破 96 億美元年增 149%！幣安一案佔大半） （背景補充：幣安 63 億竊案破口曝光：北韓假新創雇真人獵頭釣魚） 歐洲央行（ECB）監事會委員 Anneli Tuominen 在德國商業報紙《Handelsblatt》12 月 21 日刊出的專訪中表示，2026 年銀行向歐洲央行通報的資安事件達 90 件，正好是前一年 45 件的兩倍，下半年還明顯升溫。她把增幅直接連結到 AI 技術的進展，並對近期出現的複合式攻擊表達憂慮：網攻技術、AI 與加密貨幣三件事一旦接在一起，贓款幾乎追不回來。 她在訪談",
       "sourceId": "rss-snapshot-5ca2a576ec9d1c580de7",
       "matchedRule": "taiwan-payment-core,taiwan-payment-authority"
-    },
-    {
-      "id": "softworld-api-google-news-f0da6ac173c3fb3d6c2e",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Xbox大舉跨足好萊塢 鎖定Halo與Diablo等10大遊戲改編影視 | 商傳媒",
-      "source": "LINE TODAY",
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T01:32:29Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMTFFlNEktcnB0UW42NFBiRFdKVGdIVVJScDZCUXRUdU9rMTlYYTZXbk1id002MWgyV1JZQzdsXzJWQ3JSeUlFOXN6MVB4eFR6cTVlcE9B?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "XBOX"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-f0da6ac173c3fb3d6c2e",
-      "matchedRule": "industry-game-platform",
-      "relatedSources": [
-        {
-          "title": "Xbox大舉跨足好萊塢 鎖定Halo與Diablo等10大遊戲改編影視",
-          "source": "PChome新聞",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdm9JSzZhc29lUnZqdHYzbE50VFlDemNMcmZDcWxQcnE5TmFjMklqaVNmTi1XcWVnYkc0SERYYzZVNVp3RERXTXpjRGdVbVIxY1cxYnBMMmtoM2hlLUV2Z3NlSTRwV3JVQ1UyTXJxRjVDOFRWMWRabHplX3J3QjdRSTdXRVFzemtVSHFQZw?oc=5"
-        }
-      ]
     },
     {
       "id": "softworld-api-rss-snapshot-5c754d6253ac06209b09",
@@ -3193,6 +3970,46 @@
       "matchedRule": "industry-ai-commerce,industry-martech"
     },
     {
+      "id": "softworld-api-google-news-ba6f67846fbc6684c314",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "遊韓國LINE Pay走透透 綁定3大信用卡送26.5% | 卡優新聞網",
+      "source": "LINE TODAY",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-21T21:56:24Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aRms5cW9PNlV2NlRSekU0b3Y3M3Fra0JiUTc1WGRySzVnM01ydFgtajEzTXpTLWVxN0RzLUUzZ1FiTG1mbU5HRkZyWF9sSEdtZ055SV93?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "高",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "line pay",
+        "信用卡"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-ba6f67846fbc6684c314",
+      "matchedRule": "taiwan-payment-google-news",
+      "relatedSources": [
+        {
+          "title": "遊韓國LINE Pay走透透 綁定3大信用卡送26.5%",
+          "source": "Yahoo台灣新聞",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdTE4d3gycl9uSGs5ZDJtUGc0eG5fNi1sVm93dVNzZTBoMW1TaDZGZ3ZCMTR2SHJGb1pPbG1ZaVJsNk5ibGtnXzd3enZxSUtoZ1gwblltdUpkYmRFNm52RVdGdWpvTFZETFlWMHNKaDZrSlhvYW1fRkhPRHhWMTNKMDdfaURKVDIza1VtX3lkdTB6R0t5d2Z0YUEyejBaalVSOVVOTFdTS2xiZnlDYmdDRUd4VWt1c3E3TW41M21TSzRsSktVb0YwMVJXbUFxV0ZPUFJGU1F4b3BpSXdUOWU5TXZhUmVhU1E2RWpGTlFETGE2V3JIc3pjWC1sS0JPaWJVclE?oc=5"
+        },
+        {
+          "title": "遊韓國LINE Pay走透透 綁定3大信用卡送26.5%",
+          "source": "PChome新聞",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRU1fa2pOUldycjlzd0FEZ2xNcVBxb2thUzYzUTJ3QUFBbzhsRDZzYTdnY2RSNkNObmQyc0kxVktMSHZIakVRa2o0QlllX0dZZGJ4aWhtWmtXX2hpN3VkcVVTU3RIektKeVk3Y0VHdVNLYmJaUVF5cktYV25uN3RBdEM0c2ROQUVB?oc=5"
+        },
+        {
+          "title": "遊韓國LINE Pay走透透 綁定3大信用卡送26.5%",
+          "source": "卡優新聞網熱門新聞",
+          "url": "https://www.cardu.com.tw/news/detail.php?67376"
+        }
+      ],
+      "publisherUrl": "https://today.line.me/tw/v3/article/oqGnOW5"
+    },
+    {
       "id": "softworld-api-google-news-6618fa376de42d021974",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -3261,46 +4078,6 @@
       "excerpt": "〔編譯盧永山／綜合報導〕英國《金融時報》發表評論指出，由於美國祭出最新限制措施，中國AI產業接連受挫，已越來越難趕上美國。有中國政策顧問私下認為，中國如今追趕美國的最大希望，就是美國AI泡沫破裂，迫使美國企業減少投資。這與二〇二五年一月中國AI新創企業DeepSeek推出震撼全球的AI模型後，席捲中…",
       "sourceId": "rss-snapshot-6615b9e10d7165d199a0",
       "matchedRule": "industry-new-business"
-    },
-    {
-      "id": "softworld-api-google-news-ba6f67846fbc6684c314",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "遊韓國LINE Pay走透透 綁定3大信用卡送26.5% | 卡優新聞網",
-      "source": "LINE TODAY",
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-21T21:17:18Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aRms5cW9PNlV2NlRSekU0b3Y3M3Fra0JiUTc1WGRySzVnM01ydFgtajEzTXpTLWVxN0RzLUUzZ1FiTG1mbU5HRkZyWF9sSEdtZ055SV93?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "line pay",
-        "信用卡"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-ba6f67846fbc6684c314",
-      "matchedRule": "taiwan-payment-google-news",
-      "relatedSources": [
-        {
-          "title": "遊韓國LINE Pay走透透 綁定3大信用卡送26.5%",
-          "source": "Yahoo台灣新聞",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdTE4d3gycl9uSGs5ZDJtUGc0eG5fNi1sVm93dVNzZTBoMW1TaDZGZ3ZCMTR2SHJGb1pPbG1ZaVJsNk5ibGtnXzd3enZxSUtoZ1gwblltdUpkYmRFNm52RVdGdWpvTFZETFlWMHNKaDZrSlhvYW1fRkhPRHhWMTNKMDdfaURKVDIza1VtX3lkdTB6R0t5d2Z0YUEyejBaalVSOVVOTFdTS2xiZnlDYmdDRUd4VWt1c3E3TW41M21TSzRsSktVb0YwMVJXbUFxV0ZPUFJGU1F4b3BpSXdUOWU5TXZhUmVhU1E2RWpGTlFETGE2V3JIc3pjWC1sS0JPaWJVclE?oc=5"
-        },
-        {
-          "title": "遊韓國LINE Pay走透透 綁定3大信用卡送26.5%",
-          "source": "PChome新聞",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRU1fa2pOUldycjlzd0FEZ2xNcVBxb2thUzYzUTJ3QUFBbzhsRDZzYTdnY2RSNkNObmQyc0kxVktMSHZIakVRa2o0QlllX0dZZGJ4aWhtWmtXX2hpN3VkcVVTU3RIektKeVk3Y0VHdVNLYmJaUVF5cktYV25uN3RBdEM0c2ROQUVB?oc=5"
-        },
-        {
-          "title": "遊韓國LINE Pay走透透 綁定3大信用卡送26.5%",
-          "source": "卡優新聞網熱門新聞",
-          "url": "https://www.cardu.com.tw/news/detail.php?67376"
-        }
-      ],
-      "publisherUrl": "https://today.line.me/tw/v3/article/oqGnOW5"
     },
     {
       "id": "softworld-api-rss-snapshot-45433cbc9c9a1760e28a",
@@ -4179,6 +4956,41 @@
       "matchedRule": "industry-game-platform"
     },
     {
+      "id": "softworld-api-google-news-4afa2cc7a28ee96d56f3",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "Meta 封鎖第三方 AI 代理遭多國反彈 引爆千億美元電商新戰局 | 商傳媒",
+      "source": "LINE TODAY",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T10:34:55Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXlqU2hFYWxxMEYzdWVMYlJ4a2FtMVV0NUxkbS0yUGwyd2FLUXRKMDZYVUt2NWh4amxncmVWc2xIZmZWMFZwS3B2QVRUZFVZYTJSdDdIQ21OUWtNQzVkSDVkVmlUWE83V1FsZ1dDTTBWU1RuS1VXTlpyRzdYVXVDUWxrWQ?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "AI 代理"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-08bcdf708a10ce09171e",
+      "matchedRule": "industry-ai-commerce",
+      "relatedSources": [
+        {
+          "title": "Meta 封鎖第三方 AI 代理遭多國反彈 引爆千億美元電商新戰局",
+          "source": "理財周刊",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aX2RWLTl1Tk1NNjFhMW5ENXdOaXpaVDRiUWlERHlnSW1FaXJnM2prQm1Qd3hacHpmbHJOT09TVHd3RGVxOVNFZnhxYnh4b2pwNWRBS0xtX1BteGFQVGZ5Rm9vWUxNQ255SWdudFdxQQ?oc=5"
+        },
+        {
+          "title": "Meta 封鎖第三方 AI 代理遭多國反彈 引爆千億美元電商新戰局",
+          "source": "PChome新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUR2VktlVGppNHlXSkNBZ1N6dG5ocDNIUXAzRFVEOTk2Q2F1MWI1cDZfVmQtZUVjME1fOTJybUk5dzlQVllNemw4OWhMcy1JUTNwVDZNUGpMU2Q0T3JidDlSRW9IQ1FxR0xSMEstVm83Rmd3bXRldVh1ejEzUGRkMjBPSFpqZE50X1pPSw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "softworld-api-rss-snapshot-97e123d7db31ae1ca8fd",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -4318,27 +5130,6 @@
           "url": "https://www.ithome.com/1/045/235.htm"
         }
       ]
-    },
-    {
-      "id": "softworld-api-google-news-9a96135a415fb14d0b39",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "2891 中信金- 獨/發卡王中信銀打頭陣網路購物刷卡生物辨識上路- 股市爆料同學會",
-      "source": "CMoney／信傳媒",
-      "date": "2026-12-21",
-      "publishedAt": "2026-12-21T09:48:50Z",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEeEpFWExtWGQxa1FqU1EwczJHaWJ2dDB2SWZMV2NRb2ttd25LUVBMVjNmTUxFU2VRbkxVQ1Z6R1BJQ25oYS1VbDFHMnMxV1RodV9GVUhCQkQ?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "刷卡"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-9a96135a415fb14d0b39",
-      "matchedRule": "taiwan-payment-google-news"
     },
     {
       "id": "softworld-api-rss-snapshot-156816bc484408ae024e",
@@ -4693,27 +5484,6 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-239de45cbf7d3900b9c5",
       "matchedRule": "mobile-top-grossing-games"
-    },
-    {
-      "id": "softworld-api-google-news-1edddfd2b66757ab381a",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "鈊象 - 分時圖",
-      "source": "MoneyDJ 理財網",
-      "date": "2026-12-21",
-      "publishedAt": "2026-12-21T08:28:35Z",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01WnNKVWwtZE9kZUhqcElreTQ2d0JyX012MjVRTjdva19haG55eElNTkdidlV5ZUhxeDBLVTcxazZqcmVzU2pYMjJUcWdUWHp3cXpMRnFYbUhQWXR1QXc?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "鈊象"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-1edddfd2b66757ab381a",
-      "matchedRule": "competitor-brand"
     },
     {
       "id": "softworld-api-rss-snapshot-bc1c9d27bdb4694a9db3",
@@ -5105,41 +5875,6 @@
       "matchedRule": "industry-game-cloud"
     },
     {
-      "id": "softworld-api-google-news-4afa2cc7a28ee96d56f3",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Meta 封鎖第三方 AI 代理遭多國反彈 引爆千億美元電商新戰局 | 商傳媒",
-      "source": "LINE TODAY",
-      "date": "2026-12-21",
-      "publishedAt": "2026-12-21T06:56:11Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1BIdURrbFdjbk01b0gxWVR4V0RhV1BmYmZjRko4TFBQZ1diY2pTVHBjcGZtWUNmVFhQSXRmY0RfWFNtaDhfQWw3TEFKdktiQ25ucHFn?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "AI 代理"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-4afa2cc7a28ee96d56f3",
-      "matchedRule": "industry-ai-commerce",
-      "relatedSources": [
-        {
-          "title": "Meta 封鎖第三方 AI 代理遭多國反彈 引爆千億美元電商新戰局",
-          "source": "理財周刊",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aX2RWLTl1Tk1NNjFhMW5ENXdOaXpaVDRiUWlERHlnSW1FaXJnM2prQm1Qd3hacHpmbHJOT09TVHd3RGVxOVNFZnhxYnh4b2pwNWRBS0xtX1BteGFQVGZ5Rm9vWUxNQ255SWdudFdxQQ?oc=5"
-        },
-        {
-          "title": "Meta 封鎖第三方 AI 代理遭多國反彈 引爆千億美元電商新戰局",
-          "source": "PChome新聞",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUR2VktlVGppNHlXSkNBZ1N6dG5ocDNIUXAzRFVEOTk2Q2F1MWI1cDZfVmQtZUVjME1fOTJybUk5dzlQVllNemw4OWhMcy1JUTNwVDZNUGpMU2Q0T3JidDlSRW9IQ1FxR0xSMEstVm83Rmd3bXRldVh1ejEzUGRkMjBPSFpqZE50X1pPSw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "softworld-api-rss-snapshot-d5cee75e93aacfd35e23",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -5370,6 +6105,26 @@
       "excerpt": "傳 LG 電子與 Meta 合作開發 Instagram 影片轉碼 ASIC，最快 2027 下半年完成，被指從博通手中搶單；三星也加碼客製化 SoC，ASIC 競爭加劇。 這篇文章 LG 擠下博通拿下 Meta 客製化晶片訂單！ASIC 戰場殺出韓國黑馬 最早出現於 鏈新聞 ABMedia 。 南韓家電巨頭 LG 電子前進 ASIC（客製化晶片）市場。根據 韓國經濟新聞 報導，LG 電子正透過旗下系統單晶片（SoC）中心與 Meta 合作，為 Instagram 開發專用的影片轉碼晶片，最快 2027 年下半年問世。報導並指出，LG 此舉是以 ASIC 龍頭博通（Broadcom）的損失為代價，讓原本由傳統設計大廠主導的客製化晶片戰場，提前出現新變數。 韓媒爆料：LG 攜手 Meta，打造 Instagram 專用轉碼晶片 報導指出，LG 電子與 Meta 合作的專案，是專為 Instagram 設計的「影片轉碼（transcoding）」ASIC，由 LG 的 SoC 中心負責開發，最快 2027 年下半年完成。報導認為，LG 把晶片設計業務從家電、電視延伸到大型科技平台的資料中心需求，全方位能力使其得以從博通手中搶下這筆訂單。 LG 的 ASIC 佈局也並非現在才開始。 ZDNet 先前報導，LG 的第一個里程碑，是正在南韓政府支持的「K-On-Device AI 半導體」計",
       "sourceId": "rss-snapshot-8a6de7490465378c66df",
       "matchedRule": "industry-platform-business"
+    },
+    {
+      "id": "softworld-api-google-news-59c15544d07c5ee0e2c7",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "韓國Kakao Pay與Coinbase探索韓元穩定幣- 股市爆料同學會",
+      "source": "CMoney／信傳媒",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T05:29:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JbXBnQ0tiNXVfY2ZyWnZsLWdvektYdWtHUG1BMVNpNm1keVdoSkxaNS12THZ0U1ZiMklmV2gxQnFCcERGUl9KNFQtQU1SSkhYX1U1U2tDOGU?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-59c15544d07c5ee0e2c7",
+      "matchedRule": "stablecoin-core"
     },
     {
       "id": "softworld-api-google-news-30bbfd19ac21a1768d9d",
@@ -5707,7 +6462,7 @@
       "source": "經濟日報 金融",
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T03:45:59Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkUUQteUpwLUs1b3BheGV0M2ZlMjhLdzhqbi1qMkZwRzMxUEpSbGliMDBqWUM0VGpkQ2FtNWItNUc4QVJGLWZqY0ktY3dDZ3RHMEVtbG5iNlVlQXlnLVlXOFF2TFJscWxUSTdLdTMwZDNCUzQyVE41QXloVnlXc0k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ib3k3TC1Na3JiclpabjdwM3VId25scXFtTEp5TnRuX2FVamg2aHRmaGJiV1ZNek1RSjlGWDN3eDVJX0c1dUg5d3JUMXAtUXkxb09LMkFiZmtsSGE3?oc=5",
       "topic": "金融支付",
       "reportGroup": "industry-fintech",
       "priority": "高",
@@ -5719,7 +6474,7 @@
         "LINE"
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-c7ee29a35c28bd0683af",
+      "sourceId": "google-news-757dfb304a99cdddc2d2",
       "matchedRule": "taiwan-payment-google-news,industry-platform-business"
     },
     {
@@ -5948,29 +6703,6 @@
       "sourceId": "google-news-47413e8679f4856c3924",
       "matchedRule": "industry-martech",
       "publisherUrl": "https://www.nownews.com/news/6902472"
-    },
-    {
-      "id": "softworld-api-google-news-22f869d23bc1ce7cc73d",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "北科大國際生跨文化設計獲獎 從AI傳承蒙古工藝到語言學習遊戲 | 大媒體",
-      "source": "LINE TODAY",
-      "date": "2026-12-21",
-      "publishedAt": "2026-12-21T02:37:10Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44WjJxUGN5M1BLQnFEYllhNXAtczlidkJ2V3lVclZodE10MzZfUEc3MWhuMG80b2txVE9TejMzb0tPLUZVMkpWdVpadV9fUEhudFNyODVn?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "媒體",
-        "AI"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-22f869d23bc1ce7cc73d",
-      "matchedRule": "industry-martech"
     },
     {
       "id": "softworld-api-google-news-541554b567af27608dcc",
@@ -7218,6 +7950,30 @@
       "matchedRule": "competitor-global-game,industry-game-platform"
     },
     {
+      "id": "softworld-api-google-news-5de57494ebeadfa18519",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "2026台北金融科技展亮點直擊！富邦金控從投保、理賠到客服 AI「邦」你更安心",
+      "source": "Yahoo台灣新聞",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T06:49:16Z",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPRWJrbkUwdHdpT2pfanNLbkVxSC1PZzZWTW14UU9JU1ktdE55OW9JcW4tMmlZZTdWbGNVSTJ1cEZCOGFoMXRKMk1Qb2FIclVhRHdCTnNiczFNV1poX05IQ0EyS2lEVHhsOE5CRUNVd3UyUWxEZGYzYlk5c3dYdW9HNEVvZ1R4aTg3M0k5NGlVWVZLay15ODc5SXNFbl9sYl91bVFZTEFaRVNvQ1JGMV9paUlVNnZ1clpQaVRwQVl0UFVyX3Y1VjZ4cG5oTFFWMmkwclpvUmJ0bHQxTkE2ZXJYa256LVpHeS1yUERfb0pEUUJyNTRpYXZHZjB1SEdvdThFTWpGSVJoR2ZVQVY0SkNSOWN1WnpwV0xwVHktR2FIT1RGbWhNNm9aczFjcFNxYVpZazJvMjdrenZFdmtPVHRTOTh2U1JzLVFCQ28yVzd5eWh4WnpPZlMtb3RmZUw1YVctMFlJWFVxcUJJd1VaU1JtS1NDMlhQbE54UkJiOXdnQ3RIYlJ5cGlDNFAybTkwemNoV2lpcm02dnVaVlhUOHRBLWxzRS1jajZBbGdaZHZxbWczeHF6WWpYZllyVGdNZ2EtN2I1LWh2d1gySzZnd1kwckNkc3JTUDdxa2NaZg?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "客服"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-5de57494ebeadfa18519",
+      "matchedRule": "industry-ai-commerce",
+      "publisherUrl": "https://tw.news.yahoo.com/2026%E5%8F%B0%E5%8C%97%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E5%B1%95%E4%BA%AE%E9%BB%9E%E7%9B%B4%E6%93%8A%EF%BC%81%E5%AF%8C%E9%82%A6%E9%87%91%E6%8E%A7%E5%BE%9E%E6%8A%95%E4%BF%9D%E3%80%81%E7%90%86%E8%B3%A0%E5%88%B0%E5%AE%A2%E6%9C%8D-ai%E3%80%8C%E9%82%A6%E3%80%8D%E4%BD%A0%E6%9B%B4%E5%AE%89%E5%BF%83-064355491.html"
+    },
+    {
       "id": "softworld-api-google-news-f741b67611cc73bebd5b",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -7260,30 +8016,6 @@
       "sourceId": "google-news-c68ed67a1444d5c256b1",
       "matchedRule": "taiwan-payment-google-news",
       "publisherUrl": "https://smart.businessweekly.com.tw/Channel/IndepArticle.aspx?id=14250"
-    },
-    {
-      "id": "softworld-api-google-news-5de57494ebeadfa18519",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "2026台北金融科技展亮點直擊！富邦金控從投保、理賠到客服 AI「邦」你更安心",
-      "source": "Yahoo台灣新聞",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T06:43:55Z",
-      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPRWJrbkUwdHdpT2pfanNLbkVxSC1PZzZWTW14UU9JU1ktdE55OW9JcW4tMmlZZTdWbGNVSTJ1cEZCOGFoMXRKMk1Qb2FIclVhRHdCTnNiczFNV1poX05IQ0EyS2lEVHhsOE5CRUNVd3UyUWxEZGYzYlk5c3dYdW9HNEVvZ1R4aTg3M0k5NGlVWVZLay15ODc5SXNFbl9sYl91bVFZTEFaRVNvQ1JGMV9paUlVNnZ1clpQaVRwQVl0UFVyX3Y1VjZ4cG5oTFFWMmkwclpvUmJ0bHQxTkE2ZXJYa256LVpHeS1yUERfb0pEUUJyNTRpYXZHZjB1SEdvdThFTWpGSVJoR2ZVQVY0SkNSOWN1WnpwV0xwVHktR2FIT1RGbWhNNm9aczFjcFNxYVpZazJvMjdrenZFdmtPVHRTOTh2U1JzLVFCQ28yVzd5eWh4WnpPZlMtb3RmZUw1YVctMFlJWFVxcUJJd1VaU1JtS1NDMlhQbE54UkJiOXdnQ3RIYlJ5cGlDNFAybTkwemNoV2lpcm02dnVaVlhUOHRBLWxzRS1jajZBbGdaZHZxbWczeHF6WWpYZllyVGdNZ2EtN2I1LWh2d1gySzZnd1kwckNkc3JTUDdxa2NaZg?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "客服"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-5de57494ebeadfa18519",
-      "matchedRule": "industry-ai-commerce",
-      "publisherUrl": "https://tw.news.yahoo.com/2026%E5%8F%B0%E5%8C%97%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E5%B1%95%E4%BA%AE%E9%BB%9E%E7%9B%B4%E6%93%8A%EF%BC%81%E5%AF%8C%E9%82%A6%E9%87%91%E6%8E%A7%E5%BE%9E%E6%8A%95%E4%BF%9D%E3%80%81%E7%90%86%E8%B3%A0%E5%88%B0%E5%AE%A2%E6%9C%8D-ai%E3%80%8C%E9%82%A6%E3%80%8D%E4%BD%A0%E6%9B%B4%E5%AE%89%E5%BF%83-064355491.html"
     },
     {
       "id": "softworld-api-rss-snapshot-456fe8065a6e99466ab4",
@@ -7329,26 +8061,6 @@
       "sourceId": "google-news-81a8ca8353d4c17d90d5",
       "matchedRule": "industry-game-cloud",
       "publisherUrl": "https://www.nownews.com/news/6902323"
-    },
-    {
-      "id": "softworld-api-google-news-59c15544d07c5ee0e2c7",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "韓國Kakao Pay與Coinbase探索韓元穩定幣- 股市爆料同學會",
-      "source": "CMoney／信傳媒",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T06:17:37Z",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JbXBnQ0tiNXVfY2ZyWnZsLWdvektYdWtHUG1BMVNpNm1keVdoSkxaNS12THZ0U1ZiMklmV2gxQnFCcERGUl9KNFQtQU1SSkhYX1U1U2tDOGU?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-59c15544d07c5ee0e2c7",
-      "matchedRule": "stablecoin-core"
     },
     {
       "id": "softworld-api-rss-snapshot-94eb300630fa3e20df6e",
@@ -7666,27 +8378,6 @@
       "matchedRule": "taiwan-payment-authority"
     },
     {
-      "id": "softworld-api-google-news-39f9004f0eb71473c4da",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "赴日購物小心了！日唐吉訶德電子支付驚傳遭駭 75萬筆個資外洩",
-      "source": "Yahoo台灣新聞",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T02:47:54Z",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPOXlWSVZqcmxlYnRxNGRqWE5YaF9uYl9MRzQ3SXhiVFNkOTkwU2xEeWp2RXBXM3duVU91SmRDZV9rcjBXNXB2U1A4Y29tY2dGc3hnTHBhNmlheGNyYkg0dldBQV9xQ2d4Tl84Zl9NUjZJUzJPTzROb19LSVJsdFZBTmdqa05EdnhYLXY5WExicnVYRkJPcGxkd3JGRmxTZUJGZ3pfcWwyZXlGbjcxWThoZGxRZmhNZWFCdzI3bzhheTJOYVZYVm1rTWItWXNudXM0NWx4dGFOX25NMWFKZ0VNZUZVZE5kQzY5a1lpUjhQQ0RIV25wSUhLRlBlaV9yYmtnN3RoMnFlbUlkWGF5UmhhNklOUDVBZ1pzQjhxakFqaEJ2WWhfeExxQTZydkpqcE5kYnhLWkRobE1nZk5sRHdhY2hUZnNIMjZUbndYUDZlY3V4RzNqb0FvX1lEcUVyRDhDN0t0bG1lZDJjOWhkczV2M1lLTXVMbWY1aFVMcTJfOHpWaC1SMmFTN2dIU3psM2VT?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "電子支付"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-39f9004f0eb71473c4da",
-      "matchedRule": "taiwan-payment-google-news"
-    },
-    {
       "id": "softworld-api-rss-snapshot-d91f641f7aff6eda9c73",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -7797,6 +8488,29 @@
       "excerpt": "社群龍頭 Meta 的 AI 代理服務 Muse 10 日登陸台灣，一上線就獲得多個重要合作夥伴支持。從服務上 […]",
       "sourceId": "rss-snapshot-c6f8c20abb35a2e74045",
       "matchedRule": "industry-platform-business,industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-2a4787bdae97fd24269e",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI發展失控！ Google又1核心工程師請辭：越來越會騙人類",
+      "source": "ETtoday新聞雲",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T01:43:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15Ujd3bUNEb1hGMFRadEM1V2c1TUFPZ1RPekRiZXhXMndPaTl5MGNWdFNrUUp6eVMzMWFvOXlqRjJDSG1oY09rV3pTX3VfWXpMRFJrQ0RpRHJiUUg2UnfSAUtBVV95cUxOZ3hDbnE3cmplSFlNNGE5VjZiTWlOMm04R2ItSXFqbmtveDYwdjl5VUlCNGVud19UZ3ViR2xyZVN6TXdhUmdFeXhhWjA?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "發展",
+        "google"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-2a4787bdae97fd24269e",
+      "matchedRule": "industry-platform-business"
     },
     {
       "id": "softworld-api-google-news-1999f7d57022f221e069",
@@ -8266,30 +8980,6 @@
       "publisherUrl": "https://today.line.me/tw/v3/article/rmYzvBn"
     },
     {
-      "id": "softworld-api-google-news-5a260fbbd70b4b37498c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "開無痕也沒用！Google搜尋功能大調整",
-      "source": "東森財經／東森新聞",
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-19T14:28:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sX2RrQ1BhQkJxTFdfNVhtR0xqTFRFOElNVEZWVzd4T241M0lOeW5yWHIxd0wwQlVkaWQ4OHZFTVVoU1poZXNRY2gyNnhoTUJ4TlBmMA?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "功能",
-        "google"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-5a260fbbd70b4b37498c",
-      "matchedRule": "industry-platform-business",
-      "publisherUrl": "https://news.ebc.net.tw/news/living/586536"
-    },
-    {
       "id": "softworld-api-google-news-b2011b146f840b8298b2",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -8623,29 +9313,6 @@
       "excerpt": "在現代隨著遊戲畫面越來越好，遊戲容量也逐漸膨脹，部分 3A 大作甚至都是上百 GB 起跳，任天堂近日公開一項 AI 技術專利（專利代號US20260406103A1），嘗試利用人工智慧壓縮遊戲資料，在不犧牲原始內容的前提下盡可能減少檔案大小，同時希望降低讀取時間。 在現代隨著遊戲畫面越來越好，遊戲容量也逐漸膨脹，部分 3A 大作甚至都是上百 GB 起跳，任天堂近日公開一項 AI 技術專利（專利代號US20260406103A1），嘗試利用人工智慧壓縮遊戲資料，在不犧牲原始內容的前提下盡可能減少檔案大小，同時希望降低讀取時間。 雖然壓縮技術早就不是新聞，但任天堂的這項技術可以針對每個檔案，或大型檔案中的每個資料段，創建一個專用的 AI 模型。此 AI 模型能夠根據已讀取的資料，預測後續可能出現的內容，再透過編碼保存預測結果與實際資料之間的差異，並將 AI 模型本身一併儲存，以減少整體資料量。 任天堂這項專利的另一個特色，是它並不只針對遊戲圖片或材質，而是希望能處理各種不同類型的資料。包括遊戲中的 3D 模型、動畫、圖片、音訊，甚至是遊戲執行時所需的程式碼，都可能成為壓縮對象。 該技術採用名為「GSTT」的神經網路架構，並將模型參數量化為 2 的整數次方，使部分乘法運算能以位移取代，降低運算成本。專利也提出可不使用乘法、僅以整數運算完成處理的模型設計。 而這個 AI 其實相當小，專利提",
       "sourceId": "rss-snapshot-c5127da7fe7d2d5e41bd",
       "matchedRule": "industry-platform-business,industry-martech"
-    },
-    {
-      "id": "softworld-api-google-news-9c2d9768b6920e74918c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Google搜尋功能大改版！無痕模式也沒用 官方曝原因",
-      "source": "ETtoday新聞雲",
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-19T10:10:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lNzRNdWpldzhkN3lCWm54SnAzUjh4U3VlLXJYck0wUURua1FIUXpaQUpRenRYNHNwWDRZTnZHMlNHZk9XWktRRlcyY9IBSkFVX3lxTFA5cGtReUZVc1FJN2lyTGNkMnNkWE5FTmYwMXpUaTV6M1JpYnpWeTBFWkZmVmFqajdZTlhRUEZraW91MnREeFRXOUln?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "功能",
-        "google"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-9c2d9768b6920e74918c",
-      "matchedRule": "industry-platform-business"
     },
     {
       "id": "softworld-api-rss-snapshot-1c4fc11a00e40fe88331",
@@ -9244,6 +9911,27 @@
       "matchedRule": "industry-game-platform"
     },
     {
+      "id": "softworld-api-google-news-852960683441e03837e4",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制",
+      "source": "IT之家",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:28:56Z",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NYlQ1ZFdGT0tycWZscExRNHk1OWJYWm9XRFc1eWZQaEVSV0VwdDdaRzhqZUJ6N2NGdkxLcldWTUR2bTUteGNXMEl2RlQ?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "刷卡"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-852960683441e03837e4",
+      "matchedRule": "taiwan-payment-google-news"
+    },
+    {
       "id": "softworld-api-google-news-185c5ab42bc14bace7f2",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -9310,29 +9998,6 @@
       "matchedRule": "stablecoin-core"
     },
     {
-      "id": "softworld-api-google-news-e091ddcea62b772806dc",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "免安裝隨點隨玩 HTML5如何靠瀏覽器核心技術打破跨裝置遊戲門檻 | 商傳媒",
-      "source": "LINE TODAY",
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T23:58:46Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMDJkM3BJNWZTU2c2b3AzT3JIT3lMbGNRN2ZHRzVjTzEyVEVwSEM0MWRvVlQ4NldaVjhEZkw1SGFKSW1tdHNaRXk5SGpHNktFYVphc29R?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "HTML5",
-        "免安裝"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-e091ddcea62b772806dc",
-      "matchedRule": "industry-game-platform,industry-game-cloud"
-    },
-    {
       "id": "softworld-api-google-news-6f1777703e73bbdade94",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -9352,28 +10017,6 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-6f1777703e73bbdade94",
       "matchedRule": "taiwan-payment-google-news"
-    },
-    {
-      "id": "softworld-api-google-news-a1420f765b51301bd2c9",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "台灣「網頁遊戲」強到驚呆全球 佔領北歐1國留言很伍佰",
-      "source": "ETtoday新聞雲",
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T23:14:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVjFsd2lrT0w4MzB5N3ZucFpLZE8xTlU2YmVVTmc4S2dHcE9EM1pZQTdySHV3LTdkNFgtRjQ4cTR0bkhkOGdDUF80bHNlemFhd1ZLekwzSG5aQkJ6LWc?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "網頁遊戲"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-69c4bbddd81fa15b57f0",
-      "matchedRule": "industry-game-cloud"
     },
     {
       "id": "softworld-api-rss-snapshot-9caba42b67c1e8ca746d",
@@ -9439,29 +10082,6 @@
       "excerpt": "電子支付服務不斷進化，使用場域更加多元豐富。一卡通公司iPASS MONEY APP今(18)天起改版，將「商家地圖」強化為「生活...",
       "sourceId": "rss-snapshot-fd8a054fe23da5079226",
       "matchedRule": "newebpay-brand,taiwan-payment-core"
-    },
-    {
-      "id": "softworld-api-google-news-b90ab7a63a36f2afa1ec",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "PUBG絕地求生進不去遊戲，幾個方法輕松搞定！",
-      "source": "網易",
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T19:48:32Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DSzVEOWhSXzRxalRNSzdmTk9SenFGaDUtQm84dDlocDJWV0RITlA3SjJNaGRzaUprZTFHUGFOTUJ6Mkt4YU42VXJkR3U4UGZGc0RVa1hCSDRmdFlabVY3dGlnc1pwajN3Q194Q0MwdldQOHhN?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "絕地求生",
-        "PUBG"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-b90ab7a63a36f2afa1ec",
-      "matchedRule": "industry-game-platform"
     },
     {
       "id": "softworld-api-google-news-bbd057204f63f68aba59",
@@ -10501,13 +11121,6 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-b3ef7b77c36532900664",
       "matchedRule": "industry-platform-business",
-      "relatedSources": [
-        {
-          "title": "LINE聊天室冒出5顆愛心！全新功能登場 多款貼圖免費傳",
-          "source": "鏡傳媒／鏡週刊",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwQjZ1RTdtZnRYQ0FLYjJvaE53UmVUeGFQdHB4NDY1MXZFR0lMYXZLV0RkUnJPOENEUXd5M2hqYzAtNG9yMEpFS2dyVGR3bnhiTnN4VV9FaUJ3dFktYVV1em1WMGhHUQ?oc=5"
-        }
-      ],
       "publisherUrl": "https://tw.news.yahoo.com/line%E8%81%8A%E5%A4%A9%E5%AE%A4%E5%86%92%E5%87%BA5%E9%A1%86%E6%84%9B%E5%BF%83-%E5%85%A8%E6%96%B0%E5%8A%9F%E8%83%BD%E7%99%BB%E5%A0%B4-%E5%A4%9A%E6%AC%BE%E8%B2%BC%E5%9C%96%E5%85%8D%E8%B2%BB%E5%82%B3-103600881.html"
     },
     {
@@ -10756,30 +11369,6 @@
       "publisherUrl": "https://www.ettoday.net/news/20261218/3291245.htm"
     },
     {
-      "id": "softworld-api-google-news-ff2bcd8ae6f0a981ea21",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "蘋果iOS 27.3導入AI健康新功能「健康年齡」精準算出身體狀態",
-      "source": "中國時報／中時新聞網",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T09:45:24Z",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtdUlUYS11emozMEYwS2FHVHVXYURvb2c5OTFEMGJhRVBsT2RMRDlnMTl0UjdRWFpZUTV6R215MUZzcmVRTDdpZGc2ZFZrVkNJbG5IWkRISjRDYVFadFl2Nk55NVVGRkljSVBmbmpn?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "功能",
-        "蘋果"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-ff2bcd8ae6f0a981ea21",
-      "matchedRule": "industry-platform-business",
-      "publisherUrl": "https://www.chinatimes.com/realtimenews/20261218003849-260412"
-    },
-    {
       "id": "softworld-api-google-news-56e7238b4777be1095e8",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -10915,6 +11504,36 @@
       "matchedRule": "international-fintech"
     },
     {
+      "id": "softworld-api-google-news-a2a9d14fe5a95028c350",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "知名品牌AI客服全淪陷 資安團隊7天攻破20款對話防護機制 | 商傳媒",
+      "source": "LINE TODAY",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:59:40Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2SnVHNU1HbDJhdHFsM2RnN0FOVUZSN0hCZkdveHJENjdpR3VIYTZPRHNlOUZtcFd3aHBSVEMwQTNzYWZTTDItLTlqQzIxTUxxOVliaE5n?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "客服"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-8af9849c99ddc1fd6ca7",
+      "matchedRule": "industry-ai-commerce,industry-martech",
+      "relatedSources": [
+        {
+          "title": "知名品牌AI客服全淪陷 資安團隊7天攻破20款對話防護機制",
+          "source": "PChome新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWkdLdGFhWE0yNFVnaEdYTDVhT3BwWUZETUJPYXFhM09xZFNqTmwwenVoa2tFREs0VTRVOU43QmpQSmh1d3FoU2lkOVFhcFFwUjJsRGNkbXE0QjRoWkdiV3dfX3BacWtacVRybVNFUUFwbENCWlRjaERSNlNrTXAzYW1OanBvc21SeUxTRQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "softworld-api-google-news-80354f6f76364280e214",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -10937,30 +11556,6 @@
       "sourceId": "google-news-80354f6f76364280e214",
       "matchedRule": "industry-new-business",
       "publisherUrl": "https://www.businesstoday.com.tw/article/category/183017/post/202612180034/"
-    },
-    {
-      "id": "softworld-api-google-news-a2a9d14fe5a95028c350",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "知名品牌AI客服全淪陷 資安團隊7天攻破20款對話防護機制",
-      "source": "PChome新聞",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T08:48:41Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWkdLdGFhWE0yNFVnaEdYTDVhT3BwWUZETUJPYXFhM09xZFNqTmwwenVoa2tFREs0VTRVOU43QmpQSmh1d3FoU2lkOVFhcFFwUjJsRGNkbXE0QjRoWkdiV3dfX3BacWtacVRybVNFUUFwbENCWlRjaERSNlNrTXAzYW1OanBvc21SeUxTRQ?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "客服"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-a2a9d14fe5a95028c350",
-      "matchedRule": "industry-ai-commerce,industry-martech",
-      "publisherUrl": "https://news.pchome.com.tw/science/sunmedia/20261218/index-79758372182910329005.html"
     },
     {
       "id": "softworld-api-google-news-14c1730ce33fb1dea697",
@@ -11020,6 +11615,27 @@
       "sourceId": "google-news-eb3b50f723b3235fd14a",
       "matchedRule": "industry-platform-business",
       "publisherUrl": "https://www.techbang.com/posts/135942-line-sticker-trial-feature-free-usage"
+    },
+    {
+      "id": "softworld-api-google-news-e80b9202d8500907e018",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "【金融科技展】財金公司數位建設金流平台四大創新亮點解鎖| 財經焦點",
+      "source": "太報",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:40:04Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95dW1QYWVzdk4zOWJTYzZqem9XTTlRd1psTHM3RlZ1Wkd4UHdOTENWTUhPRVNOTURiTnhCR1FkVXJTSWU5eml0ZTU0QWpMbC1mQ01oODVXTWlIYXFt?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "金流"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-e80b9202d8500907e018",
+      "matchedRule": "taiwan-payment-google-news"
     },
     {
       "id": "softworld-api-google-news-94573c3c124ba3a4a2cb",
@@ -11091,6 +11707,29 @@
       "sourceId": "google-news-65a033f80017201e39b0",
       "matchedRule": "industry-game-platform",
       "publisherUrl": "https://www.mobile01.com/marketcommodity.php?id=2332809"
+    },
+    {
+      "id": "softworld-api-google-news-22f869d23bc1ce7cc73d",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "北科大國際生跨文化設計獲獎 從AI傳承蒙古工藝到語言學習遊戲 | 大媒體",
+      "source": "LINE TODAY",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44WjJxUGN5M1BLQnFEYllhNXAtczlidkJ2V3lVclZodE10MzZfUEc3MWhuMG80b2txVE9TejMzb0tPLUZVMkpWdVpadV9fUEhudFNyODVn?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "媒體",
+        "AI"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-22f869d23bc1ce7cc73d",
+      "matchedRule": "industry-martech"
     },
     {
       "id": "softworld-api-google-news-86542b135b329d0ba1f9",
@@ -12411,29 +13050,6 @@
       "matchedRule": "taiwan-payment-core"
     },
     {
-      "id": "softworld-api-google-news-34a3fdb4c9e626fd42d4",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "5月158款游戏获得版号 腾讯网易旗下产品在列",
-      "source": "網易",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T20:28:34Z",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KWFFITEgtdHNPY21MZWJHU3FKYjBtSjFxeU1LekNINl95c2NhWnhVUmxCX0toZG84dGRqd2pzNWxvNTZlSDlxSUx1M1pUWmF6amNDd1NEb2VMU052eEs3eDZuM3JiQkNZbGtITQ?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "版号",
-        "游戏"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-34a3fdb4c9e626fd42d4",
-      "matchedRule": "industry-cn-game-approval"
-    },
-    {
       "id": "softworld-api-rss-snapshot-44bf88214e83f15c1414",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -13353,8 +13969,8 @@
       "title": "米哈游申请注册“61 号行动组”等多个商标，指向虚幻 5 硬核写实射击预研游戏项目",
       "source": "IT之家",
       "date": "2026-12-17",
-      "publishedAt": "2026-12-17T11:18:05.000Z",
-      "url": "https://www.ithome.com/1/043/709.htm",
+      "publishedAt": "2026-12-17T11:18:05Z",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80RUFRYUJ4VnRLdGxTOGttSXpZTXExUEZHalBkcFQzM0F3M0w5SEFJUTNzOWI2RTczUzlWcVByMnBRa01hZUhZczIyX0Q?oc=5",
       "topic": "競品與產業",
       "reportGroup": "industry-games",
       "priority": "中",
@@ -13362,16 +13978,17 @@
         "遊戲產業",
         "競品觀測",
         "游戏",
-        "米哈游"
+        "米哈游",
+        "商标"
       ],
-      "excerpt": "IT之家 12 月 17 日消息，米哈游旗下子公司上海米哈游原初海科技有限公司申请注册了“61 号行动组”“61 号行动队”等多个商标，目前状态为等待实质审查。 同期，B站出现名为“61 号行动组”的新账号，IP 属地上海，尚未获官方认证，但粉丝已突破 1.5 万人。 公开资料显示，上海米哈游原初海科技有限公司成立于 2025 年 5 月 19 日，法定代表人为于晨曦，由上海米哈游网络科技股份有限公司全资持股，注册资本已从成立时的 8000 万元增至 2.2 亿元。 在此之前，米哈游 2025 年曾放出“枪械设计师”岗位；2026 年初起社招中还出现了“UE5 写实射击预研”相关职位，涉及 Unreal 客户端开发、数值策划、关卡美术等，部分岗位描述直接提及“硬核写实射击游戏”。 IT之家提醒：目前米哈游尚未正式公布“61 号行动组”的具体用途，上述B站账号是否由官方运营亦未获确认。商标注册与未认证账号的出现，尚不足以等同于项目正式公开。 相关阅读： 《 米哈游养成游戏〈崩坏：因缘精灵〉公测定档 2027 年春季，现已开启预约 》 《 苹果库克时隔 3 年再次现身米哈游总部，与“大伟哥”见面 》 《 2026 年 9 月 209 款游戏版号下发，米哈游〈源初之结〉过审 》",
-      "sourceId": "rss-snapshot-0f3cac01350eed2e6876",
-      "matchedRule": "competitor-global-game",
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-a9cfae9c9418e3d65f6c",
+      "matchedRule": "competitor-global-game,competitor-game-event,industry-game-ip",
       "relatedSources": [
         {
           "title": "米哈游申请注册“61 号行动组”等多个商标，指向虚幻 5 硬核写实射击预研游戏项目",
           "source": "IT之家",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fT1Nad2RQSGRtRlhOcjk1WVZSeE5oVDlmWW1sSVdMeUM4VFdlbXVET1Q0SUc2UW4yMDd0TmlzV3hmVDFPbWNBdlV6UDFOUQ?oc=5"
+          "url": "https://www.ithome.com/1/043/709.htm"
         }
       ]
     },
@@ -13657,11 +14274,6 @@
           "title": "全達114/7/10~12/29處分藍新科技452.3萬股，獲利5125萬元(補公告) | MoneyDJ理財網",
           "source": "LINE TODAY",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yZDEwVXZObWJMVzhYaDlLV1BMZGpnN3J1N1FzdFFTZWNaOGl4U1NMcUdBTVV3XzllSERUaThYTW9hd0xQQ28wSXh5aEU5MDBUTldYTjR3?oc=5"
-        },
-        {
-          "title": "全達114/7/10~12/29處分藍新科技452.3萬股，獲利5125萬元(補公告)",
-          "source": "MoneyDJ 理財網",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeW1xejA3b0I1S2tBcDZvLThnX1ZLRC1WcWZLamo2YVpiQVFaeTNwbm12em9HbzlyMmRLWklaam9JNFVxTUY3QkJWUncteE1OOFFnUDhDMzVYOFpJVW56cENpdDg0S2FxY3pudVBWRU93Mm81WFJKY0x2X3diTnF4Y3F4V0dibXNISGpLZ0dISGIwckJCS3c?oc=5"
         }
       ],
       "publisherUrl": "https://today.line.me/tw/v3/posts/list/article/BE5vg0w"
@@ -14812,6 +15424,28 @@
       "publisherUrl": "https://tw.news.yahoo.com/%E8%B3%88%E6%B0%B8%E5%A9%95101%E5%AE%98%E6%96%B9line%E9%A0%AD%E8%B2%BC%E9%A2%A8%E6%B3%A2%E5%BE%8C%E5%86%8D%E7%99%BC%E6%96%87-%E5%8A%A0%E7%A2%BC%E6%9B%9D%E5%85%892027%E5%89%B5%E6%96%B0%E4%BC%81%E5%8A%83-051753747.html"
     },
     {
+      "id": "softworld-api-google-news-013debf9f4850acb9143",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "【流亡黯道2】【POE2】第五章根本迷宮地獄｜完整通關流程大公開｜地圖大到懷疑人生，還藏了一堆不能錯過的獎勵｜免費4點天賦、永久5%生命｜新手必看重點攻略｜#流亡黯道2 #POE2 #阿翊#遊戲 #手遊",
+      "source": "Mobile01",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T05:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QN1lDWjZwckh3TDVYdy1iaDVnSzFyLWprQ2F6YlpVVUhMeXNBdzRJUl9pWU9zQTVIYUpKRW1vYl9xTFZ0bGhIWUFjdFlHUi1oYWxQZElLZFAwLU0yMmNnN2V6RGlOaFU?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "手遊",
+        "公開"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-013debf9f4850acb9143",
+      "matchedRule": "industry-game-release"
+    },
+    {
       "id": "softworld-api-rss-snapshot-1aaba7a813aa6abd7eba",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -14895,7 +15529,7 @@
       "source": "ETtoday新聞雲",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T04:44:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KX3l6NlJ4c3lrOE5WR1R1M2FfVEZqSmlkdnVHeTlPOF9id2tqQURSZWVRNVl5bFNKQTA1WmFvY2tUR1NGMmc2VzFuMNIBSkFVX3lxTE0yamhaRmZ4eENra05nQ3ZpdFVHZ1k4M0xyX0ZpYlpIemJFelJRUkdkb3hpdWdidzRWQTBrZXUxckZ3UlNrSkNWMmpB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16aDZEdDRabGZUREpzakdYMmpVTFo1SFRwQVMwMEpabUhkVkc1Xzg3a2phT1ZnZU8wR0lkWmtmQ2ZDeFQ3ZUtJdzJUeWVvMHNPWkplWHhyNVBRNnlxNnfSAUtBVV95cUxQSmRGRUF2UG5HVU9yYzFVVktlS21uY3gwSlRWTGo1TEVuaXZPc29Gb1ZwU2ptVHdjSWdWSDdjbFZwY3FMcEdNNmhEYWM?oc=5",
       "topic": "競品與產業",
       "reportGroup": "industry-other",
       "priority": "中",
@@ -14907,9 +15541,8 @@
         "Meta"
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-e820e26b8a8250aa2846",
-      "matchedRule": "industry-platform-business",
-      "publisherUrl": "https://ai.ettoday.net/news/3290334"
+      "sourceId": "google-news-e1a251d9d43ff7fc9cd4",
+      "matchedRule": "industry-platform-business"
     },
     {
       "id": "softworld-api-rss-snapshot-59234a43c5865620fdfc",
@@ -14955,6 +15588,27 @@
       "excerpt": "Google DeepMind 在 12/17 發布資安專用模型 Gemini Titanium，Google 稱它是具備頂尖資安防禦表現的前沿資安模型，並以研究人員試用、自家 Chrome 測試與多項基準測試的成績佐證，這些成績都由 Google 自行公布。不過，Titanium 目前只透過新設的 Fairwind Beacon 層級，提供給通過核准的合作夥伴，一般使用者無法直接取用。 不只 Google，Anthropic、OpenAI 也只讓通過審核的組織，使用自家資安能力最完整的模型或版本。隨著 Titanium 推出，三大 AI 實驗室目前最強的資安能力，都由審核決定誰能完整使用。對企業的資安團隊而言，前沿資安 AI 要從哪些管道、在什麼條件下才用得到？各家自行公布的成績，又該怎麼解讀？ AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關鍵趨勢。 Titanium 只透過新的 Beacon 層級，開放給關鍵基礎設施營運商、盟國政府等核准對象 Fairwind 是 Google 既有的資安防禦計畫。Google 表示，為了讓強大的雙重用途（dual-use）能力搭配相稱的審查與防護，計畫中新增了 Beacon 層級，專為關鍵基礎設施防禦與專門的資安測試而設計。所謂雙重用途，是指",
       "sourceId": "rss-snapshot-68db8feb7d7fd09d5dfb",
       "matchedRule": "industry-platform-business"
+    },
+    {
+      "id": "softworld-api-google-news-69b87daf8f3e6a678923",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "7-ELEVEN 攜手幣託推年底加碼祭！OPENPOINT 換穩定幣放大 1.5 倍、再抽比特幣",
+      "source": "Yahoo台灣新聞",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T04:24:08Z",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORkxRb3R2ZU1ZYWczRmQyV2VxSzFSaHpUTGNGdmVKWlFRSHdyYTVGYVpZY2xROVNVMElKNlV6QlJ1NU1JdExMWGVGRS1ZS2dRbExpT3B4b1RiVmkzWEVtVG0zUzlkVFFhY0I1XzktcjJPb2pYTEFLSHlQMmJud2Y2cG5uNWNsNTIwZnJGbENmMFJlSnVMMlg1dU5MNlFmbHFfaWZIenVPbG1EbXZOcUNrTE9IbGlkRjZlcTY0a245aWFWSkZ0MFdQd0ItbDNaSVBKZE95a3IzZHJUeW5PVE9hU3o3ZWpuQQ?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "幣託"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-69b87daf8f3e6a678923",
+      "matchedRule": "stablecoin-core,stablecoin-bitopro"
     },
     {
       "id": "softworld-api-google-news-a36f56c34c7f55a1e5a3",
@@ -15328,6 +15982,27 @@
       "matchedRule": "industry-game-cloud"
     },
     {
+      "id": "softworld-api-google-news-8d40f72de1688516920f",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "老字號冰品告別找零瓶頸！瑪露連健行店引進行動支付兼顧衛生拓新客| 商業服務業必修課| 商情",
+      "source": "經濟日報 金融",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T02:12:41Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jdGtSSnNDSG52ZWh3UjExTG40VlI4cGhWSG8xTlVZRzBScmZmMXBXOUhyN21lM0F5bElMSm5xaExVaTJLZDlaVkppSXlRSmxSZXFBNkY2VHpyOWs?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "中",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "行動支付"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-8d40f72de1688516920f",
+      "matchedRule": "taiwan-payment-google-news"
+    },
+    {
       "id": "softworld-api-rss-snapshot-d7923554a2595bbb7b81",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -15647,6 +16322,29 @@
       "excerpt": "埃及通訊及資訊科技部推出《埃及負責任 AI 保護兒童國家憲章》2026 年第一版。據當地媒體報導，憲章涵蓋教育 […]",
       "sourceId": "rss-snapshot-c7f3d4b232ee8f838ea6",
       "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-3a5ad0488cc86551b31c",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "阿波羅電力獲玉山銀行62.21億元專案授信 加速1GWh儲能布局與AI算力供電商機",
+      "source": "PChome新聞",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T00:15:02Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQkM0TzBteGxtQlJUUm1tLURGSjZmdFlzc09VTk5ETmVCaFVpaWZYTG1jZUdRY0VKVTJqbHdJbE5ZRUhCaHVBZ3pHeVlybGlDNkNEeW85emtGS2Y4Yk5mWjNvTEtxdnNYeEZ0dEVMcW5CLUF5RFU0LTg5QlFyMnd0MVNaMWZwNTcxUlluXw?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "電商"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-3a5ad0488cc86551b31c",
+      "matchedRule": "industry-ai-commerce"
     },
     {
       "id": "softworld-api-rss-snapshot-73f3732f8fc7499e3b68",
@@ -16517,6 +17215,29 @@
       "matchedRule": "mobile-game-watchlist"
     },
     {
+      "id": "softworld-api-google-news-a9463dadc4d57d0c0ff0",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "任天堂頒布Nintendo eShop「內容準則」，2027年1月6日起嚴格整頓低品質與換皮抄襲遊戲",
+      "source": "Yahoo台灣新聞",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T13:50:54Z",
+      "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNOHl4Sm9vVFdZbGx3aVpLQUk1S2NqUDk3eF9sSTNXRTJ5UEJYRHpHamxSRDlnQmNSaFJieU5xZU9vOE5NUkZOUTJNOVFoSDJmMjFUTUVfWDU4S291dlN1akVEOXhpX1MxazhfSXY0cW5RVkx1bnZZeThLSWtrRnhLNkUtQzdHY3NMY2tDbHVOTlN0bXM3ZWs1OXdtR1M3SUZBMlBPWllyVnFheTk0YmxIZzFXbXN2dHA0cUFjbTZzblRncGpSa09BS1ZuZ3NZQWZBM0c5S1NYaDBZSTlqMXcxSzdzX094WEd1SDFoNU9kN1VfeFIya2FMSm5ZMUF1MElVYldHNVlfY2JnUmdwSlNhdWsxRzVrVVdFRENQOE55TlhMMW5UOV9GMmJhck5CRlNxdXdhWW9VQTNCTGVzR1JqWmY4QnAzRFlKdExMN3R1WG5SUlMzUWx4SmdNTnpSb2VFdF8tVzIza0Fzb0ZJSnR1SmxCTUVjUFZ6SWR4Wi1PSG9YaFlIM054a3V1R29yWjVhNTlTOVVIczNrZVVPLXB0THdxSGVqaXVTQUUxLVZUbkxZbU9nR3ZoaThRRnlaNnZvVjVJU2hudHM4ZTc0enZSX0E3NmFJdw?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "遊戲",
+        "任天堂"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-a9463dadc4d57d0c0ff0",
+      "matchedRule": "industry-platform-business"
+    },
+    {
       "id": "softworld-api-rss-snapshot-63eb6e8aa4aa2765b8f1",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -17007,6 +17728,29 @@
       "matchedRule": "competitor-global-game"
     },
     {
+      "id": "softworld-api-google-news-6c07519e03e13c0c8f34",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "鏈結資產中心 (AegisClear) 攜手幣託集團計劃為台灣企業提供穩定幣結算解決方案",
+      "source": "鉅亨網",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T10:50:26Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4SWdUbEZjclNabUVCb2dWLTBvNWhEODlFZHF3QW1UVWwyU09oVWF6Q3hEMDJyMzNRanI2UHhsMG5wMk1EUEJ6Sl9sV0dySkxjYjJn?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "穩定幣結算",
+        "幣託",
+        "結算"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-852b1b202923392833e6",
+      "matchedRule": "stablecoin-core,stablecoin-bitopro"
+    },
+    {
       "id": "softworld-api-rss-snapshot-c7e74dffb94c3ee2adf1",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -17188,42 +17932,6 @@
       "excerpt": "遊戲發行商 CFK 宣布，將針對旗下發行的 Steam 與 Nintendo Switch 遊戲陣容展開冬季特賣，《Fairy Knights》、《忍者一閃（Ninja Issen）》、《曖昧便利店》等遊戲加入恆行列。 【以下內容為廠商提供資料原文】 兩大平台，檔期各....",
       "sourceId": "rss-snapshot-08f2929d77bbffd744ed",
       "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-google-news-07e491dbc5eea072229e",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "還在自己比價、查餐廳空位？Meta個人AI「MUSE」4大聰明用法一次看",
-      "source": "PChome新聞",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T10:08:45Z",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWHJlZnpCZnNBdDFSeE02YUVSamZ5a3cxUk5CQ3pUVUlwTkpsMkZqdHVfN3NEbDkzSHQ3UndTUm9vVkZNRGdWbGRFbjRfNEwzdHZOdG9uWUc5RWc0TldBT1QwazVxYnVGanozRElSbXg2dFpBRWJTcENlSnRYbDhGbnBVUUZBeEdGZzJjMk9B?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "比價"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-07e491dbc5eea072229e",
-      "matchedRule": "industry-ai-commerce",
-      "relatedSources": [
-        {
-          "title": "還在自己比價、查餐廳空位？Meta個人AI「MUSE」4大聰明用法一次看",
-          "source": "民視新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtUW5jUUQwcEVQZFhKUU4zbVpqN29mTnZJU3hkSElZa0dHRTlWa19fUUR6MTV0Q0IyOXUzMU9OTUF4TmxzT2kyRC1wNmpvRWJ0NmJXelhNeVRacWVxZ3hGZg?oc=5"
-        },
-        {
-          "title": "還在自己比價、查餐廳空位？Meta個人AI「MUSE」4大聰明用法一次看",
-          "source": "Yahoo台灣新聞",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOU1FUMG1OVEVQemxuMlJTOVJlNUZ0TkJrcjdGZVplWUJjc0RUcmYyQm1JTjBkNWdRYTBwSjJpLWxVOVFCNTcyb2tNNUJSYkZmTTJwOVJwa29lLV9MQW81bE1ZckFXOTNjVDJxMVJ3WW9JTlhXYVZHQkpFQnpOVjBCOFJ0cklZRkRDS2dIMXVkV1pacUduTF9Ma216eVVqd19oSkx6WHprQ2xYZm8tTFpGMkNfalJKNnFKTnJ3eGFBSnA4azUyalNNNDlpVi03WHNoNjR3RUVTQU5KMFlGSkp6U29TaEw4cHhzX3VmNkQ5bUFOZGhRdjVYODRxZHB5UzJxTW42R19YX3k5V2kwck9oel9TeFdVeUpaUWkwTFNyWFlPdjlocEpObkhDb1A5dEFTMGRLYjAxOWROZ1k5RFFN?oc=5"
-        }
-      ],
-      "publisherUrl": "https://news.pchome.com.tw/living/twjinmedia/20261216/index-79741551781077347009.html"
     },
     {
       "id": "softworld-api-rss-snapshot-ffe896e7ff8943160489",
@@ -17412,14 +18120,7 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-86912f9bd7477b41b9a4",
-      "matchedRule": "industry-cn-game-approval",
-      "relatedSources": [
-        {
-          "title": "《GTA6》遭多平台禁播，B站、抖音、小红书等已搜不到：包含大量成人向内容，还有涉台错误标识！平台人士：无版号游戏一直是禁播的",
-          "source": "網易",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VYnhBcUpTbUNaamN6RmNLODRVSWZWUU9qYWRLTlRpdmkxRzBTX3BHaUR2VjBZVEZNSDFDVlJJdC04Ui1iRkg1N2tzTDdUbnJzd2wweUtFdjJ0MjFoMUd6Qjhn?oc=5"
-        }
-      ]
+      "matchedRule": "industry-cn-game-approval"
     },
     {
       "id": "softworld-api-rss-snapshot-ea561623ff743717e848",
@@ -17828,26 +18529,6 @@
       "matchedRule": "competitor-global-game"
     },
     {
-      "id": "softworld-api-google-news-396f9f51adfe0a8bad35",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "從穩定幣到美國藍籌股：2026 年如何用 Bron 自託管錢包買進代幣化股票",
-      "source": "鉅亨網",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T06:39:27Z",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iZTB4OVZ2a2VpNEpBWjJFSjZfOWZRT25YbTdWeS14WDJNS1o0c1Z6TkNhMWRBUWhkNTdlWjZmNkZONzhQcjBnWG00UTljUnc?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-396f9f51adfe0a8bad35",
-      "matchedRule": "stablecoin-core"
-    },
-    {
       "id": "softworld-api-google-news-4028ee6aef8c3d6f3666",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -17915,29 +18596,6 @@
       "matchedRule": "taiwan-payment-core,stablecoin-core,stablecoin-settlement"
     },
     {
-      "id": "softworld-api-google-news-6c07519e03e13c0c8f34",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "鏈結資產中心 (AegisClear) 攜手幣託集團計劃為台灣企業提供穩定幣結算解決方案",
-      "source": "鉅亨網",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T05:01:43Z",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZNGx2LTRPQm1xeG1PbnlPSXN4czVlV3k0SXZzWU10U19zcG9lYjBVbGdFUDNTLWgyaUFVX29abkZEdjdkZ3ZnUHlJQU9jOUU?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "穩定幣結算",
-        "幣託",
-        "結算"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-6c07519e03e13c0c8f34",
-      "matchedRule": "stablecoin-core,stablecoin-bitopro"
-    },
-    {
       "id": "softworld-api-rss-snapshot-d5aa2fbc5f6e813659c6",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -17983,66 +18641,6 @@
       "matchedRule": "industry-platform-business"
     },
     {
-      "id": "softworld-api-google-news-8647ef808b5179c8f87d",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "訂位購物一句話搞定 Naver推AI代理Bird",
-      "source": "Yahoo台灣新聞",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T03:54:10Z",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnd5WV9xNWZMdVpIVWo0Qk1yWDE2ak11VGJVMEx5aXREcXJlVzVmSF9LM3lzVXp4ZTJZVWQ4UGJxSk9pUzFKcU54WDVPOFRqd21xcVM4NlFUd0JxazNiNThYX0pxUWMxeTVBSmpVV0xHUUM4VkRxMWFCQzJ3dEktTWRnVGxnM1Qza3dqUzdOcEdyWk9OTlNEYm9RZDVBUUVGLVZST3NJQ3lWTnVZaEt1cDltTEhHaU1SVEJBSUY2cG9SNm5pY1RKNXN2WHBEc2NrdnQ4TncwS202T3BHd2R1MHR1NWZTeDU3?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "AI代理"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-8647ef808b5179c8f87d",
-      "matchedRule": "industry-ai-commerce",
-      "relatedSources": [
-        {
-          "title": "訂位購物一句話搞定 Naver推AI代理Bird",
-          "source": "PChome新聞",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzIyMjVvRmVZbDZINkRxYmUzYmg1aDRqdVdPTjFuM3FtZFc4dUhlVjhlWU96aF9YeDBjWHBTRTc4SFZXc1MxWUdubTFlQ3RDNm05QnkwajZJTDBsZzE1LWlxOEJZQWlzaThmUGM3RzB1V1I5elVrN2RrR3pUS3JVUEZUMkE4d0U?oc=5"
-        }
-      ],
-      "publisherUrl": "https://tw.news.yahoo.com/%E8%A8%82%E4%BD%8D%E8%B3%BC%E7%89%A9-%E5%8F%A5%E8%A9%B1%E6%90%9E%E5%AE%9A-naver%E6%8E%A8ai%E4%BB%A3%E7%90%86bird-034154688.html"
-    },
-    {
-      "id": "softworld-api-google-news-b7007bffc0027c952348",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《數雲端》綠界布局返利平台、線下支付 明年金流拚增10%",
-      "source": "中國時報／中時新聞網",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T03:19:43Z",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXRU9QLU9USjNqRlZxRDNVOGE2QjY1Ny1jNHhuVGVZa3ZFVjd1ZTVSTGFtbHVGZnVRYVdhX1N3dWZJektBYWtMWVVTWDBZend1MkhQbkJQSFV6UDJBc1Y5bXZPYjhCYjlJUkZJM2lB?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "金流"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-b7007bffc0027c952348",
-      "matchedRule": "taiwan-payment-google-news",
-      "relatedSources": [
-        {
-          "title": "《數雲端》綠界布局返利平台、線下支付 明年金流拚增10%",
-          "source": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51dTRTbTdzQV96WjlSX05xM2hMUjBQOHJvNlZIUFNINUVJOG9TYzVfYVVGVkI4YUt2dDdWbjFVNUl6bVFxOVVSQ1VaRk4yVlBVQS1Jajljb29rS1FkOXJ3?oc=5"
-        }
-      ],
-      "publisherUrl": "https://www.chinatimes.com/realtimenews/20261216002019-260410"
-    },
-    {
       "id": "softworld-api-rss-snapshot-79f9ff692fd38b8cca2e",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -18063,6 +18661,29 @@
       "excerpt": "卡普空旗下科幻動作冒險遊戲《人機迷網》（PRAGMATA）全球累計銷量已突破 300 萬套，官方同步公開遊戲總監趙容熙親繪的紀念賀圖向玩家致謝，並以角色黛安娜的感言，向來自地球上的玩家表達謝意。 卡普空旗下科幻動作冒險遊戲《人機迷網》（PRAGMATA）全球累計銷量已突破 300 萬套，官方同步公開遊戲總監趙容熙親繪的紀念賀圖向玩家致謝，並以角色黛安娜的感言，向來自地球上的玩家表達謝意。 🎊PRAGMATA has sold more than 3 million copies globally!🎊 A huge thank you to everyone who has supported us! Check out this special illustration from Director Cho Yonghee🌙 Diana: \"We're getting so much support from everyone on Earth! I'm so happy!\" #PRAGMATA https://t.co/prAJGY7JlQ — PRAGMATA (@PRAGMATAgame) December 16, 2026 《人機迷網》以 AI 掌控的月面研究設施為舞台，帶來調查員休與實械體少女黛安娜合作返回地球的冒險，戰鬥主打由黛安娜駭入敵人，休以槍械攻擊弱點，形成同",
       "sourceId": "rss-snapshot-79f9ff692fd38b8cca2e",
       "matchedRule": "competitor-global-game"
+    },
+    {
+      "id": "softworld-api-google-news-07e491dbc5eea072229e",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "還在自己比價、查餐廳空位？Meta個人AI「MUSE」4大聰明用法一次看",
+      "source": "民視新聞網",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T03:11:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtUW5jUUQwcEVQZFhKUU4zbVpqN29mTnZJU3hkSElZa0dHRTlWa19fUUR6MTV0Q0IyOXUzMU9OTUF4TmxzT2kyRC1wNmpvRWJ0NmJXelhNeVRacWVxZ3hGZg?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "比價"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-8572b5516ea3b0293d74",
+      "matchedRule": "industry-ai-commerce"
     },
     {
       "id": "softworld-api-google-news-e4b612079c7c89e362be",
@@ -18156,59 +18777,6 @@
       "matchedRule": "industry-ai-commerce"
     },
     {
-      "id": "softworld-api-google-news-17550b3878a00ab6e55f",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "博西華家電（BSH）、香港信貸、QV Skincare 攜手 Omnichat 展現 Agentic AI 與 WhatsApp 如何賦能未來客戶體驗",
-      "source": "經濟日報 金融",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T02:02:08Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvclRlWlBGa0FGaGRvZF92YV84a2U4Y0F4Nnk4SDRTWDdHanY3SXpGTFYzSjc1VXd6cnFCcEVGdFlSaTJkTWdpVmlKQ3M3OVBqaTdjb0tSaFk2Zmtl0gFiQVVfeXFMT243Q2FpYmlOTm5TY1NKeWJSRWdjenZfb0ZhUzNKZXhBLUlCd2ZXRWNHbGlfNF9FUmhaZHVLS09CRE02dVhkWUN5QnZleTllMk1kQ2pfSW9McDJYVVFheGhucXc?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "未來",
-        "Whatsapp"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-17550b3878a00ab6e55f",
-      "matchedRule": "industry-platform-business",
-      "relatedSources": [
-        {
-          "title": "博西華家電（BSH）、香港信貸、QV Skincare 攜手 Omnichat 展現 Agentic AI 與 WhatsApp 如何賦能未來客戶體驗",
-          "source": "PChome新聞",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXNJeW1wd0hCZ2RWaXJwd2d0QTg4ZFd5dThFc2xVRGl2UDNyREJ4bkx3bzJZMktqV1VFalNxMUgxWW1OUElTanAxWmRNWTd1aFlLc0p5ckxQbkJPN1ZId3NmWGNOMGFXR0ZpaVIwVG5OT0ZpdUQyMW1lMUZSelFyUEs2SmsxdXVmQ2M0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "softworld-api-google-news-02cd623915523f084887",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "輝達祭「先買後付」留客戶！亞馬遜買AI晶片 竟可近1年後再付款 | 國際要聞 | 全球",
-      "source": "NOWnews今日新聞",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T01:55:45Z",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tMFN0OWlxZmN3NkFFaXVwaFhNczNGRS1qRFJjd0pueTVsVzlka2ZUSDFqaTlCVnhUdGdMTmxUMy1PVHV1V2hERkdxbjg?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "先買後付",
-        "AI",
-        "付款"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-02cd623915523f084887",
-      "matchedRule": "taiwan-payment-google-news,industry-ai-commerce"
-    },
-    {
       "id": "softworld-api-rss-snapshot-8d04eeffd693622cff3a",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -18295,27 +18863,6 @@
       "excerpt": "以太坊 Glamsterdam 升級在 Hoodi 測試網啟動，EIP-8061 要把每日質押退場上限從 5. […] 〈 排隊 26 天有解？以太坊 EIP-8061 要讓質押退場快 5 倍 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。 以太坊 Glamsterdam 升級在 Hoodi 測試網啟動，EIP-8061 要把每日質押退場上限從 5.76 萬枚拉高逾 5 倍；目前約 137 萬枚 ETH 排隊退場、估等 26 天，新制上路後理論上 4 至 5 天就能消化。 （前情提要：以太坊質押 25 天等待翻轉：147 萬枚排隊退場、進場只剩 40 萬） （背景補充：以太坊升級不等 Lido，1/26 照常上主網） 以太坊 Glamsterdam 升級週二在 Hoodi 測試網啟動，依以太坊基金會 12 月 1 日的時程公告，啟動時間為 UTC 12 月 15 日晚間 19 時 12 分（台北時間 16 日凌晨 3 時 12 分）。這輪測試的看點之一，是 EIP-8061：不動新增質押的配額，只把每日可以退出質押的 ETH 數量拉高逾 5 倍。 提案來得正是時候。依 Beaconcha.in 的驗證者佇列資料，目前約 137 萬枚 ETH 排隊退出質押，預估等待 26 天，是進場隊伍約 32.7 萬枚的 4 倍以上；以 ETH 約 1,",
       "sourceId": "rss-snapshot-950437e88e4b31cb85c8",
       "matchedRule": "stablecoin-core"
-    },
-    {
-      "id": "softworld-api-google-news-4496a6cc6b3154a1bab5",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "宏碁遊戲-創12/16起得為融資融券交易- 新聞",
-      "source": "MoneyDJ 理財網",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T00:22:00Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOTNKNWZIb2J4ZEpmNHU2ODE4eDhLUGY3a0F3TThXX1hxSm4tU1kzVm03cE8xRmJKYjM4NEpiWWN2MHdvMG4xLUpMZmVFdnFTMlJKQUdIZGRUTHRWVEJxTDJTT1RPeC1LeW0xTnNOVVg4N3hEdWMyS2kwUy1KS3pwRkZDeHVZOWg3SzRhbUpZVlUtUQ?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "宏碁遊戲"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-22b16ebfea7262e9b579",
-      "matchedRule": "competitor-brand"
     },
     {
       "id": "softworld-api-rss-snapshot-8ea5fee867cf5762bc78",
@@ -18406,27 +18953,6 @@
       "matchedRule": "industry-martech"
     },
     {
-      "id": "softworld-api-google-news-75c2b44b726fc26d5a69",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "美國近七成民眾每週使用 AI Agent 卻有半數拒絕授權刷信用卡",
-      "source": "PChome新聞",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-15T22:34:17Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWs3YllQM2xicWNGYkdpa1dkX2NEM3k3NmQwRFNOeWsyV0FxWC1fYjhmYldMR0JhWGh0NDVtbF9MT2MyRDJtZFNWak5XS0pwSnhVWm9JZktIQWotdERaT0ZvNTJIX0VWdEFpT3pvcHBVOEVuaDVJSDBZUVpZMjNWaWs1YU9QUjFaejVycg?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "中",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "信用卡"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-59d934696e511b2f84ef",
-      "matchedRule": "taiwan-payment-google-news"
-    },
-    {
       "id": "softworld-api-rss-snapshot-521463e0c56029d28057",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -18446,36 +18972,6 @@
       "excerpt": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
       "sourceId": "rss-snapshot-521463e0c56029d28057",
       "matchedRule": "mobile-top-grossing-games"
-    },
-    {
-      "id": "softworld-api-google-news-2bf11545cdece7c43be2",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "2026數位韌性論壇》蝦皮購物資深部長廖君凰：藉AI防詐 精準度提升16倍",
-      "source": "Yahoo台灣新聞",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-15T21:30:00Z",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPckQ0VXpsS2tfVDdFNlZabDAzaFV5ZW1McDc3ZmdKN0xQaDVZbVJiaUR1TU51QU1iUGlTc05VZUxKWjZBNzRsM2x4NTlHYW0zZGRza1ozemhnb1huSUVhWEdadE04Z3A4MnBudTJvT3hDMEpIM3VzcHZJWXdaNXFFbFp5MDN5WGtXeFQ0czJjUWZKYndjbl92c1NzUjlZZ0o1eXNzSWsydDZWV2lvc29UaXpHMi1iRDlfTnp6SkxVcVlkcGxxSVVhSWkzQ0lUQ2dHT0c5cWMySmNWUDN1ZUtRaUFHV2xPazJVMDA3ZmZYV2lpRE5DbVZpUVhnWGVSWUROSDZIeEhjR3BSRF9Oc1plLXE1b1VqY0R3WWdKVm9GWE5nOWhsSC1iQkw3WmpudzBZWWVNNTlkRnhIWGh5LWJqUUFYNmttbFo4OGxBQUNBVGJTMDZPYXBXbnZfNmVZRExDbDhUZm5vNTduMVpXemVqaTQ1dXczVVRnSVNyZDk3UnF6Z2VMd2dtc2hYZkx2azU0NkpaV3FVd0pXZw?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "購物"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-2bf11545cdece7c43be2",
-      "matchedRule": "industry-ai-commerce",
-      "relatedSources": [
-        {
-          "title": "2026數位韌性論壇》蝦皮購物資深部長廖君凰：藉AI防詐 精準度提升16倍",
-          "source": "自由電子報 財經",
-          "url": "https://ec.ltn.com.tw/article/paper/1782496"
-        }
-      ]
     },
     {
       "id": "softworld-api-rss-snapshot-bddf55691d4fa8c32802",
@@ -18522,6 +19018,29 @@
       "excerpt": "〔記者邱巧貞／台北報導〕數位發展部數位產業署副署長陳怡君昨出席本報論壇時表示，未來數位產業應朝解決場域實際需求、推動產品化與規模化及拓展國際市場三大方向發展，數產署將透過算力、資料、人才、行銷及資金五大政策工具，協助業者將AI技術轉化為產業價值。 陳怡君指出，首先，數位產業應從場域需求出發，協…",
       "sourceId": "rss-snapshot-8967e5e65eeca07bdcaa",
       "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-2bf11545cdece7c43be2",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "2026數位韌性論壇》蝦皮購物資深部長廖君凰：藉AI防詐 精準度提升16倍",
+      "source": "自由電子報 財經",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T21:30:00.000Z",
+      "url": "https://ec.ltn.com.tw/article/paper/1782496",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "購物"
+      ],
+      "excerpt": "〔記者歐宇祥／台北報導〕AI加劇企業的資安威脅，近日就有資安業者指出，電商產業恐成為重災區。蝦皮購物企業品牌形象資深部長廖君凰昨出席本報舉辦「二〇二六數位韌性論壇」，她指出，AI可協助電商提升業績、改善賣家營運效率，但也須更重視資安，才能維護消費者信任；而透過持續強化防詐流程，蝦皮整體防詐精準度已提…",
+      "sourceId": "rss-snapshot-11c50e080d6a90d0c8e0",
+      "matchedRule": "industry-ai-commerce,industry-platform-business,industry-martech"
     },
     {
       "id": "softworld-api-rss-snapshot-353cd42a01884088af9b",
@@ -19131,29 +19650,6 @@
       "matchedRule": "industry-martech"
     },
     {
-      "id": "softworld-api-google-news-bcb7ca7791c38fe8f039",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "WMT 沃爾瑪百貨- Costco最佳化商品頁迎來AI紅利：AI導流轉換飆升，零售業恐陷「被機器代理購物」FOMO - 股市爆料同學會",
-      "source": "CMoney／信傳媒",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T11:39:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mOUdkSzhrczg1VUhqb0wtZlQ4VVR4cnkyN1JEd1VKUzQtUVc4M0JSclZzMGlfSVBKMlRSOWI4RUVocDh4ZW9HdVNjeFJUWl9RYkRybGlIQ2k?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "購物"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-bcb7ca7791c38fe8f039",
-      "matchedRule": "industry-ai-commerce,industry-martech"
-    },
-    {
       "id": "softworld-api-google-news-43b69c5f908fbf7f7edf",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -19629,29 +20125,6 @@
       ],
       "excerpt": "英國《金融時報》引述多位知情人士報導，輝達（Nvidia）給予亞馬遜（Amazon）最長一年時間，支付價值數百 […]",
       "sourceId": "rss-snapshot-5bd1941443818c88955f",
-      "matchedRule": "industry-ai-commerce"
-    },
-    {
-      "id": "softworld-api-google-news-c1a17aef2a9c3a6cc62c",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "Google推出Gemini Agent免費個人AI助理！整合Gmail、日曆還能代購物- 股市爆料同學會",
-      "source": "CMoney／信傳媒",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T08:46:21Z",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkV1lDZjk4YlBFS0Ezamk1ZWxSXzU5MTlJS2g0OC1pdUVFY1Q5TC1LOGFPdTh2SS1RczRXMEpMeHBBZ0w3eHBMek54S3lETHg4QUZscWkxcmc?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "購物"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-c1a17aef2a9c3a6cc62c",
       "matchedRule": "industry-ai-commerce"
     },
     {
@@ -21149,29 +21622,6 @@
       "matchedRule": "taiwan-payment-core"
     },
     {
-      "id": "softworld-api-google-news-391ab44447bdbe03a696",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "【即時新聞】Alphabet(GOOGL)全面升級Gemini對決OpenAI！AI代理跨足購物引爆千億商機",
-      "source": "CMoney／信傳媒",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-14T18:26:24Z",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Rb1pNbVl0QWVYbnZlWWpPenlBcHBleUZnOXVXSGxmRlJtaXdYcDJiQ0h6dFhIWUhNV1N3X2JRNzVQc2dOZGpNWjhfOE5Mejl2Z2U2dktIbFRrSHVpbkdIM0lWcDBDYms?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "AI代理"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-391ab44447bdbe03a696",
-      "matchedRule": "industry-ai-commerce"
-    },
-    {
       "id": "softworld-api-google-news-d9d3c34074e68341eba9",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -22038,6 +22488,28 @@
       "matchedRule": "industry-ai-commerce"
     },
     {
+      "id": "softworld-api-google-news-32a3d96a474133df3e43",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "生活大小事一支手機全搞定 2026台灣最受歡迎APP「一卡通iPASS MONEY」奪第4！",
+      "source": "PChome新聞",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T07:10:45Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmRuZ212TlotblVqbmlsZ0txZjdrWFVqNFpPQUpPREdkSUxxYXFQektrNml0SlFOalFjQ19zMVBRUllMNElWSFpKNXdXaU5kYm5Ub2JlV0JGdGpTZTE2Rk94X09XUnlVN3ZsOE5jT0NnM2ViNlBzbzc3Z1ppQ0VjcmpWWXh0dHk0cy10cQ?oc=5",
+      "topic": "金融支付",
+      "reportGroup": "industry-fintech",
+      "priority": "高",
+      "tags": [
+        "金融支付",
+        "產業監測",
+        "一卡通",
+        "ipass money"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-32a3d96a474133df3e43",
+      "matchedRule": "taiwan-payment-google-news"
+    },
+    {
       "id": "softworld-api-rss-snapshot-f18c7646ecf1d1602c3c",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -22058,36 +22530,6 @@
       "excerpt": "日本開發者ひらこ（Hirako）於 12 月 13 日公開免費網頁恐怖遊戲《最後一部電梯》（最後のエレベーター，The Last Elevator），僅需操作電梯的「關門」按鈕，就能體驗與怪物生死一瞬間的緊張感，日前在日本 X 社群引發熱烈迴響，現已支援繁體中文。 日本開發者ひらこ（Hirako）於 12 月 13 日公開免費網頁恐怖遊戲《最後一部電梯》（最後のエレベーター，The Last Elevator），僅需操作電梯的「關門」按鈕，就能體驗與怪物生死一瞬間的緊張感，日前在日本 X 社群引發熱烈迴響，現已支援繁體中文。 平常搭電梯時，看到不遠有人急忙跑來，或許會順手按下開門鍵等待對方搭乘的情境為基礎，如果對方身後還有個不明物體正以更快的速度追趕而來，你會選擇等他進來，還是直接關上電梯門？ 《最後一部電梯》就是將這日常情境化為恐怖遊戲。你身處高達 50 層樓的建築物內，搭乘電梯從頂樓一路向下，目標是盡可能讓人進來，將他們平安送往 1 樓脫困。隨著電梯抵達各個樓層，每當電梯門開啟，便有機會看到走廊深處有人影朝著玩家的方向接近，能做的是按下「關門」按鈕。 遊戲遭遇「一般人」、「怪物」及「遭到追趕的人」，目標是等待人類進入電梯後再關門即可，但只要讓任何怪物進來就當場 Game Over，但一眼能看出是怪物還好，遊戲特別在於看似平常的人放置宛如寄生獸上身，在進門前的一瞬間才開始「變異」",
       "sourceId": "rss-snapshot-f18c7646ecf1d1602c3c",
       "matchedRule": "industry-game-cloud"
-    },
-    {
-      "id": "softworld-api-google-news-5db7a225f847233292be",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《GTA6》被曝遭多平台禁播 B站、虎牙等平台已查找不到 平台知情人士：没有版号的游戏 一直都是禁播的",
-      "source": "搜狐網",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T06:54:46Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVVAteWhITEV5dDdtUlNVYXdwMDJjZjJ2TU9rSUxpUzg0U1FSRlNVclNMWXVWUmxidmo1NVhScFJlajNpcXIwdHRIeXRQOURDWGVhS2U0U0QtREljbjFYQUdrb1BQQXNXVVpDY3JRRnNiNWRsY0RiNjZ2Mll6aTkyMDhVU28yRzBjdVg3TUdNX0g0dXRKTGVzU29iZG9DRkN1?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "版号",
-        "游戏"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-65c2b8b19e491a1fd55b",
-      "matchedRule": "industry-cn-game-approval",
-      "relatedSources": [
-        {
-          "title": "《GTA6》被曝遭多平台禁播B站、虎牙等平台已查找不到平台知情人士：没有版号的游戏一直都是禁播的",
-          "source": "騰訊網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UczJNdFJ0UVF3MXBUa05TWGZTdjBjM1lwVlYyS3NKWG5EMFRxbzU0YkgyLVpmY0RUbkd4ZWczY1FERDVDZ0FSeWxEOXNEOFZtY3VSNjdB?oc=5"
-        }
-      ]
     },
     {
       "id": "softworld-api-rss-snapshot-382f960dd398947c2361",
@@ -22348,6 +22790,16 @@
           "title": "《GTA6》遭多平台禁播，B站、抖音、小红书、虎牙等平台上已查找不到，平台知情人士：没有版号的游戏一直都是禁播的",
           "source": "騰訊網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95bWI0cFBGdl9UWUxzWVIxVjcxTFlMQ3h0RWxWd2tiUkZDSzByUm41RUx5cFF0b2RLanRCSkZ4MUVReXcxQlo3ZWZ6UlBGOEF2WGdZZGRB?oc=5"
+        },
+        {
+          "title": "《GTA6》遭多平台禁播，B站、抖音、小红书、虎牙等平台上已查找不到，平台知情人士：没有版号的游戏一直都是禁播的",
+          "source": "網易",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yOWJZNFEyTFA2ZEtJOFlYclZZYTY4VWNrM1BndzdIYVBuWUc2RkxTRVQxVUxBUWFhREVIcG5wTWhRLVNPRDNJLWl5RllvZUhQeTk3c2xPdHR4ZlQ0TGRNYmxn?oc=5"
+        },
+        {
+          "title": "《GTA6》遭多平台禁播，B站、抖音、小红书、虎牙等平台上已查找不到，平台知情人士：没有版号的游戏一直都是禁播的",
+          "source": "網易",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPelM1Wm55NDdjS3oxQjBMMzZlT0pnc2hSNzNHdjdOZVBWQXR6UUJta29Hem44cFNjSXhycF94eUllUHZiYW9qc1dkT1lNdGJBR2tVQ3VXLVVNUkFaSW40TlhwVVRtYm84ZWt5VFh1MjNyeGpIQ0ZVWVc2V2FTV0NLVGNn?oc=5"
         }
       ]
     },
@@ -22428,36 +22880,6 @@
       "matchedRule": "industry-cn-game-approval"
     },
     {
-      "id": "softworld-api-google-news-79e9991784a64f03f049",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "多平台下架《GTA6》直播，平台：游戏未取得游戏版号",
-      "source": "騰訊網",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T04:21:14Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SUmhLT0h6LTNxMHYwbzZxMkhqMnMtRDlKeWVFNFFLNjFmcnF0am9GdFRfZkVzQmVNaGlLWHQ3Q2lVYzZpNV90c1I4ckY2RFhaMW56QzlR?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "版号",
-        "游戏"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-98ec819bc87b85671f26",
-      "matchedRule": "industry-cn-game-approval",
-      "relatedSources": [
-        {
-          "title": "多平台下架《GTA6》直播，平台：游戏未取得游戏版号",
-          "source": "搜狐網",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HUGo4a3E5SU5qamtVNmFJRnVmVWE4RkVjSEMta2RoQ1FfQUptN2FhWm5YSGcybEFqYlBjYUtNNTctMmtvXzhmYWU2clBMTy1BZUE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "softworld-api-google-news-0408bd80a3c9a18a5e4e",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -22479,6 +22901,36 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-0408bd80a3c9a18a5e4e",
       "matchedRule": "industry-cn-game-approval"
+    },
+    {
+      "id": "softworld-api-google-news-79e9991784a64f03f049",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "多平台下架《GTA6》直播，平台：游戏未取得游戏版号",
+      "source": "騰訊網",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T04:20:12Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LQUpmTVRKTmVWTF9BeTJaT0lOSEVaTGQtZFdNLTNsSHhNdFRPZzBNSjI1WV9nUzRsS29MV05UdlUxNFQwZ3g2QzNfWF93eG5GZk5LVDJB?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "版号",
+        "游戏"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-4beb12dcd380ce487c51",
+      "matchedRule": "industry-cn-game-approval",
+      "relatedSources": [
+        {
+          "title": "多平台下架《GTA6》直播，平台：游戏未取得游戏版号",
+          "source": "搜狐網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HUGo4a3E5SU5qamtVNmFJRnVmVWE4RkVjSEMta2RoQ1FfQUptN2FhWm5YSGcybEFqYlBjYUtNNTctMmtvXzhmYWU2clBMTy1BZUE?oc=5"
+        }
+      ]
     },
     {
       "id": "softworld-api-rss-snapshot-68b411929f2248e19dac",
@@ -22660,6 +23112,29 @@
       "excerpt": "「工廠裡的機台突然發出異常聲響，旁邊的作業員拿出手機，把聲音和畫面錄下來，」在 TechOrange 科技報橘近期舉辦的「2026 企業 AI 主權高峰論壇」，LINE WORKS 執行長島岡岳史把企業 AI 的討論從辦公桌前，拉回第一線的工作現場。島岡岳史指出，在各式各樣的工作現場裡，有些人上班時間無法使用電腦，而 LINE WORKS 想解決的問題，就是讓這群人即使碰不到電腦，也能受惠於 AI。 「AI 讀取現場的資料後，轉化成有意義的資訊，帶給每位現場人員，這就是我們的核心思維，」島岡岳史以製造業舉例，現場人員用手機錄下機台的異常聲音與影像後，由 AI 在後端分析，再依據每個人的職務，提供他們各自需要的資訊。機台操作員會得知這台機器過去是否發生過同樣的問題、當時怎麼處理，並取得 AI 提供的處理建議，管理者則會收到提醒，看到哪些問題反覆發生卻遲遲沒有改善，進而著手解決。 讓第一線員工無痛把關鍵 know-how 留在廠內 如何讓每位現場人員都善用 AI？島岡岳史表示，應該讓每個人在不知不覺中就用上 AI，而不是教導他們去用，但前提是員工需要先信任這套機制。島岡岳史強調，企業必須讓員工知道，在現場大量收集資料不是為了監控員工，而是要讓 AI 累積資料以協助員工日後的工作，並且從各種面向收集資料，加以整合應用，才能真正發揮效果。 這正是 LINE WORKS 切入市場的關鍵。島岡",
       "sourceId": "rss-snapshot-5fdb800498f386e41bbb",
       "matchedRule": "industry-platform-business"
+    },
+    {
+      "id": "softworld-api-google-news-5db7a225f847233292be",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "《GTA6》被曝遭多平台禁播B站、虎牙等平台已查找不到平台知情人士：没有版号的游戏一直都是禁播的",
+      "source": "騰訊網",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T03:18:16Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UczJNdFJ0UVF3MXBUa05TWGZTdjBjM1lwVlYyS3NKWG5EMFRxbzU0YkgyLVpmY0RUbkd4ZWczY1FERDVDZ0FSeWxEOXNEOFZtY3VSNjdB?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "版号",
+        "游戏"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-4769e95f4927747c3d6c",
+      "matchedRule": "industry-cn-game-approval"
     },
     {
       "id": "softworld-api-rss-snapshot-a82d253c13554bea82de",
@@ -23227,6 +23702,46 @@
       "matchedRule": "industry-platform-business"
     },
     {
+      "id": "softworld-api-google-news-732ec577acf92c0b9cef",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "现象级游戏GTA 6直播被多平台禁播 国内未获版号",
+      "source": "搜狐網",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QaDdRS09VcDF6bWYzanVHYXBHQlBXMEtsUEhtdG5ENENuVDJGRlpHSkJZeEEwUEo2OThRckN0a3R3RU92Q0FPbmJZWThZVWdPTi0xb3Fn?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "版号",
+        "游戏"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-639e138c1c3394b4f025",
+      "matchedRule": "industry-cn-game-approval",
+      "relatedSources": [
+        {
+          "title": "现象级游戏GTA 6直播被多平台禁播，国内未获版号",
+          "source": "搜狐網",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41djlwb3A1V1RkcVdhcEpjdDBWWTBKdndTdUJrMVdPRHFPWmh3YUxyTVBjcTcxWXlUZ3RuRks2WFZQRmczeHA3WlRYRWdDOWNXXzdz?oc=5"
+        },
+        {
+          "title": "现象级游戏GTA 6直播被多平台禁播，国内未获版号",
+          "source": "搜狐網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12TEE2ZzBEV1pBRERkVDdYeld5RXU1Yl84UWtyVXNDQUxvajI0QlRpbWdvaExFRVZhTUVjcDRjMEtpUWhra3JuTkJMcFFNa2k5NGc?oc=5"
+        },
+        {
+          "title": "现象级游戏GTA 6直播被多平台禁播，国内未获版号",
+          "source": "網易",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nMGNiUDNlTW52ZTRjV3RLX29HYUZBN29JR0tnVmpXUVNFXzJjMXdTN0ViOHBGT0kyVTFYYjhUR3hXeWFHQldmcTFaNC13dG40bkFyWUdRRnlHZVM2ZzAwNXh3?oc=5"
+        }
+      ]
+    },
+    {
       "id": "softworld-api-rss-snapshot-ef6d4fd3b0f828af790e",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -23317,46 +23832,6 @@
       "excerpt": "光榮特庫摩遊戲（KOEI TECMO Games）於 12 月 12 日發表歷史模擬遊戲《三國志15》，新作正在全力開發中，官方同步公開宣傳標語「掌控變化，制霸亂世──」，並以「久等了。」向等待新作的玩家打招呼。 光榮特庫摩遊戲（KOEI TECMO Games）於 12 月 12 日發表歷史模擬遊戲《三國志15》，新作正在全力開發中，官方同步公開宣傳標語「掌控變化，制霸亂世──」，並以「久等了。」向等待新作的玩家打招呼。 《三國志》系列以中國三國時代為背景，首作於 1985 年由光榮推出，至今已有 40 年歷史。系列最新正統編號作品為 2020 年發售的《三國志14》，後續則於 2026 年 9 月推出《三國志14 威力加強版 Complete Edition》。如今《三國志15》正式揭曉，距離前作問世已有 6 年。 目前官方尚未公開《三國志15》的遊戲畫面、玩法與發售資訊，現階段僅確認作品正在開發中。系列向來會針對每一代作品調整遊戲系統，本次以「掌控變化，制霸亂世」作為宣傳標語，是否也暗示新作將以「變化」作為核心主題，有待後續消息揭曉。",
       "sourceId": "rss-snapshot-97ed5ced4e4c4f7eab93",
       "matchedRule": "competitor-global-game"
-    },
-    {
-      "id": "softworld-api-google-news-732ec577acf92c0b9cef",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "现象级游戏GTA 6直播被多平台禁播 国内未获版号",
-      "source": "搜狐網",
-      "date": "2026-12-13",
-      "publishedAt": "2026-12-13T01:01:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QaDdRS09VcDF6bWYzanVHYXBHQlBXMEtsUEhtdG5ENENuVDJGRlpHSkJZeEEwUEo2OThRckN0a3R3RU92Q0FPbmJZWThZVWdPTi0xb3Fn?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "版号",
-        "游戏"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-639e138c1c3394b4f025",
-      "matchedRule": "industry-cn-game-approval",
-      "relatedSources": [
-        {
-          "title": "现象级游戏GTA 6直播被多平台禁播，国内未获版号",
-          "source": "搜狐網",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41djlwb3A1V1RkcVdhcEpjdDBWWTBKdndTdUJrMVdPRHFPWmh3YUxyTVBjcTcxWXlUZ3RuRks2WFZQRmczeHA3WlRYRWdDOWNXXzdz?oc=5"
-        },
-        {
-          "title": "现象级游戏GTA 6直播被多平台禁播，国内未获版号",
-          "source": "搜狐網",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12TEE2ZzBEV1pBRERkVDdYeld5RXU1Yl84UWtyVXNDQUxvajI0QlRpbWdvaExFRVZhTUVjcDRjMEtpUWhra3JuTkJMcFFNa2k5NGc?oc=5"
-        },
-        {
-          "title": "现象级游戏GTA 6直播被多平台禁播，国内未获版号",
-          "source": "網易",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nMGNiUDNlTW52ZTRjV3RLX29HYUZBN29JR0tnVmpXUVNFXzJjMXdTN0ViOHBGT0kyVTFYYjhUR3hXeWFHQldmcTFaNC13dG40bkFyWUdRRnlHZVM2ZzAwNXh3?oc=5"
-        }
-      ]
     },
     {
       "id": "softworld-api-rss-snapshot-bc0a7b4523d22348d7cd",
@@ -24041,6 +24516,29 @@
       "excerpt": "■王孟倫 五大因素推升我國信用卡刷卡金額續創新高！根據最新統計，今年前10月累計刷卡簽帳金額已達4兆7198億元、年增14.12%，再度寫下同期新高；進一步分析，主要成長動能因素包括「非現金支付普及」、「繳稅季效應發酵」、「發卡行推聯名卡和促銷活動」、「國人海外旅遊頻創新高」與「銀行積極促銷刷…",
       "sourceId": "rss-snapshot-01b5953d8734a3207782",
       "matchedRule": "taiwan-payment-core"
+    },
+    {
+      "id": "softworld-api-google-news-6c7e946de7891c97a1bd",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "AI搶料惡化供應鏈！智慧型手機、筆電與遊戲主機價格飆升，假期購物荷包大失血",
+      "source": "CMoney／信傳媒",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T21:08:26Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waGkweXZ3QUlFU0tEekhUOEpSTkRwM2toa1FldElmVDI0bkFuY1pQMG1vMFM1c1RaTWhreFNqMHRRWjFmSUw2ZGM5aUtJWi1lUjI1amF4U3Y5VzQ5Q2d0UERxRm14X2s?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "AI",
+        "購物"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-6c7e946de7891c97a1bd",
+      "matchedRule": "industry-ai-commerce"
     },
     {
       "id": "softworld-api-a33878c1-49db-433e-a0f1-998f8f9dbd02",
@@ -25967,29 +26465,6 @@
       "matchedRule": "softworld-brand,competitor-tw-game"
     },
     {
-      "id": "softworld-api-google-news-21e8c91b4fad2cc597e9",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《類股》智冠11月營收5.32億元、橘子6.1億元遊戲業布局年末商機- 證券",
-      "source": "工商時報",
-      "date": "2026-12-11",
-      "publishedAt": "2026-12-11T00:05:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mUXF2R2w1UWFUQ21PTnQxd2c3NW9uU2pkbE5sdWt5ZjlsdGExNTVVeHV1RTVfejQzVmlXOHRQTHg0VDMyc29wTHlURnF5LWFWMXhmaTdCOGhTR1FTekJN?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "智冠",
-        "遊戲",
-        "橘子"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-21e8c91b4fad2cc597e9",
-      "matchedRule": "softworld-brand,competitor-tw-game"
-    },
-    {
       "id": "softworld-api-rss-snapshot-efc39df8ce634b611424",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -27337,6 +27812,29 @@
       "matchedRule": "softworld-brand,industry-game-product"
     },
     {
+      "id": "softworld-api-google-news-16172351a00c6feaa2ff",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "「榮獲『Game Connection × ChinaJoy 2024』 兩個獎項在內的多項殊榮」 獨立遊戲品牌「IndieTech Games」 第五款作品《Sunset Hills》 今Nintendo Switch™ 實體版附加專屬特典，數位版同步上架！",
+      "source": "MyCard 娛樂中心",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOWXB1dGNjLUpzcnI2b1JtRWpYM0ZwWW9zZ1ZlTHpaSE1ldUsxMHRGN3YxcV9HR0tWLWNQOWprYWgtMm1pM1pJYURCSTV5VEZEVlRhN09vcFBJQmFONEhQczZBcC1sbTZHZ1lYWFRxSmR4ejVMY2F4a3ltdTlidk9lYzhsUHozYndiVmdXbGgyLWJ4N0NKcHlsVEZqbXNDekpUaWRWSkxrclV1bjFDTUpvMmFDd1RNcWkzT2xYajJxd2E3VnBMZVdYSTR6NUpidms0RlptUVZqREVORzZwbnQyUGtoU3ktZlRBeE5fdnFrWmpMWmttNVdLOUM5eU8taURHQnAtb2g2X01yRnhPVDJaenJNTlVUWGZqbkRpcHV2c192d1FaRENPWDVkaXJCYmx4dEQ0c3ZTT0VkUEJkSFV2VjJNci1pRFN5MnhrUk5BWQ?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "遊戲",
+        "Chinajoy",
+        "SWITCH"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-16172351a00c6feaa2ff",
+      "matchedRule": "competitor-global-game,industry-game-platform"
+    },
+    {
       "id": "softworld-api-google-news-636f93bca7d8dc96c91d",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -27871,29 +28369,6 @@
       "excerpt": "迎接《FINAL FANTASY XIV》繁體中文版一週年，宇峻奧汀陸續推出多項系列活動，目前高雄輕軌主題列車已開跑，玩家也可前往音浪塔，與大型阿爾法氣偶合影，並造訪週年快閃攤位；而「光之冒險錄 FFXIV 繁中版一週年展」即將於 12 月 12 日在高雄駁二藝術特區登場。另外，《FINAL FANTASY X....",
       "sourceId": "rss-snapshot-54aea037121a1924983b",
       "matchedRule": "competitor-brand"
-    },
-    {
-      "id": "softworld-api-google-news-16172351a00c6feaa2ff",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "「榮獲『Game Connection × ChinaJoy 2024』 兩個獎項在內的多項殊榮」 獨立遊戲品牌「IndieTech Games」 第五款作品《Sunset Hills》 今Nintendo Switch™ 實體版附加專屬特典，數位版同步上架！",
-      "source": "MyCard 娛樂中心",
-      "date": "2026-12-10",
-      "publishedAt": "2026-12-10T04:29:38Z",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOWXB1dGNjLUpzcnI2b1JtRWpYM0ZwWW9zZ1ZlTHpaSE1ldUsxMHRGN3YxcV9HR0tWLWNQOWprYWgtMm1pM1pJYURCSTV5VEZEVlRhN09vcFBJQmFONEhQczZBcC1sbTZHZ1lYWFRxSmR4ejVMY2F4a3ltdTlidk9lYzhsUHozYndiVmdXbGgyLWJ4N0NKcHlsVEZqbXNDekpUaWRWSkxrclV1bjFDTUpvMmFDd1RNcWkzT2xYajJxd2E3VnBMZVdYSTR6NUpidms0RlptUVZqREVORzZwbnQyUGtoU3ktZlRBeE5fdnFrWmpMWmttNVdLOUM5eU8taURHQnAtb2g2X01yRnhPVDJaenJNTlVUWGZqbkRpcHV2c192d1FaRENPWDVkaXJCYmx4dEQ0c3ZTT0VkUEJkSFV2VjJNci1pRFN5MnhrUk5BWQ?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "遊戲",
-        "Chinajoy",
-        "SWITCH"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-16172351a00c6feaa2ff",
-      "matchedRule": "competitor-global-game,industry-game-platform"
     },
     {
       "id": "softworld-api-rss-snapshot-7f4b89ec4ac7a43ebb16",
@@ -29505,27 +29980,6 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-934f174f13b5fbd6082b",
       "matchedRule": "competitor-global-game,industry-game-platform,industry-game-cloud"
-    },
-    {
-      "id": "softworld-api-google-news-aa66f8b4c9b47f8bf9f7",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "十年讓《Pokémon Go》玩家掃出300億張街景，Niantic Spatial交出三維模型Vega，一個週末拼出舊金山",
-      "source": "鉅亨網",
-      "date": "2026-12-09",
-      "publishedAt": "2026-12-09T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHUUtaZm9SYW13dWZjSVFZVWZpOWVfQ3ZHR0xocUZvT0FQTGhlZG1sNjJGYVJzUkNCbHl1RXBMbXptQ1NWT1U1dkd5VUZvVHk4Z3Iw?oc=5",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "Pokémon GO"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-aa66f8b4c9b47f8bf9f7",
-      "matchedRule": "mobile-top-grossing-games"
     },
     {
       "id": "softworld-api-google-news-28d93c4896de025220ed",
@@ -31142,6 +31596,35 @@
       "matchedRule": "taiwan-payment-google-news"
     },
     {
+      "id": "softworld-api-google-news-7cba1ee3ffe30d19fa4f",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "都市開放世界RPG《無限大》公開8分鐘實機影片 PlayStation 5 版同步開放預購",
+      "source": "MyCard 娛樂中心",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNQ3U5bHBaaktTaVJPb2hTWUl6bTlSeGhidUk4ZmRhODRPTjNKNGM1QmhuZlNLOXg2NWU1cS1ZME0yLVk1bFZJdGpDanE2ODlRTE1HNE50N3R4TE5xaWE2WXF0VzI2ODdtSlVBT3dCcmdWOGltR1hpUEF2WUxOeWZtOVVmTHJob0Fnb3kyWW8xRGdBZVZQcWJqMk94ZC1INkQzekE3N19fLVlYSlJPXzRDSmxyUWdqVVRpVklGMTZtZGZxLThSLTB2RHloRVd5YTJHdHRHbDRHSm91ZjJFYVlSNko5RVFzU2ppNzRyMDI1WjFrdGpVMjJaUzBhRF9MSTJiSlNQcXFMRlh2ZEI5T08xeG9IY0VRdjJwWkZ4SzVENU52WlA3X1RraHQzMDViNThoLWpPX2l4ZUlUQ3VoOExlNmc0cWFMc2V2TTdESzFWQQ?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-games",
+      "priority": "中",
+      "tags": [
+        "遊戲產業",
+        "競品觀測",
+        "RPG",
+        "公開"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-7cba1ee3ffe30d19fa4f",
+      "matchedRule": "industry-game-release",
+      "relatedSources": [
+        {
+          "title": "都市開放世界 RPG《無限大》公開 8 分鐘實機影片 PlayStation 5 版同步開放預購",
+          "source": "巴哈姆特 GNN",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=316335"
+        }
+      ]
+    },
+    {
       "id": "softworld-api-google-news-db1f2f866e3c9532d6b9",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -31710,28 +32193,6 @@
       "excerpt": "由產業監測網篩選，請開啟原文後整理週報內文。",
       "sourceId": "rss-snapshot-40eb988531b4489a156b",
       "matchedRule": "taiwan-payment-core,taiwan-payment-authority"
-    },
-    {
-      "id": "softworld-api-google-news-7cba1ee3ffe30d19fa4f",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "都市開放世界 RPG《無限大》公開 8 分鐘實機影片 PlayStation 5 版同步開放預購",
-      "source": "巴哈姆特 GNN",
-      "date": "2026-12-08",
-      "publishedAt": "2026-12-08T02:58:32.000Z",
-      "url": "https://gnn.gamer.com.tw/detail.php?sn=316335",
-      "topic": "競品與產業",
-      "reportGroup": "industry-games",
-      "priority": "中",
-      "tags": [
-        "遊戲產業",
-        "競品觀測",
-        "RPG",
-        "公開"
-      ],
-      "excerpt": "由脈動數位發行、 Naked Rain 工作室製作，開放世界都市 RPG《無限大》於今（8）日公開全新 8 分鐘實機玩法影片，帶領玩家深入探索獨具特色的都市開放世界。官方表示，在全球玩家的高度期待下，《無限大》全球預約人數已突破 2500 萬，熱度持續攀升。遊戲將於 2027 年 1 月 15 日在 PlayS....",
-      "sourceId": "rss-snapshot-f7880aaa5765729dfb1f",
-      "matchedRule": "industry-game-release"
     },
     {
       "id": "softworld-api-rss-snapshot-735224ddb90740b9eacd",
@@ -32741,6 +33202,36 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-6174e5d1125c72fc8261",
       "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-b58c73ed506d2abfac97",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "热游情报：11月游戏版号来了，DNF经典版开启42天超长测试！",
+      "source": "搜狐網",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aaXpMX290X25xeVFveVVRQzVjNWtVa3B5VEFsdnl3SERTZEswNWZRa3Q5ZTB1aVJ2YWFiQU5LQjJLb1dlaU9EU3ZOLWswRXpOM3FZ?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "版号",
+        "游戏"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-b58c73ed506d2abfac97",
+      "matchedRule": "industry-cn-game-approval",
+      "relatedSources": [
+        {
+          "title": "热游情报：11月游戏版号来了，DNF经典版开启42天超长测试！",
+          "source": "17173遊戲網",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11LTd4eWtrVExfUFVsMGVvNGx1a0t4WXhBTkwtZVdWVTlCRUo1cWtidk05aENNdFB0UC1JcXBMX2ZoN0pqOHhDaERaQVJDWDlkTFg0OE0yNURmRkZ1bXRyXzlXbEp2UQ?oc=5"
+        }
+      ]
     },
     {
       "id": "softworld-api-google-news-23a6a8de40f7d336f061",
@@ -35554,30 +36045,6 @@
       "matchedRule": "stablecoin-core"
     },
     {
-      "id": "softworld-api-google-news-09e920f02097ec713ba6",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "momo富邦媒1P模式在AI電商時代核心優勢是什麼- 股市爆料同學會",
-      "source": "CMoney／信傳媒",
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjTGdRc0pBQ3ZGMDJvWUQ1eGxmNXZzZkFyRUoxaFBsbHRNalpvcU5KTFN0UUluRUNNeFZoX3pMNGlJUzVuWDFLV2VEeHZueWVsMGNBVEFpWlFLU0Z1WDZpWW5jNVNiQkRBUUhDV0FseXQ5TE91c014ZjJUNA?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "AI",
-        "電商"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-09e920f02097ec713ba6",
-      "matchedRule": "industry-ai-commerce",
-      "publisherUrl": "https://www.cmoney.tw/forum/readmo/de58d0e6-c103-4020-bb4e-713ec96b4727"
-    },
-    {
       "id": "softworld-api-google-news-f954fbd90a68a4f6db08",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -37741,34 +38208,6 @@
       "matchedRule": "industry-game-platform"
     },
     {
-      "id": "softworld-api-google-news-87143779e12e5449f19b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "金管會為保障金融消費者權益，預告將「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人」納入金融消費者保護法適用，並修正相關配套法規",
-      "source": "PChome新聞",
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUURuaThmMFNpSmgxeHNtRG9lSll5ZHlVRUZjRUFpVTFtYm53Q3A2YUxzN1JDbTRCVzg5U3hiSmc1UW9XYnQ0dFV0YXI5b1lJZUNVSkJQQ3k5d1dlOE55OXk1alFIc2N0cDhySHl2alNTVjNSRVRxZWpObmdTRllmeHN4SDg?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-stablecoin",
-      "priority": "高",
-      "tags": [
-        "穩定幣",
-        "鏈上結算",
-        "虛擬資產服務商"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-87143779e12e5449f19b",
-      "matchedRule": "stablecoin-core,stablecoin-vasp",
-      "relatedSources": [
-        {
-          "title": "金管會為保障金融消費者權益，預告將「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人」納入金融消費者保護法適用，並修正相關配套法規",
-          "source": "金管會 新聞稿",
-          "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612030001&toolsflag=Y&dtable=News"
-        }
-      ]
-    },
-    {
       "id": "softworld-api-google-news-1977d72c43fab4533321",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -37788,28 +38227,6 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-1977d72c43fab4533321",
-      "matchedRule": "taiwan-payment-google-news"
-    },
-    {
-      "id": "softworld-api-google-news-53c9cbb7fb07cb690cb5",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "跨境支付進擥！LINE Pay攜釜山交通社LINE Pay可購票| 股市理財",
-      "source": "太報",
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4OHlRb2FXamt3Y1NUYlBXVFRzem9uTi11LWkzNm5RNzJaMk9TTno1WE1La0RqQ29ZMTZQbk1vcHRrLVpGX0M1c1J1QTdYc2ZvUmp2QUJ3ZWRUZjlH?oc=5",
-      "topic": "金融支付",
-      "reportGroup": "industry-fintech",
-      "priority": "高",
-      "tags": [
-        "金融支付",
-        "產業監測",
-        "line pay",
-        "跨境支付"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-53c9cbb7fb07cb690cb5",
       "matchedRule": "taiwan-payment-google-news"
     },
     {
@@ -38575,6 +38992,27 @@
       "excerpt": "機器人要學會做事，需要大量的示範資料，而這類資料最近在開源社群快速累積。AI 開源平台 Hugging Face 11 月底發布的開源現況報告指出，平台上的機器人資料集與評測資料集，一年內都成長為原本的 15 倍，機器人資料集的數量也已超過文字生成以外的所有任務類別。《TechCrunch》也注意到這股趨勢，指出機器人專案往往要累積足夠規模的資料，才能達到自主運作，開源資料因此對這類專案有所幫助。 報告點名多家同時公開資料集與模型的中國機器人業者；NVIDIA 也把自家機器人模型與資料收集工具，併入 Hugging Face 的開源機器人函式庫。在開源資料愈來愈容易取得的當下，企業還需要自費收集機器人訓練資料嗎？ 機器人類別排名從第 40 升到第 2，智元、宇樹等中國業者同時開放資料與模型 根據 Hugging Face 的統計，在平台約 50 個模型任務類別中，機器人從 2022 年的第 40 名，升到 2026 年的第 2 名。機器人資料集由數千名使用者錄製自家機器人後上傳，近幾個月成長尤其陡峭，多數帶有 LeRobot 框架的標籤，並在 11 月達到高峰。LeRobot 是 Hugging Face 的開源機器人函式庫，可用來訓練、執行與分享機器人的資料集、模型與工作流程。 報告也點名，智元（AgiBot）、星海圖（Galaxea）、Sharpa、螞蟻集團旗下的 Robbya",
       "sourceId": "rss-snapshot-5bb60dc0a873a6efc8c4",
       "matchedRule": "industry-martech"
+    },
+    {
+      "id": "softworld-api-google-news-87143779e12e5449f19b",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "金管會為保障金融消費者權益，預告將「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人」納入金融消費者保護法適用，並修正相關配套法規",
+      "source": "金管會 新聞稿",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612030001&toolsflag=Y&dtable=News",
+      "topic": "金融支付",
+      "reportGroup": "industry-stablecoin",
+      "priority": "高",
+      "tags": [
+        "穩定幣",
+        "鏈上結算",
+        "虛擬資產服務商"
+      ],
+      "excerpt": "因應虛擬資產服務法（以下簡稱專法）於115年7月22日經總統公布，為強化消費者權益保障，金融監督管理委員會（以下簡稱金管會）規劃將「依專法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人」公告為金融消費者保護法（以下簡稱金保法）第3條第1項之金融服務業，並配合專法施行日期生效。 「依專法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人」需遵循金保法及相關授權子法規範，且金融消費者與經納管之虛擬資產服務商及穩定幣發行人間之消費爭議，得適用金保法之申訴、評議機制尋求救濟，使金融消費者之權益獲得進一步保障。 又為保障金融消費者權益、增進虛擬資產服務商提供金融商品及服務之品質，金管會擬研修「金融服務業從事廣告業務招攬及營業促銷活動辦法」、「金融服務業確保金融商品或服務適合金融消費者辦法」、「金融服務業提供金融商品或服務前說明契約重要內容及揭露風險辦法」及「金融消費者保護法第二十九條第二項之一定額度」等金保法授權子法，明確規範虛擬資產服務商應遵行事項，重點包括： 一、因應虛擬資產服務商相較傳統金融業，更常利用社群媒體等新興平台推廣其金融商品及服務之業務特性，增訂虛擬資產服務商以他人作為廣告薦證者從事廣告行為時，該虛擬資產服務商所應盡之管理義務，並明定廣告薦證者之定義。 二、虛擬資產服務商提供投資型金融商品或服務前，應充分瞭解金融消費者之相關資料及評估金融商品或服務對金融消費者之適合度，並",
+      "sourceId": "rss-snapshot-454e7b0047bc03ec8496",
+      "matchedRule": "fsc-stablecoin-vasp"
     },
     {
       "id": "softworld-api-d8a52b49-41bc-4e32-9681-c4898bc89435",
@@ -41503,6 +41941,27 @@
       "matchedRule": "industry-cn-game-approval"
     },
     {
+      "id": "softworld-api-google-news-fdad08566d0ce8fd0bf8",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "絕區零伺服器連線出問題怎麼辦？看這篇就足夠！",
+      "source": "網易",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IWVA1X0M1NWdrMEtkR2RGbTR6dUFKVnhjMnJEOURldXFwamRQV1NpQy11TDNIODBLY3lKd1J5dmxQWWY1QzJpa3FOSnRvU3dYYTdBSHUwb21TbS15UWZBb09aVGZfbjNZeHZyT3pPclNQaGFCUVE?oc=5",
+      "topic": "遊戲產業",
+      "reportGroup": "industry-new-games",
+      "priority": "中",
+      "tags": [
+        "市場新遊",
+        "重點遊戲",
+        "絕區零"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-fdad08566d0ce8fd0bf8",
+      "matchedRule": "mobile-game-watchlist"
+    },
+    {
       "id": "softworld-api-google-news-d10715a842aa28c682c2",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -41524,25 +41983,25 @@
       "matchedRule": "mobile-game-watchlist"
     },
     {
-      "id": "softworld-api-google-news-fdad08566d0ce8fd0bf8",
+      "id": "softworld-api-google-news-5bd6461308dfbb13e03b",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
-      "title": "絕區零伺服器連線出問題怎麼辦？看這篇就足夠！",
-      "source": "網易",
+      "title": "《Garena 傳說對決》傳說柑仔店開張「芽芽童心柑仔店」造型免費送12月5日至6日高雄夢時代豐富線下活動帶玩家重回童年",
+      "source": "MyCard 娛樂中心",
       "date": "2026-12-01",
       "publishedAt": "2026-12-01T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IWVA1X0M1NWdrMEtkR2RGbTR6dUFKVnhjMnJEOURldXFwamRQV1NpQy11TDNIODBLY3lKd1J5dmxQWWY1QzJpa3FOSnRvU3dYYTdBSHUwb21TbS15UWZBb09aVGZfbjNZeHZyT3pPclNQaGFCUVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZXdhUUVUSm5VdW1veEI0NTVwc3dSbHoxNmptYm0yb0ZHanh5ZHpQbTJWdDYzVUJxbkdHeFVMSnhwRF9xZXRDVTZ1SVlkWmlJMlBQY0R2aGYteXdpZHg4YUp2Q3dGWkVJSVRQX0dwbGpnVzVjSXBwNkxPZEFCbmk5RUFCN1B5RWxSRWdPS3hQX00yMEkzZldGWW9qYW1YN0d4dEJ5ZkJzeEMwSTVJWjV6VVc0VnJXSzdYYUo2T2N3dWhCUmhfcHdFWWhhTVNiU2VYRlhDeGRZMC1CQ3FPaTljcF9nWVNVZTI3VE8zNDJ2X0lMczdmOTdOUmFsaXBkS3l0UE9DeUN0RUtiSG1uREZGaFJMSmhXek5EQUVRWlhxYnNwbllscW5iWm10R05pRmdYd29mSWtybnB6bHA0ZWNQdUdaSjVtUQ?oc=5",
       "topic": "遊戲產業",
       "reportGroup": "industry-new-games",
       "priority": "中",
       "tags": [
         "市場新遊",
         "重點遊戲",
-        "絕區零"
+        "傳說對決"
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-fdad08566d0ce8fd0bf8",
-      "matchedRule": "mobile-game-watchlist"
+      "sourceId": "google-news-5bd6461308dfbb13e03b",
+      "matchedRule": "mobile-top-grossing-games"
     },
     {
       "id": "softworld-api-google-news-aa94bec0933f702a7440",
@@ -41565,27 +42024,6 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-aa94bec0933f702a7440",
       "matchedRule": "softworld-games,mobile-game-watchlist"
-    },
-    {
-      "id": "softworld-api-google-news-5bd6461308dfbb13e03b",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《Garena 傳說對決》傳說柑仔店開張「芽芽童心柑仔店」造型免費送12月5日至6日高雄夢時代豐富線下活動帶玩家重回童年",
-      "source": "MyCard 娛樂中心",
-      "date": "2026-12-01",
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZXdhUUVUSm5VdW1veEI0NTVwc3dSbHoxNmptYm0yb0ZHanh5ZHpQbTJWdDYzVUJxbkdHeFVMSnhwRF9xZXRDVTZ1SVlkWmlJMlBQY0R2aGYteXdpZHg4YUp2Q3dGWkVJSVRQX0dwbGpnVzVjSXBwNkxPZEFCbmk5RUFCN1B5RWxSRWdPS3hQX00yMEkzZldGWW9qYW1YN0d4dEJ5ZkJzeEMwSTVJWjV6VVc0VnJXSzdYYUo2T2N3dWhCUmhfcHdFWWhhTVNiU2VYRlhDeGRZMC1CQ3FPaTljcF9nWVNVZTI3VE8zNDJ2X0lMczdmOTdOUmFsaXBkS3l0UE9DeUN0RUtiSG1uREZGaFJMSmhXek5EQUVRWlhxYnNwbllscW5iWm10R05pRmdYd29mSWtybnB6bHA0ZWNQdUdaSjVtUQ?oc=5",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "傳說對決"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-5bd6461308dfbb13e03b",
-      "matchedRule": "mobile-top-grossing-games"
     },
     {
       "id": "softworld-api-google-news-2e7bcfe20e96802790bb",
@@ -42840,6 +43278,36 @@
       "matchedRule": "industry-game-release"
     },
     {
+      "id": "softworld-api-google-news-ac85ce2a43669d14bb74",
+      "origin": "monitoring",
+      "sourceOrigin": "softworld-api",
+      "title": "国家新闻出版署：11月212款网络游戏版号获批",
+      "source": "網易",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T14:07:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3dVlNN2ZWdVg4aTZUUGp0R3VUMGtBSXdBRTlsckt2WUszZnlET29IYjJQbWJpU1lZUFY3cmVXZFZFeWg3UXVObmQwZ09HU25va2pNMWpCRDBPeUpf?oc=5",
+      "topic": "競品與產業",
+      "reportGroup": "industry-other",
+      "priority": "中",
+      "tags": [
+        "平台商業",
+        "新商機",
+        "行銷科技",
+        "版号",
+        "游戏"
+      ],
+      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
+      "sourceId": "google-news-ac85ce2a43669d14bb74",
+      "matchedRule": "industry-cn-game-approval",
+      "relatedSources": [
+        {
+          "title": "国家新闻出版署：11月212款网络游戏版号获批",
+          "source": "騰訊網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mQ1VVZ3dwUUhhUjVpejZMdTNXUS1JeU5qM3lnYjlMdmU2SWJwdE9FZmdwdl9seFlpeFBOYy1WR0tFUkMxRGtEOVBUVk9fdkl4NzNacDVB?oc=5"
+        }
+      ]
+    },
+    {
       "id": "softworld-api-google-news-78a587e2fc39a830e156",
       "origin": "monitoring",
       "sourceOrigin": "softworld-api",
@@ -43888,29 +44356,6 @@
       ],
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-41a47b8c89067adfc66c",
-      "matchedRule": "industry-cn-game-approval"
-    },
-    {
-      "id": "softworld-api-google-news-ac85ce2a43669d14bb74",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "国家新闻出版署：11月212款网络游戏版号获批",
-      "source": "騰訊網",
-      "date": "2026-11-30",
-      "publishedAt": "2026-11-30T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mQ1VVZ3dwUUhhUjVpejZMdTNXUS1JeU5qM3lnYjlMdmU2SWJwdE9FZmdwdl9seFlpeFBOYy1WR0tFUkMxRGtEOVBUVk9fdkl4NzNacDVB?oc=5",
-      "topic": "競品與產業",
-      "reportGroup": "industry-other",
-      "priority": "中",
-      "tags": [
-        "平台商業",
-        "新商機",
-        "行銷科技",
-        "版号",
-        "游戏"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-5bdfcbad82f54d9bd6e4",
       "matchedRule": "industry-cn-game-approval"
     },
     {
@@ -48736,7 +49181,14 @@
       ],
       "excerpt": "Kakao Games 旗下 MMORPG《奧丁：神叛》今（26）日推出全新系列活動，包含「黑鐵的鍛造爐」21 日簽到、「矮人的鐵匠鋪」道具兌換及黑色星期五特別慶典，提供玩家豐富的角色養成資源與獎勵。此外，全新伺服器「海姆達爾」日前已開放據點佔領戰，讓公會成員能夠攜手爭奪據點，體驗更具策略性的公會競爭。 ....",
       "sourceId": "rss-snapshot-6d5bd67a2893a4346f52",
-      "matchedRule": "industry-game-product"
+      "matchedRule": "industry-game-product",
+      "relatedSources": [
+        {
+          "title": "《奧丁：神叛》海姆達爾伺服器據點佔領戰開放 黑色星期五慶典與黑鐵鍛造活動登場",
+          "source": "MyCard 娛樂中心",
+          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNbUJ0dy0zU3dYdEhJRWR2VURrLVJUTGhleVNSbTVuMjBmeC1rSEVHSTV0MmYyY1dzcmpwTnJ0Z0YzTlkzLWZBVkFRdnR0dVhCeFhZN2o3TEVUcGMwdnhBQmlRXzhhTGtIY1VJUWhkYjVzUmo5cUszcFhoX3l4anFNYW53T2hqa3d1aEVqU3E4eXliWml5Q243ZnJ2Wm5WV0NzRXh2Nmo0MDFzOHVYOXpBR09LcW51Y18zUUZXTWwzUzdoQ1hpUXkxeU1MR25leDVDWV9zSVg2eHQ1Y1NWUkJLNFBvS21DMHZvWUplN251UGFGbmxpOEhfVFVlZVlfTWowYnRiZkpCczR3SjNfN283RkNTR1k5Yy1xTG5JUFg4eDRNRHFxUmNuZlBTMzNWY3pwNFJwS091SkRtcUctVTR5NnljdlRlRXc?oc=5"
+        }
+      ]
     },
     {
       "id": "softworld-api-rss-snapshot-19d258ad81218266f160",
@@ -49030,27 +49482,6 @@
       "excerpt": "澳洲國會在澳洲時間 11/25 通過《網路安全修正（數位照護責任）法案》（Online Safety Amendment (Digital Duty of Care) Bill 2026，下稱《數位照護責任法》）。依通訊部長 Anika Wells 在澳洲時間 11/24 與綠黨達成的協議，民眾將取得「私人訴權」（private right of action），可以直接起訴違反照護責任（duty of care）的數位平台，不必只能依賴過失、消費者保護等較複雜的法律途徑；企業違反照護責任的罰款上限，也從原案的 1.092 億澳幣，改為 1.092 億澳幣或平台全球營收的 5%，兩者中取其高。 在美國，平台長期如同布告欄，不必為用戶貼出的內容負責：1996 年的《通訊端正法》（Communications Decency Act）第 230 條規定，網路業者不必為第三方（編按：即平台使用者）發表的內容承擔出版者或發言者的法律責任，惟美國法院近來也開始追究平台的設計過失。澳洲新法則把焦點放在推薦演算法、無限捲動等產品設計，Wells 對記者說得很直接：「你做出來的東西，就該為它的風險負責。」 澳洲新法關注點不在貼文內容：推薦功能、無限捲動、生成內容的能力，業者每年都要評估風險 Wells 在國會二讀演說中表示，照護責任的核心，是把安全網「往上游移到設計產品的人」，在傷害觸及澳洲用戶之",
       "sourceId": "rss-snapshot-7d6c34ba0326b095e2d5",
       "matchedRule": "industry-einvoice,industry-martech"
-    },
-    {
-      "id": "softworld-api-google-news-a5cef89d646ce4c768f0",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《勝利女神：妮姬》木馬風波推禮品卡賠償！自己重灌電腦恐拿不到 玩家氣炸：誰會保留證據",
-      "source": "Yahoo台灣新聞",
-      "date": "2026-11-26",
-      "publishedAt": "2026-11-26T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOVXZPY052OE9fampmZDM0ZE90RW9yb0VVLVB2UTF3VUN6ZDQ1UDhvZVJPREV0dmIwZDBoRWN1VTZuSVZfeTNCSHVDR3ZBMndHaFRDd21TbUFvM0RNQXlhc2l0RGc4dTdPMWhaVGdCRmd0UHRMX05MR1pHSGs2ZE9MbVRkUm02QWlsRkc5cjliLWtrcUtkSU1Gdng1ZkwxQTZLX3o4ekJVYXh5Y1B5X002aXRaUWRFQllDYjBwUFhlQkdhcTBmUHVxd1BENmxRdy1MNTBsMTVPd09kYzJER1dfM0hmTFpXSWZTdm1QaUpCbTV3RWtSc1VjSTlTbENfNjhObE1BOEotRzBLZ3MxYnhMTFJNUGhxVzBqZmEtZDZ6VkpwTjVzTkFaRzhtRTFiMGNZTG1FUGxMdVNrN3hDNW0yZF9yS1A2RUt4LVBhREticnhFM252bTBtNDlqS2UyS3lSNGtXT2JQRTVland0Sk5aR21GcTBTNkc4NGpkeGFFak5PRlZ5VkMyQ3RIODdnbWszel9yRXRuOVhaNjlqeUdiajc4OHl2bU1FMkRxMHNOMFc2QUc2QWJRZmR1YmtJNVBITVBySmpZN3BuNWJPMWtnSkVoNVBoczVOVTd5Vk1PV2dkMGlMWXdfTXVOeEI4VXBUenFLdHRsZUNsNEx3ZlhZSlo3ckVrdkhuUGVnS2hEMV96VjdqeHRESklySUZoenM2cmhhaFhUT3lqeEJPMTI3WXVra0NCQzFrYS1KaDBUT1k?oc=5",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "勝利女神：妮姬"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-a5cef89d646ce4c768f0",
-      "matchedRule": "mobile-top-grossing-games"
     },
     {
       "id": "softworld-api-google-news-e794ea3dd7bfee0ba7f9",
@@ -54660,28 +55091,6 @@
       "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
       "sourceId": "google-news-ddf688701d8898fc531b",
       "matchedRule": "industry-game-platform"
-    },
-    {
-      "id": "softworld-api-google-news-1794e186e425b0a840ec",
-      "origin": "monitoring",
-      "sourceOrigin": "softworld-api",
-      "title": "《明日方舟：終末地》獲TGA最佳行動遊戲提名！11月25日推出全新版本「穿越甚大蘑境與你相逢」首度公開2.0版本前瞻內容",
-      "source": "MyCard 娛樂中心",
-      "date": "2026-11-23",
-      "publishedAt": "2026-11-23T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNNnhZU0k3aVUtSlZtQlRPUVpQa1FXWkFOSDE5bWVaNzc0enZCY2gtWXA5TG9zcGZoaXBQNWFtUUZYdy1ESDBvTEtnUWx5ZlBsNjl2OUQ1VzN3cUk0bmNfVld6eVBjMXR6U2VmRnZsQ2NnQXBzVTBlNWh0TDdBVTlBNUVZd3lLYXZMWUZCR3Vpd1FpblZENWFtNnZsbzg3SEVKUVJBRnNJOUlDZncxaEJmeFI1bUprRmQ5RVhVMDZORFhEVUVtS1h5ZzVOVDhmMHA1aldRZlZSUzloN0tfVXZPU1pTdjU0QWMwZU9QUjhJeHJPMGM5elRlUWdCSkFtcHF1SnJCOVpmajQzZF9UaktGUVZjR05UUG9IREY2TlFUXzd1WU1yRUJoSmlkSW1LbzVwZy1HbnhsWjF6ODBlNGowOVU4NThSYjVkcEwxWEFURQ?oc=5",
-      "topic": "遊戲產業",
-      "reportGroup": "industry-new-games",
-      "priority": "中",
-      "tags": [
-        "市場新遊",
-        "重點遊戲",
-        "明日方舟",
-        "明日方舟：終末地"
-      ],
-      "excerpt": "Google News RSS 聚合僅提供標題與發布時間；請開啟原文閱讀完整內容。",
-      "sourceId": "google-news-1794e186e425b0a840ec",
-      "matchedRule": "mobile-top-grossing-games,mobile-game-watchlist"
     },
     {
       "id": "softworld-api-google-news-17ef4600b3fcb4795b4c",
